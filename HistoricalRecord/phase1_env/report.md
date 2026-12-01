@@ -78,6 +78,31 @@ GET  https://web.archive.org/web/2006/http://www.thumb.org.cn/
   注册/找回密码/站内搜索/联系页俱全 → 阶段 3 的"登录后界面"问题需在阶段 2 找注册或会员页快照。
 - **结论**：存档可用、内容完整度看起来不错，阶段 2 值得投入。
 
+### 端到端渲染验证（关键）
+
+用 Edge + `--proxy-server` 直接打开了该快照，**图片等资源经 Wayback 重写后全部正常加载**：
+
+```bash
+msedge.exe --headless=new --disable-gpu --hide-scrollbars \
+  --proxy-server="http://127.0.0.1:7897" --virtual-time-budget=20000 \
+  --window-size=1024,768 --screenshot=wayback_home_20061115.png \
+  "https://web.archive.org/web/20061115005956/http://www.thumb.org.cn:8081/thumb/"
+```
+
+截图见 `wayback_home_20061115.png`：
+
+![2006-11-15 存档首页](wayback_home_20061115.png)
+
+截图中可见内容（阶段 2 的采集线索）：
+
+- 左侧栏：首页 / 军乐队介绍 / THUMB 新闻 / 乐队指挥 / THUMB 论坛 / 精彩相册 /
+  周乃森音乐教育基金 / 新队友登记注册 / 搜索
+- 登录框（用户名、密码、「记住我」、「登录」、「忘记密码」）→ 阶段 3 需要"登录后界面"的处理
+- 站点计数器（0:31 / 20:41 / 10:30 / 0:13 四个数字块）、RSS 0.91/1.0/2.0/ATOM/OPML 按钮、
+  「在线人数：现在有 3 位访客 在线」
+- 首页正文：10 月 15 日活动相片、军队友联络会联系信息、更名会员费缴纳帐号信息
+- Wayback 顶部工具栏显示该时段共 **4 captures，2006-10-23 ~ 2006-11-24**
+
 ## 4. 遗留风险
 
 1. 代理是用户侧软件（Clash 类），端口 `7897` 可能变化；阶段 2 脚本应把端口做成参数/环境变量。

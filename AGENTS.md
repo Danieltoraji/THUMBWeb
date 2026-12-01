@@ -46,6 +46,7 @@
 | git | 2.56.0 |
 | 浏览器 | Microsoft Edge（`C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe`）；无 Chrome |
 | 浏览器自动化 | Edge `--headless=new --screenshot` 与 `--dump-dom` 均已验证可用；**未安装 Playwright/Puppeteer** |
+| 存档页端到端渲染 | ✓ Edge 加 `--proxy-server="http://127.0.0.1:7897"` 可直接打开 Wayback 快照，图片随 Wayback 重写正常加载 |
 
 **抓取 Wayback 的标准姿势**（阶段 2 复用）：
 
