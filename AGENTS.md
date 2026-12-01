@@ -15,12 +15,16 @@
   `http://www.thumb.org.cn:8081/thumb/`（8081 端口 + `/thumb/` 子目录），
   最终落到快照 `20061115005956`，页面 200 OK、22 KB、GB2312。
   → 阶段 2 枚举时**必须带端口 8081 与 `/thumb/` 前缀**，否则会漏掉内页。
-  注意 CDX 会把端口归一化成 `:80`，按 `:8081` 查是空；枚举改用 `timemap/link`（见 §4）。
 - 快照首页标题：**「清华大学军乐队队友的家」**（`<title>` 重复出现两次，属原站瑕疵，复刻时注意）。
-- 技术栈预判（据首页源码）：**Mambo CMS**（`mambocn_blue` 模板，meta generator "Mambo 2000-2005"），
-  论坛为 phpBB（`/thumb/forum/`，有 `action=register`、`lostPassword`），
-  相册为 Coppermine（`/thumb/cpg/`），另有 RSS/ATOM/OPML 聚合、站内搜索（`com_search`）、
-  `com_contact` 联系页、`./conductors/conductor.html` 静态页。
+- 技术栈（已据存档实证）：**Mambo CMS**（`mambocn_blue` 模板，meta generator "Mambo 2000-2005"）
+  + **SMF 1.0.3 论坛**（`/thumb/forum/`，Simple Machines Forum，非 phpBB）
+  + **Coppermine 相册**（`/thumb/cpg/`）；另有 RSS/ATOM/OPML 聚合、站内搜索（`com_search`）、
+  `com_contact` 联系页、Mambo 后台入口 `administrator/`、`./conductors/conductor.html` 静态页。
+- **Wayback 实况（2026-12-02 实测）**：真站共 **200 captures / 121 unique URL**，
+  时间 2006-10-23 ~ **2006-12-03**；其中相册 99、论坛 50、站点根 31、后台 9、图片/模板 11。
+  论坛有 6 个版面（71 主题/240 帖/103 会员），相册有 171 图/16 相册/2 类别。
+  外部存档（archive.today、Memento、Common Crawl、中国Web信息博物馆、各搜索引擎）均已排查，无异源副本。
+  详见 `HistoricalRecord/notes/archive-survey-2026-12-02.md` 与 `wayback-inventory-2006.md`。
 
 ## 2. 三大阶段（用户指定）
 
@@ -61,26 +65,35 @@ curl -s -x http://127.0.0.1:7897 "https://web.archive.org/web/<ts>id_/<url>"
 ## 4. 关键决策（用户已确认，2026-12-02）
 
 1. **不做人脉路线**：用户没有队员/校友线索，也拿不到原始文件。只依赖公开存档。
-2. **基准版本 = 最晚的、确属军乐队的快照** → `20061124145629`（2006-11-24 14:56:29 UTC）。
-   更早的 `20061023164343` / `20061106220823` / `20061115005956` 作为对照。
+2. **基准版本 = 最晚的、确实属于军乐队的快照** → 首页取 `20061124145629`（2006-11-24 14:56:29 UTC）。
+   更早的 `20061023164343` / `20061106220823` / `20061115005956` 作对照；
+   全站最晚一次真站抓取是 `20061203034549`（相册图片），用于补细节，不作为首页基准。
 3. **论坛、相册**：有存档就还原；缺失的用占位符。
 4. **登录后界面**：找不到快照就留空（入口可留，页面不做假数据）。
 5. **必须按时间 + URL 过滤域名侵占期的抓取**（详见下表），否则会掉进上万个无关页面。
 
-### 真站存活窗口（已实证，timemap 全量）
+### 真站存活窗口（已实证）
 
-`http://www.thumb.org.cn:8081/thumb/` 只有 4 个快照：2006-10-23、11-06、11-15、11-24。
+首页 `http://www.thumb.org.cn:8081/thumb/` 有 4 个 memento：2006-10-23、11-06、11-15、**11-24**。
+但**全站**（含论坛/相册/后台）共 **200 captures / 121 unique URL**，时间跨到 **2006-12-03**。
 之后域名即被侵占，任何 2007 年及以后的抓取一律**不是**军乐队内容。
 
 | 期间 | 内容 | 判定 |
 | --- | --- | --- |
-| 2006-10-23 ~ 2006-11-24 | 「清华大学军乐队队友的家」，Mambo + GB2312 | ✅ 唯一真站窗口 |
+| 2006-10-23 ~ 2006-12-03 | 「清华大学军乐队队友的家」+ SMF 论坛 + Coppermine 相册，GB2312 | ✅ 唯一真站窗口 |
 | 2007-10 起 | 酒店预订站（`/jiudian/...`，上千页） | ❌ 排除 |
 | 2008-01 | 关键词导航/停放页 | ❌ 排除 |
 | 2021-09 | 成人视频站 | ❌ 排除 |
 
-> CDX 的坑：端口被归一化成 `:80`，`url=thumb.org.cn:8081/thumb/*` 查出来是空。
-> 枚举这种带端口的站要用 `https://web.archive.org/web/timemap/link/<完整URL含端口>`。
+**枚举带端口站点的正确姿势**（CDX 的坑，已实测）：
+
+```bash
+# ✅ 可以：不带 matchType，直接 wildcard
+https://web.archive.org/cdx/search/cdx?url=http://www.thumb.org.cn:8081/thumb/*&output=json
+# ✅ 单页也可以：url=http://www.thumb.org.cn:8081/thumb/（不带 matchType）
+# ❌ 不行：matchType=prefix 对带端口的 URL 返回 []
+# ❌ 不行：from/to 时间窗查询只回 :80 的 7 条，查不到 :8081 的真站
+```
 
 ## 5. 目录约定
 
@@ -100,12 +113,13 @@ tools/                     抓取、镜像、比对等脚本
 - 文件名优先 ASCII，中文说明写在 README/notes 中，避免 Windows 编码坑。
 - 提交前确认没有把大体积二进制（视频、整站镜像）误提交；看 `.gitignore`。
 
-## 6. 待办 / 下一步（阶段 1 已收尾，以下全部属阶段 2）
+## 6. 待办 / 下一步（阶段 2）
 
-- [x] 枚举真站全部快照（已用 timemap 完成：4 个，基准 `20061124145629`）。
-- [ ] 以 `20061124145629` 为主、其余 3 个为辅，抓首页与全部内页的原始 HTML（`id_` 模式）。
-- [ ] 顺着页面里的 `href/src` 递归抓 CSS/JS/图片/模板资源；记录 HTTP 状态、重定向、缺失项。
-- [ ] 探测 `/thumb/forum/`（phpBB）与 `/thumb/cpg/`（Coppermine）的存档覆盖度，决定"还原 vs 占位"。
-- [ ] 搜索校史资料、新闻稿、BBS 转帖，补充站点功能描述（栏目、登录、留言板）。
+- [x] 枚举真站全部 URL：wildcard CDX 得到 200 captures / 121 URL，清单见 `notes/wayback-inventory-2006.md`。
+- [x] 排查外部存档：archive.today / Memento / Common Crawl / 中国Web信息博物馆 / 各搜索引擎，均无异源副本。
+- [x] 确认论坛（SMF 1.0.3）与相册（Coppermine）都有真实存档，不必整体占位。
+- [ ] 按清单逐条抓原始字节到 `HistoricalRecord/snapshots/<ts>/`，写 `manifest.json`（含 sha256）。
+- [ ] 抓不下来的资源（相册大图、头像、部分主题图片）单独列缺失清单。
+- [ ] 解析 4 个首页快照的内容差异，确定"基准时刻"的完整栏目与正文。
 - [ ] 整理《页面清单 + 资源清单 + 缺失清单》到 `HistoricalRecord/notes/`。
 - [ ] 阶段 3：搭 Vite 前端骨架，按快照逐页复刻。

@@ -14,8 +14,15 @@
 | --- | --- |
 | `phase1_env/` | 阶段 1 环境核查证据：报告、浏览器截图、版本清单 |
 | `snapshots/` | 阶段 2：Wayback 快照原始字节，按抓取批次/时间戳分目录，附 `manifest.json` |
+| `snapshots/preview/` | 论坛、相册等页面的 Wayback 实拍预览图（证明存档可用） |
 | `search/` | 阶段 2：搜索引擎、BBS、新闻、校友回忆等文字线索与摘录 |
 | `notes/` | 阶段 2：技术栈分析、栏目结构、页面清单、复原决策记录 |
+
+## 已有产物
+
+- `notes/archive-survey-2026-12-02.md` —— 外部存档排查结论 + Wayback 实况（论坛/相册都比想象中完整）
+- `notes/wayback-inventory-2006.md` —— 真站 200 captures / 121 unique URL 的完整清单
+- `snapshots/preview/forum-20061115.png`、`cpg-20061124.png` —— 论坛与相册的存档渲染截图
 
 ## 命名约定
 
