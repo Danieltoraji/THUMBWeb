@@ -65,7 +65,7 @@ if [ -f "$EDGE" ]; then ok "Edge 存在"; else fail "缺少 Edge"; fi
 [ -d "$WORKDIR/.git" ] && ok "git 仓库已初始化" || warn "工作目录不是 git 仓库"
 
 sec "磁盘"
-df -h /f 2>/dev/null | tail -1 | awk '{print "  F: 已用 "$3" / 可用 "$4" ("$5")"}'
+LC_ALL=C df -h /f 2>/dev/null | tail -1 | awk '{print "  /f  used="$3" avail="$4" ("$5")"}'
 
 sec "结论"
 if [ "$fails" -eq 0 ]; then

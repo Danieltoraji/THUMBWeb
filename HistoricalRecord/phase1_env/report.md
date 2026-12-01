@@ -152,7 +152,7 @@ msedge.exe --headless=new --disable-gpu --hide-scrollbars \
 ## C. 环境自检已脚本化
 
 `tools/env_check.sh` 把本报告的检查项固化成可重复命令（代理端口、Wayback、CDX、工具链、Edge、磁盘、git），
-本次运行输出存档为 `env_check_2026-12-02.log`，结果 **0 FAIL**。换机器或换代理端口后重跑即可。
+本次运行输出存档为 `env_check_2026-12-02.txt`，结果 **0 FAIL**。换机器或换代理端口后重跑即可。
 
 ## D. 最终结论
 

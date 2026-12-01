@@ -1,0 +1,27 @@
+
+== 工作目录 ==
+[OK]   可写: /f/coding/Projects/THUMBWeb
+
+== 代理 ==
+[OK]   127.0.0.1:7897 端口开放
+
+== Wayback Machine（经代理） ==
+[OK]   web.archive.org → 200
+[OK]   CDX API 可用
+
+== 直连（预期失败，仅作对照） ==
+[WARN] 直连 web.archive.org 仍不通（符合预期，DNS 污染）
+
+== 工具链 ==
+[OK]   node v24.21.0
+[OK]   pnpm 11.28.5
+[OK]   Python 3.12.14
+[OK]   git version 2.56.0.windows.4.niugit
+[OK]   Edge 存在
+[OK]   git 仓库已初始化
+
+== 磁盘 ==
+  /f  used=217G avail=35G (87%)
+
+== 结论 ==
+全部通过（0 个 FAIL）。可以开始抓取/开发。
