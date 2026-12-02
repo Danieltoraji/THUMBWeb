@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-02T09:28:55+0800",
+  "base_ts": "20061124145629",
+  "proxy": "http://127.0.0.1:7897",
+  "elapsed_sec": 76.1,
+  "total": 119,
+  "ok": 21,
+  "failed": 2,
+  "skipped": 96,
+  "bytes": 405503,
+  "by_mime": {
+    "text/html": 21
+  },
+  "errors": [
+    {
+      "url": "http://www.thumb.org.cn:8081/thumb/forum",
+      "status": 404
+    },
+    {
+      "url": "http://www.thumb.org.cn:8081/thumb/forum/index.php?action=help",
+      "status": 404
+    }
+  ]
+}

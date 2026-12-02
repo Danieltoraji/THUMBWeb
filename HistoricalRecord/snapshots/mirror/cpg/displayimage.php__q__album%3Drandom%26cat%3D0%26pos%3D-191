@@ -1,0 +1,351 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Pragma" content="no-cache" />
+<title>THUMB 相册 - 2006.10.15活动/文革前老队友表演节目</title>
+<link rel="start" href="displayimage.php?album=9&amp;pos=0" title="回到最先" />
+        <link rel="last" href="displayimage.php?album=9&amp;pos=35" title="跳到最后" />
+        <link rel="prev" href="displayimage.php?album=9&amp;pos=7" title="显示前一张图片" />
+                                <link rel="next" href="displayimage.php?album=9&amp;pos=9" title="显示下一张图片"/>
+                                <link rel="up" href="thumbnails.php?album=9&amp;page=1" title="返回缩略图页"/>
+        
+<link rel="stylesheet" href="themes/water_drop/style.css" type="text/css" />
+<script type="text/javascript" src="scripts.js"></script>
+<!-- $Id: template.html,v 1.9 2005/12/04 03:22:35 donnoman Exp $ -->
+</head>
+<body>
+  
+  <table width="100%" border="0" cellpadding="20" cellspacing="20">
+    <tr>
+      <td valign="top" style="border: 1px solid #CCD7E0; background-color: #FFFFFF;">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="100%" align="center">
+              <h1>THUMB 相册</h1>
+              <h3>用图片见证军乐队的风雨历程，用图片记录我们的军韵生活！</h3><br />
+                          <!-- BEGIN home -->
+        <a href="http://www.thumb.org.cn" title="回到THUMB网站首页">THUMB首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->  <!-- BEGIN home -->
+        <a href="/thumb/forum/" title="回到论坛首页">论坛首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->  <!-- BEGIN home -->
+        <a href="index.php" title="回到相册首页">相册首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->            <!-- BEGIN upload_pic -->
+        <a href="upload.php" title="上传图片至相册">上传图片</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END upload_pic -->      <!-- BEGIN login -->
+        <a href="login.php?referer=displayimage.php%3Falbum%3Drandom%26amp%3Bcat%3D0%26amp%3Bpos%3D-191" title="登录">登录</a> 
+  <!-- END login -->  <br />              <!-- BEGIN album_list -->
+        <a href="index.php?cat=3" title="返回相册目录">相册目录</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END album_list -->  <!-- BEGIN lastup -->
+        <a href="thumbnails.php?album=lastup&amp;cat=-9" title="浏览最新上传">最新上传</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END lastup -->  <!-- BEGIN lastcom -->
+        <a href="thumbnails.php?album=lastcom&amp;cat=-9" title="浏览最新留言">最新留言</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END lastcom -->  <!-- BEGIN topn -->
+        <a href="thumbnails.php?album=topn&amp;cat=-9" title="浏览热门的图片">热门图片</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END topn -->  <!-- BEGIN toprated -->
+        <a href="thumbnails.php?album=toprated&amp;cat=-9" title="浏览评分最高的图片">最高评分</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END toprated -->  <!-- BEGIN favpics -->
+        <a href="thumbnails.php?album=favpics" title="到我的最爱">我的最爱</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END favpics -->  <!-- BEGIN search -->
+        <a href="search.php" title="搜索相册">搜索</a> 
+  <!-- END search -->
+            </td>
+          </tr>
+        </table>
+        <img src="images/spacer.gif" width="1" height="15" alt="" />
+        <table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+          <tr>
+            <td valign="top">
+              
+              
+<!-- Start standard table -->
+<table align="center" width="100%" cellspacing="1" cellpadding="0" class="maintable">
+
+        <tr>
+                <td colspan="3" align="left" class="tableh1"><span class="statlink"><b><a href="index.php">相册首页</a> > <a href="index.php?cat=3">活动与主题 - 最新-2006.10.15</a> > <a href="thumbnails.php?album=9">2006.10.15活动</a></b></span></td>
+        </tr>
+</table>
+<!-- End standard table -->
+
+<!-- Start standard table -->
+<table align="center" width="600" cellspacing="1" cellpadding="0" class="maintable">
+
+        <tr>
+                <td align="center" valign="middle" class="navmenu" width="48">
+                        <a href="thumbnails.php?album=9&amp;page=1" class="navmenu_pic" title="返回缩略图页"><img src="images/thumbnails.gif" align="middle" border="0" alt="返回缩略图页" /></a>
+                </td>
+                <td align="center" valign="middle" class="navmenu" width="48">
+                        <a href="javascript:;" class="navmenu_pic" onclick="blocking('picinfo','yes', 'block'); return false;" title="显示/隐藏 图片信息"><img src="images/info.gif" border="0" align="middle" alt="显示/隐藏 图片信息" /></a>
+                </td>
+                <td align="center" valign="middle" class="navmenu" width="48">
+                        <a href="displayimage.php?album=9&amp;pid=191&amp;slideshow=5000" class="navmenu_pic" title="连续播放"><img src="images/slideshow.gif" border="0" align="middle" alt="连续播放" /></a>
+                </td>
+                <td align="center" valign="middle" class="navmenu" width="100%">
+                        图片 9/36
+                </td>
+
+<!-- BEGIN ecard_button -->
+                <td align="center" valign="middle" class="navmenu" width="48">
+                        <a href="ecard.php?album=9&amp;pid=191&amp;pos=8" class="navmenu_pic" title="把图片以电子贺卡寄出"><img src="images/ecard.gif"  border="0" align="middle" alt="把图片以电子贺卡寄出" /></a>
+                </td>
+<!-- END ecard_button -->
+                <td align="center" valign="middle" class="navmenu" width="48">
+                        <a href="displayimage.php?album=9&amp;pos=7" class="navmenu_pic" title="显示前一张图片"><img src="images/prev.gif"  border="0" align="middle" alt="显示前一张图片" /></a>
+                </td>
+                <td align="center" valign="middle" class="navmenu" width="48">
+                        <a href="displayimage.php?album=9&amp;pos=9" class="navmenu_pic" title="显示下一张图片"><img src="images/next.gif"  border="0" align="middle" alt="显示下一张图片" /></a>
+                </td>
+        </tr>
+</table>
+<!-- End standard table -->
+
+<!-- Start standard table -->
+<table align="center" width="600" cellspacing="1" cellpadding="0" class="maintable">
+        <tr>
+                <td align="center" class="display_media" nowrap="nowrap">
+                        <table cellspacing="2" cellpadding="0" class="imageborder">
+                                <tr>
+                                        <td align="center">
+                                                <a href="javascript:;" onclick="MM_openBrWindow('displayimage.php?pid=191&amp;fullsize=1','1745979304572481237e86','scrollbars=yes,toolbar=no,status=no,resizable=yes,width=1029,height=771')"><img src="albums/userpics/10037/normal_8.jpg" class="image" border="0" alt="点选图片以查看原图" /><br /></a>
+
+
+                                        </td>
+                                </tr>
+                        </table>
+                </td></tr>
+                <tr><td>
+                                                <table width="100%" cellspacing="2" cellpadding="0" class="tableb">
+                                <tr>
+                                        <td align="center">
+
+                                                
+                                        </td>
+                                </tr>
+                        </table>
+
+
+
+
+
+<!-- BEGIN img_desc -->
+                        <table cellpadding="0" cellspacing="0" class="tableb" width="100%">
+<!-- BEGIN title -->
+                                <tr>
+                                        <td class="tableb"><center><b>
+                                                文革前老队友表演节目
+                                        </b></center></td>
+                                </tr>
+<!-- END title -->
+
+                        </table>
+<!-- END img_desc -->
+                </td>
+        </tr>
+</table>
+<!-- End standard table -->
+
+<!-- Start standard table -->
+<table align="center" width="600" cellspacing="1" cellpadding="0" class="maintable">
+
+        <tr>
+         <td valign="top" style="background-image: url(images/tile.gif);"><img src="images/tile.gif" alt="" border="0" /></td>
+        </tr>
+        <tr>
+        <td valign="bottom" class="thumbnails" align="center">
+          <table width="100%" cellspacing="0" cellpadding="3" border="0">
+              <tr>
+                 <td width="50%"></td>
+                 
+                <td valign="top" align="center">
+                                        <a href="displayimage.php?album=9&amp;pos=6"><img src="albums/userpics/10037/thumb_6.jpg" class="image" width="100" height="75" border="0" alt="6.jpg" title="文件名称=6.jpg
+文件大小=129KB
+图片尺寸=1024x768
+加入日期=Oct 15, 2006" /></a>
+                                        
+                                        
+                </td>
+
+                <td valign="top" align="center">
+                                        <a href="displayimage.php?album=9&amp;pos=7"><img src="albums/userpics/10037/thumb_7.jpg" class="image" width="100" height="75" border="0" alt="7.jpg" title="文件名称=7.jpg
+文件大小=240KB
+图片尺寸=1024x768
+加入日期=Oct 15, 2006" /></a>
+                                        
+                                        
+                </td>
+
+                <td valign="top" align="center">
+                                        <a href="displayimage.php?album=9&amp;pos=8"><img src="albums/userpics/10037/thumb_8.jpg" class="image" width="100" height="75" border="0" alt="8.jpg" title="文件名称=8.jpg
+文件大小=251KB
+图片尺寸=1024x768
+加入日期=Oct 15, 2006" /></a>
+                                        
+                                        
+                </td>
+
+                <td valign="top" align="center">
+                                        <a href="displayimage.php?album=9&amp;pos=9"><img src="albums/userpics/10037/thumb_9.jpg" class="image" width="100" height="75" border="0" alt="9.jpg" title="文件名称=9.jpg
+文件大小=188KB
+图片尺寸=1024x768
+加入日期=Oct 15, 2006" /></a>
+                                        
+                                        
+                </td>
+
+                <td valign="top" align="center">
+                                        <a href="displayimage.php?album=9&amp;pos=10"><img src="albums/userpics/10037/thumb_acception.jpg" class="image" width="100" height="75" border="0" alt="acception.jpg" title="文件名称=acception.jpg
+文件大小=229KB
+图片尺寸=1024x768
+加入日期=Oct 15, 2006" /></a>
+                                        
+                                        
+                </td>
+
+                 <td width="50%"></td>
+              </tr>
+          </table>
+        </td>
+        </tr>
+        <tr>
+         <td valign="top" style="background-image: url(images/tile.gif);"><img src="images/tile.gif" alt="" border="0" /></td>
+        </tr>
+
+
+</table>
+<!-- End standard table -->
+<table align="center" width="600" cellspacing="1" cellpadding="0" class="maintable">
+        <tr>
+                <td colspan="6" class="tableh2_compact"><b>对图片评分</b> (还没有人评分)</td>
+        </tr>
+        <tr>
+                <td class="tableb_compact" width="17%" align="center"><a href="ratepic.php?pic=191&amp;rate=0" title="昏倒 不看也罢" rel="nofollow"><img src="images/rating0.gif" border="0" alt="昏倒 不看也罢" /><br /></a></td>
+                <td class="tableb_compact" width="17%" align="center"><a href="ratepic.php?pic=191&amp;rate=1" title="有点差劲" rel="nofollow"><img src="images/rating1.gif" border="0" alt="有点差劲" /><br /></a></td>
+                <td class="tableb_compact" width="17%" align="center"><a href="ratepic.php?pic=191&amp;rate=2" title="普普通通" rel="nofollow"><img src="images/rating2.gif" border="0" alt="普普通通" /><br /></a></td>
+                <td class="tableb_compact" width="17%" align="center"><a href="ratepic.php?pic=191&amp;rate=3" title="很好" rel="nofollow"><img src="images/rating3.gif" border="0" alt="很好" /><br /></a></td>
+                <td class="tableb_compact" width="17%" align="center"><a href="ratepic.php?pic=191&amp;rate=4" title="非常出色" rel="nofollow"><img src="images/rating4.gif" border="0" alt="非常出色" /><br /></a></td>
+                <td class="tableb_compact" width="17%" align="center"><a href="ratepic.php?pic=191&amp;rate=5" title="顶-没有比这更好的了" rel="nofollow"><img src="images/rating5.gif" border="0" alt="顶-没有比这更好的了" /><br /></a></td>
+        </tr>
+</table><div id="picinfo" style="display: none;">
+
+<!-- Start standard table -->
+<table align="center" width="600" cellspacing="1" cellpadding="0" class="maintable">
+        <tr><td colspan="2" class="tableh2_compact"><b>图片信息</b></td></tr>
+        <tr><td class="tableb_compact" valign="top" >文件名称:</td><td class="tableb_compact">8.jpg</td></tr>
+        <tr><td class="tableb_compact" valign="top" >相册名称:</td><td class="tableb_compact"><span class="alblink"><a href ="profile.php?uid=37">thumb</a> / <a href="thumbnails.php?album=9">2006.10.15活动</a></span></td></tr>
+        <tr><td class="tableb_compact" valign="top" >文件大小:</td><td class="tableb_compact"><span dir="ltr">251&nbsp;KB</span></td></tr>
+        <tr><td class="tableb_compact" valign="top" >加入日期:</td><td class="tableb_compact">Oct 15, 2006</td></tr>
+        <tr><td class="tableb_compact" valign="top" >尺寸:</td><td class="tableb_compact">1024 x 768 像素</td></tr>
+        <tr><td class="tableb_compact" valign="top" >显示:</td><td class="tableb_compact">56 次</td></tr>
+        <tr><td class="tableb_compact" valign="top" >URL:</td><td class="tableb_compact"><a href="http://www.thumb.org.cn:8081/thumb/cpg/displayimage.php?pos=-191" >http://www.thumb.org.cn:8081/thumb/cpg/displayimage.php?pos=-191</a></td></tr>
+        <tr><td class="tableb_compact" valign="top" >我的最爱:</td><td class="tableb_compact"><a href="addfav.php?pid=191" >加到我的最爱</a></td></tr>
+</table>
+<!-- End standard table -->
+</div>
+<div id="comments">
+<table align="center" width="600" cellspacing="1" cellpadding="0" class="maintable">
+        <tr>
+                <td width="100%" class="tableh2_compact"><b>发表您的留言</b></td>
+        </tr>
+        <tr>
+                <td colspan="3">
+                <form method="post" name="post" action="db_input.php">
+                        <table width="100%" cellpadding="0" cellspacing="0">
+
+<!-- BEGIN user_name_input -->
+                                <tr><td class="tableb_compact">
+                                        名称
+                                </td>
+                                <td class="tableb_compact">
+                                        <input type="text" class="textinput" name="msg_author" size="10" maxlength="20" value="无名" onclick="javascript:this.value='';" />
+                                </td>
+<!-- END user_name_input -->
+<!-- BEGIN input_box_smilies -->
+                                <td class="tableb_compact">
+                                留言 </td>
+                                <td width="100%" class="tableb_compact">
+                                <input type="text" class="textinput" id="message" name="msg_body" onselect="storeCaret_post(this);" onclick="storeCaret_post(this);" onkeyup="storeCaret_post(this);" maxlength="700" style="width: 100%;" />                                        <!-- END input_box_smilies -->
+
+                                </td>
+                                <td class="tableb_compact">
+                                <input type="hidden" name="event" value="comment" />
+                                <input type="hidden" name="pid" value="191" />
+                                <input type="submit" class="comment_button" name="submit" value="OK" />
+                                </td></tr>
+                        </table>
+                </form>
+                </td>
+        </tr>
+<!-- BEGIN smilies -->
+        <tr>
+                <td width="100%" class="tableb_compact">
+                        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr align="center" valign="middle">
+                <td width="5%"><img src="images/smiles/icon_lol.gif" alt=" :lol:" width="15" height="15" border="0" style="cursor:pointer;" title=" :lol:" onclick="javascript:emoticon_post(':lol:')" /></td>
+                <td width="5%"><img src="images/smiles/icon_razz.gif" alt=" :-P" width="15" height="15" border="0" style="cursor:pointer;" title=" :-P" onclick="javascript:emoticon_post(':-P')" /></td>
+                <td width="5%"><img src="images/smiles/icon_biggrin.gif" alt=" :-D" width="15" height="15" border="0" style="cursor:pointer;" title=" :-D" onclick="javascript:emoticon_post(':-D')" /></td>
+                <td width="5%"><img src="images/smiles/icon_smile.gif" alt=" :-)" width="15" height="15" border="0" style="cursor:pointer;" title=" :-)" onclick="javascript:emoticon_post(':-)')" /></td>
+                <td width="5%"><img src="images/smiles/icon_neutral.gif" alt=" :-|" width="15" height="15" border="0" style="cursor:pointer;" title=" :-|" onclick="javascript:emoticon_post(':-|')" /></td>
+                <td width="5%"><img src="images/smiles/icon_sad.gif" alt=" :-(" width="15" height="15" border="0" style="cursor:pointer;" title=" :-(" onclick="javascript:emoticon_post(':-(')" /></td>
+                <td width="5%"><img src="images/smiles/icon_cry.gif" alt=" :cry:" width="15" height="15" border="0" style="cursor:pointer;" title=" :cry:" onclick="javascript:emoticon_post(':cry:')" /></td>
+                <td width="5%"><img src="images/smiles/icon_cool.gif" alt=" 8-)" width="15" height="15" border="0" style="cursor:pointer;" title=" 8-)" onclick="javascript:emoticon_post('8-)')" /></td>
+                <td width="5%"><img src="images/smiles/icon_surprised.gif" alt=" :-o" width="15" height="15" border="0" style="cursor:pointer;" title=" :-o" onclick="javascript:emoticon_post(':-o')" /></td>
+                <td width="5%"><img src="images/smiles/icon_confused.gif" alt=" :-?" width="15" height="15" border="0" style="cursor:pointer;" title=" :-?" onclick="javascript:emoticon_post(':-?')" /></td>
+                <td width="5%"><img src="images/smiles/icon_redface.gif" alt=" :oops:" width="15" height="15" border="0" style="cursor:pointer;" title=" :oops:" onclick="javascript:emoticon_post(':oops:')" /></td>
+                <td width="5%"><img src="images/smiles/icon_eek.gif" alt=" :shock:" width="15" height="15" border="0" style="cursor:pointer;" title=" :shock:" onclick="javascript:emoticon_post(':shock:')" /></td>
+                <td width="5%"><img src="images/smiles/icon_mad.gif" alt=" :-x" width="15" height="15" border="0" style="cursor:pointer;" title=" :-x" onclick="javascript:emoticon_post(':-x')" /></td>
+                <td width="5%"><img src="images/smiles/icon_rolleyes.gif" alt=" :roll:" width="15" height="15" border="0" style="cursor:pointer;" title=" :roll:" onclick="javascript:emoticon_post(':roll:')" /></td>
+                <td width="5%"><img src="images/smiles/icon_wink.gif" alt=" ;-)" width="15" height="15" border="0" style="cursor:pointer;" title=" ;-)" onclick="javascript:emoticon_post(';-)')" /></td>
+                <td width="5%"><img src="images/smiles/icon_idea.gif" alt=" :idea:" width="15" height="15" border="0" style="cursor:pointer;" title=" :idea:" onclick="javascript:emoticon_post(':idea:')" /></td>
+                <td width="5%"><img src="images/smiles/icon_exclaim.gif" alt=" :!:" width="15" height="15" border="0" style="cursor:pointer;" title=" :!:" onclick="javascript:emoticon_post(':!:')" /></td>
+                <td width="5%"><img src="images/smiles/icon_question.gif" alt=" :?:" width="15" height="15" border="0" style="cursor:pointer;" title=" :?:" onclick="javascript:emoticon_post(':?:')" /></td>
+        </tr>
+</table>
+
+<script language="JavaScript" type="text/javascript">
+<!--
+function emoticon_post(text) {
+        text = ' ' + text + ' ';
+        if (document.post.message.createTextRange && document.post.message.caretPos) {
+                var caretPos = document.post.message.caretPos;
+                caretPos.text = caretPos.text.charAt(caretPos.text.length - 1) == ' ' ? text + ' ' : text;
+                document.post.message.focus();
+        } else {
+                document.post.message.value  += text;
+                document.post.message.focus();
+        }
+}
+
+function storeCaret_post(textEl) {
+        if (textEl.createTextRange) textEl.caretPos = document.selection.createRange().duplicate();
+}
+//-->
+</script>
+
+                </td>
+        </tr>
+</table>
+<!-- END smilies -->
+</div>
+<div class="footer" align="center" style="padding-top: 10px;">Powered by <a href="http://coppermine.sourceforge.net/" title="Coppermine Photo Gallery" rel="external">Coppermine Photo Gallery</a></div>
+              <div style="text-align:center;">
+              <div>
+			  <br />
+			  
+			  </div>
+			  </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <div id="vanity">
+      <a id="v_php" href="http://www.php.net/" target="_blank"></a>
+      <a id="v_mysql" href="http://www.mysql.com/" target="_blank"></a>
+      <a id="v_xhtml" href="http://validator.w3.org/check/referer" target="_blank"></a>
+      <a id="v_css" href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"></a>
+</div>
+<!--Coppermine Photo Gallery 1.4.3 (stable)-->
+</body>
+</html>

@@ -22,6 +22,11 @@
 
 - `notes/archive-survey-2026-12-02.md` —— 外部存档排查结论 + Wayback 实况（论坛/相册都比想象中完整）
 - `notes/wayback-inventory-2006.md` —— 真站 200 captures / 121 unique URL 的完整清单
+- `notes/mirror-run-2026-12-02.md` —— 阶段 2 镜像报告（抓了什么、缺什么、踩了什么坑）
+- `notes/site-map-2006.md` —— 85 个 HTML 页面的标题/编码/大小/快照时间
+- `notes/missing-resources.md` —— 955 项缺失引用（大部分是动作链接与未爬图片）
+- `snapshots/mirror/` —— **1.6 MB 原始字节**，按原站路径组织，可直接用于复刻
+- `snapshots/manifest.jsonl` / `mirror-summary.json` —— 抓取记录与汇总
 - `snapshots/preview/forum-20061115.png`、`cpg-20061124.png` —— 论坛与相册的存档渲染截图
 
 ## 命名约定

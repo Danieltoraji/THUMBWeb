@@ -1,0 +1,291 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Pragma" content="no-cache" />
+<title>THUMB 相册 - 1991年校庆百人分列式</title>
+
+<link rel="stylesheet" href="themes/water_drop/style.css" type="text/css" />
+<script type="text/javascript" src="scripts.js"></script>
+<!-- $Id: template.html,v 1.9 2005/12/04 03:22:35 donnoman Exp $ -->
+</head>
+<body>
+  
+  <table width="100%" border="0" cellpadding="20" cellspacing="20">
+    <tr>
+      <td valign="top" style="border: 1px solid #CCD7E0; background-color: #FFFFFF;">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="100%" align="center">
+              <h1>THUMB 相册</h1>
+              <h3>用图片见证军乐队的风雨历程，用图片记录我们的军韵生活！</h3><br />
+                          <!-- BEGIN home -->
+        <a href="http://www.thumb.org.cn" title="回到THUMB网站首页">THUMB首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->  <!-- BEGIN home -->
+        <a href="/thumb/forum/" title="回到论坛首页">论坛首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->  <!-- BEGIN home -->
+        <a href="index.php" title="回到相册首页">相册首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->            <!-- BEGIN upload_pic -->
+        <a href="upload.php" title="上传图片至相册">上传图片</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END upload_pic -->      <!-- BEGIN login -->
+        <a href="login.php?referer=thumbnails.php%3Falbum%3D13" title="登录">登录</a> 
+  <!-- END login -->  <br />              <!-- BEGIN album_list -->
+        <a href="index.php?cat=3" title="返回相册目录">相册目录</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END album_list -->  <!-- BEGIN lastup -->
+        <a href="thumbnails.php?album=lastup&amp;cat=-13" title="浏览最新上传">最新上传</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END lastup -->  <!-- BEGIN lastcom -->
+        <a href="thumbnails.php?album=lastcom&amp;cat=-13" title="浏览最新留言">最新留言</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END lastcom -->  <!-- BEGIN topn -->
+        <a href="thumbnails.php?album=topn&amp;cat=-13" title="浏览热门的图片">热门图片</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END topn -->  <!-- BEGIN toprated -->
+        <a href="thumbnails.php?album=toprated&amp;cat=-13" title="浏览评分最高的图片">最高评分</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END toprated -->  <!-- BEGIN favpics -->
+        <a href="thumbnails.php?album=favpics" title="到我的最爱">我的最爱</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END favpics -->  <!-- BEGIN search -->
+        <a href="search.php" title="搜索相册">搜索</a> 
+  <!-- END search -->
+            </td>
+          </tr>
+        </table>
+        <img src="images/spacer.gif" width="1" height="15" alt="" />
+        <table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+          <tr>
+            <td valign="top">
+              
+              
+<!-- Start standard table -->
+<table align="center" width="100%" cellspacing="1" cellpadding="0" class="maintable">
+
+        <tr>
+                <td colspan="3" align="left" class="tableh1"><span class="statlink"><b><a href="index.php">相册首页</a> > <a href="index.php?cat=3">活动与主题 - 最新-2006.10.15</a> > <a href="thumbnails.php?album=13">1991年校庆百人分列式</a></b></span></td>
+        </tr>
+</table>
+<!-- End standard table -->
+
+        <img src="images/spacer.gif" width="1" height="7" border="" alt="" /><br />
+
+<!-- Start standard table -->
+<table align="center" width="100%" cellspacing="1" cellpadding="0" class="maintable">
+        <tr>
+                <td class="tableh1" colspan="4">
+                        <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td width="100%" class="statlink"><h2>1991年校庆百人分列式</h2></td>
+                                <td><img src="images/spacer.gif" width="1" alt="" /></td>
+                                <td class="sortorder_cell">
+                                        <table cellpadding="0" cellspacing="0">
+                                        <tr>
+                                                <td class="sortorder_options">标题</td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=13&amp;page=1&amp;sort=ta" title="根据标题排序 由小至大">&nbsp;+&nbsp;</a></span></td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=13&amp;page=1&amp;sort=td" title="根据标题排序 由大至小">&nbsp;-&nbsp;</a></span></td>
+                                        </tr>
+                                        <tr>
+                                                <td class="sortorder_options">文件名</td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=13&amp;page=1&amp;sort=na" title="根据名称排序 由小至大">&nbsp;+&nbsp;</a></span></td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=13&amp;page=1&amp;sort=nd" title="根据名称排序 由大至小">&nbsp;-&nbsp;</a></span></td>
+                                        </tr>
+                                        <tr>
+                                                <td class="sortorder_options">日期</td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=13&amp;page=1&amp;sort=da" title="根据日期排序 由远至近">&nbsp;+&nbsp;</a></span></td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=13&amp;page=1&amp;sort=dd" title="根据日期排序 由近至远">&nbsp;-&nbsp;</a></span></td>
+                                        </tr>
+                                        <tr>
+                                                <td class="sortorder_options">位置</td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=13&amp;page=1&amp;sort=pa" title="小到大排序">&nbsp;+&nbsp;</a></span></td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=13&amp;page=1&amp;sort=pd" title="大到小排序">&nbsp;-&nbsp;</a></span></td>
+                                        </tr>
+                                        </table>
+                                </td>
+                        </tr>
+                        </table>
+</td>
+        </tr>
+
+        <tr>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=13&amp;pos=0"><img src="albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%EF%BC%88%E5%8A%A8%E4%BD%9C%E5%8F%98%E6%8D%A2%E4%B8%AD_%E5%8F%98%E4%BA%94%E8%A7%92%E6%98%9F%EF%BC%89.jpg" class="image" width="100" height="72" border="0" alt="91年校庆百人分列式（动作变换中_变五角星）.jpg" title="文件名称=91年校庆百人分列式（动作变换中_变五角星）.jpg
+文件大小=129KB
+图片尺寸=1024x737
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">12 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=13&amp;pos=1"><img src="albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%EF%BC%88%E5%8F%8C%E5%9C%86%E5%BD%A2%EF%BC%89.jpg" class="image" width="100" height="72" border="0" alt="91年校庆百人分列式（双圆形）.jpg" title="文件名称=91年校庆百人分列式（双圆形）.jpg
+文件大小=154KB
+图片尺寸=1024x729
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">13 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=13&amp;pos=2"><img src="albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%EF%BC%88%E4%BA%94%E8%A7%92%E6%98%9F%E5%9B%BE%E6%A1%88%EF%BC%89.jpg" class="image" width="100" height="72" border="0" alt="91年校庆百人分列式（五角星图案）.jpg" title="文件名称=91年校庆百人分列式（五角星图案）.jpg
+文件大小=167KB
+图片尺寸=1024x731
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">11 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=13&amp;pos=3"><img src="albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%E5%90%8E%E5%9C%A8%E5%A4%A7%E7%A4%BC%E5%A0%82%E5%89%8D%E8%8D%89%E5%9D%AA%E4%B8%8A%E7%8B%82%E6%AC%A2.jpg" class="image" width="100" height="72" border="0" alt="91年校庆百人分列式后在大礼堂前草坪上狂欢.jpg" title="文件名称=91年校庆百人分列式后在大礼堂前草坪上狂欢.jpg
+文件大小=157KB
+图片尺寸=1024x734
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">14 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        </tr>
+        <tr>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=13&amp;pos=4"><img src="albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%EF%BC%8880%E5%91%A8%E5%B9%B4%EF%BC%89%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%E5%A4%A7%E5%9B%A2%E5%9C%86.jpg" class="image" width="100" height="72" border="0" alt="91年校庆（80周年）百人分列式大团圆.jpg" title="文件名称=91年校庆（80周年）百人分列式大团圆.jpg
+文件大小=148KB
+图片尺寸=1024x731
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">8 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=13&amp;pos=5"><img src="albums/userpics/10037/thumb_CIRCLE.JPG" class="image" width="100" height="72" border="0" alt="CIRCLE.JPG" title="文件名称=CIRCLE.JPG
+文件大小=183KB
+图片尺寸=1024x730
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">9 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=13&amp;pos=6"><img src="albums/userpics/10037/thumb_LATTER.JPG" class="image" width="100" height="72" border="0" alt="LATTER.JPG" title="文件名称=LATTER.JPG
+文件大小=494KB
+图片尺寸=1250x898
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">9 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=13&amp;pos=7"><img src="albums/userpics/10037/thumb_SIXLINE.JPG" class="image" width="100" height="73" border="0" alt="SIXLINE.JPG" title="文件名称=SIXLINE.JPG
+文件大小=811KB
+图片尺寸=1372x991
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">10 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        </tr>
+        <tr>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=13&amp;pos=8"><img src="albums/userpics/10037/thumb_SQUARE.JPG" class="image" width="100" height="71" border="0" alt="SQUARE.JPG" title="文件名称=SQUARE.JPG
+文件大小=460KB
+图片尺寸=1245x883
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">10 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+                <td valign="top" class="thumbnails" align="center">&nbsp;</td>
+
+                <td valign="top" class="thumbnails" align="center">&nbsp;</td>
+
+                <td valign="top" class="thumbnails" align="center">&nbsp;</td>
+
+        </tr>
+
+        <tr>
+                <td colspan="4" style="padding: 0px;">
+                        <table width="100%" cellspacing="0" cellpadding="0">
+                                <tr>
+                                       <td width="100%" align="left" valign="middle" class="tableh1_compact" style="white-space: nowrap"><b>9 张图片，共 1 页</b></td>
+
+                                </tr>
+                        </table>
+                </td>
+        </tr>
+</table>
+<!-- End standard table -->
+
+        <img src="images/spacer.gif" width="1" height="7" border="" alt="" /><br />
+<div class="footer" align="center" style="padding-top: 10px;">Powered by <a href="http://coppermine.sourceforge.net/" title="Coppermine Photo Gallery" rel="external">Coppermine Photo Gallery</a></div>
+              <div style="text-align:center;">
+              <div>
+			  <br />
+			  
+			  </div>
+			  </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <div id="vanity">
+      <a id="v_php" href="http://www.php.net/" target="_blank"></a>
+      <a id="v_mysql" href="http://www.mysql.com/" target="_blank"></a>
+      <a id="v_xhtml" href="http://validator.w3.org/check/referer" target="_blank"></a>
+      <a id="v_css" href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"></a>
+</div>
+<!--Coppermine Photo Gallery 1.4.3 (stable)-->
+</body>
+</html>

@@ -1,0 +1,337 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Pragma" content="no-cache" />
+<title>THUMB 相册 - 1990年代 - 昨天的故事</title>
+
+<link rel="stylesheet" href="themes/water_drop/style.css" type="text/css" />
+<script type="text/javascript" src="scripts.js"></script>
+<!-- $Id: template.html,v 1.9 2005/12/04 03:22:35 donnoman Exp $ -->
+</head>
+<body>
+  
+  <table width="100%" border="0" cellpadding="20" cellspacing="20">
+    <tr>
+      <td valign="top" style="border: 1px solid #CCD7E0; background-color: #FFFFFF;">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="100%" align="center">
+              <h1>THUMB 相册</h1>
+              <h3>用图片见证军乐队的风雨历程，用图片记录我们的军韵生活！</h3><br />
+                          <!-- BEGIN home -->
+        <a href="http://www.thumb.org.cn" title="回到THUMB网站首页">THUMB首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->  <!-- BEGIN home -->
+        <a href="/thumb/forum/" title="回到论坛首页">论坛首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->  <!-- BEGIN home -->
+        <a href="index.php" title="回到相册首页">相册首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->            <!-- BEGIN upload_pic -->
+        <a href="upload.php" title="上传图片至相册">上传图片</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END upload_pic -->      <!-- BEGIN login -->
+        <a href="login.php?referer=thumbnails.php%3Falbum%3D12" title="登录">登录</a> 
+  <!-- END login -->  <br />              <!-- BEGIN album_list -->
+        <a href="index.php?cat=3" title="返回相册目录">相册目录</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END album_list -->  <!-- BEGIN lastup -->
+        <a href="thumbnails.php?album=lastup&amp;cat=-12" title="浏览最新上传">最新上传</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END lastup -->  <!-- BEGIN lastcom -->
+        <a href="thumbnails.php?album=lastcom&amp;cat=-12" title="浏览最新留言">最新留言</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END lastcom -->  <!-- BEGIN topn -->
+        <a href="thumbnails.php?album=topn&amp;cat=-12" title="浏览热门的图片">热门图片</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END topn -->  <!-- BEGIN toprated -->
+        <a href="thumbnails.php?album=toprated&amp;cat=-12" title="浏览评分最高的图片">最高评分</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END toprated -->  <!-- BEGIN favpics -->
+        <a href="thumbnails.php?album=favpics" title="到我的最爱">我的最爱</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END favpics -->  <!-- BEGIN search -->
+        <a href="search.php" title="搜索相册">搜索</a> 
+  <!-- END search -->
+            </td>
+          </tr>
+        </table>
+        <img src="images/spacer.gif" width="1" height="15" alt="" />
+        <table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+          <tr>
+            <td valign="top">
+              
+              
+<!-- Start standard table -->
+<table align="center" width="100%" cellspacing="1" cellpadding="0" class="maintable">
+
+        <tr>
+                <td colspan="3" align="left" class="tableh1"><span class="statlink"><b><a href="index.php">相册首页</a> > <a href="index.php?cat=3">活动与主题 - 最新-2006.10.15</a> > <a href="thumbnails.php?album=12">1990年代 - 昨天的故事</a></b></span></td>
+        </tr>
+</table>
+<!-- End standard table -->
+
+        <img src="images/spacer.gif" width="1" height="7" border="" alt="" /><br />
+
+<!-- Start standard table -->
+<table align="center" width="100%" cellspacing="1" cellpadding="0" class="maintable">
+        <tr>
+                <td class="tableh1" colspan="4">
+                        <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td width="100%" class="statlink"><h2>1990年代 - 昨天的故事</h2></td>
+                                <td><img src="images/spacer.gif" width="1" alt="" /></td>
+                                <td class="sortorder_cell">
+                                        <table cellpadding="0" cellspacing="0">
+                                        <tr>
+                                                <td class="sortorder_options">标题</td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=12&amp;page=1&amp;sort=ta" title="根据标题排序 由小至大">&nbsp;+&nbsp;</a></span></td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=12&amp;page=1&amp;sort=td" title="根据标题排序 由大至小">&nbsp;-&nbsp;</a></span></td>
+                                        </tr>
+                                        <tr>
+                                                <td class="sortorder_options">文件名</td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=12&amp;page=1&amp;sort=na" title="根据名称排序 由小至大">&nbsp;+&nbsp;</a></span></td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=12&amp;page=1&amp;sort=nd" title="根据名称排序 由大至小">&nbsp;-&nbsp;</a></span></td>
+                                        </tr>
+                                        <tr>
+                                                <td class="sortorder_options">日期</td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=12&amp;page=1&amp;sort=da" title="根据日期排序 由远至近">&nbsp;+&nbsp;</a></span></td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=12&amp;page=1&amp;sort=dd" title="根据日期排序 由近至远">&nbsp;-&nbsp;</a></span></td>
+                                        </tr>
+                                        <tr>
+                                                <td class="sortorder_options">位置</td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=12&amp;page=1&amp;sort=pa" title="小到大排序">&nbsp;+&nbsp;</a></span></td>
+                                                <td class="sortorder_options"><span class="statlink"><a href="thumbnails.php?album=12&amp;page=1&amp;sort=pd" title="大到小排序">&nbsp;-&nbsp;</a></span></td>
+                                        </tr>
+                                        </table>
+                                </td>
+                        </tr>
+                        </table>
+</td>
+        </tr>
+
+        <tr>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=0"><img src="albums/userpics/10037/thumb_004.jpg" class="image" width="100" height="74" border="0" alt="004.jpg" title="文件名称=004.jpg
+文件大小=155KB
+图片尺寸=1419x1042
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">28 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=1"><img src="albums/userpics/10037/thumb_005.jpg" class="image" width="71" height="100" border="0" alt="005.jpg" title="文件名称=005.jpg
+文件大小=91KB
+图片尺寸=1017x1443
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">20 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=2"><img src="albums/userpics/10037/thumb_006.jpg" class="image" width="100" height="74" border="0" alt="006.jpg" title="文件名称=006.jpg
+文件大小=132KB
+图片尺寸=1425x1042
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">20 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=3"><img src="albums/userpics/10037/thumb_007.jpg" class="image" width="100" height="72" border="0" alt="007.jpg" title="文件名称=007.jpg
+文件大小=107KB
+图片尺寸=1425x1023
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">24 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        </tr>
+        <tr>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=4"><img src="albums/userpics/10037/thumb_008.jpg" class="image" width="100" height="73" border="0" alt="008.jpg" title="文件名称=008.jpg
+文件大小=308KB
+图片尺寸=1600x1158
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">27 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=5"><img src="albums/userpics/10037/thumb_009.jpg" class="image" width="100" height="72" border="0" alt="009.jpg" title="文件名称=009.jpg
+文件大小=331KB
+图片尺寸=1600x1144
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">24 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=6"><img src="albums/userpics/10037/thumb_010.jpg" class="image" width="100" height="72" border="0" alt="010.jpg" title="文件名称=010.jpg
+文件大小=314KB
+图片尺寸=1600x1144
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">25 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=7"><img src="albums/userpics/10037/thumb_011.jpg" class="image" width="100" height="68" border="0" alt="011.jpg" title="文件名称=011.jpg
+文件大小=225KB
+图片尺寸=1600x1086
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">24 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        </tr>
+        <tr>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=8"><img src="albums/userpics/10037/thumb_012.jpg" class="image" width="100" height="75" border="0" alt="012.jpg" title="文件名称=012.jpg
+文件大小=111KB
+图片尺寸=1024x760
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">32 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=9"><img src="albums/userpics/10037/thumb_013.jpg" class="image" width="100" height="73" border="0" alt="013.jpg" title="文件名称=013.jpg
+文件大小=282KB
+图片尺寸=1600x1167
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">24 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=10"><img src="albums/userpics/10037/thumb_014.jpg" class="image" width="100" height="73" border="0" alt="014.jpg" title="文件名称=014.jpg
+文件大小=383KB
+图片尺寸=2048x1475
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">24 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=12&amp;pos=11"><img src="albums/userpics/10037/thumb_015.jpg" class="image" width="72" height="100" border="0" alt="015.jpg" title="文件名称=015.jpg
+文件大小=100KB
+图片尺寸=737x1024
+加入日期=Oct 13, 2006"/><br /></a>
+                                        <span class="thumb_title">25 次查看</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        </tr>
+
+        <tr>
+                <td colspan="4" style="padding: 0px;">
+                        <table width="100%" cellspacing="0" cellpadding="0">
+                                <tr>
+                                       <td width="100%" align="left" valign="middle" class="tableh1_compact" style="white-space: nowrap"><b>45 张图片，共 4 页</b></td>
+<td><img src="images/spacer.gif" width="1" height="1" alt="" /></td>
+<td align="center" valign="middle" class="tableb_compact"><b>1</b></td><td><img src="images/spacer.gif" width="1" height="1" alt="" /></td>
+<td align="center" valign="middle" class="navmenu"><a href="thumbnails.php?album=12&amp;page=2"><b>2</b></a></td>
+<td><img src="images/spacer.gif" width="1" height="1" alt="" /></td>
+<td align="center" valign="middle" class="navmenu"><a href="thumbnails.php?album=12&amp;page=3"><b>3</b></a></td>
+<td><img src="images/spacer.gif" width="1" height="1" alt="" /></td>
+<td align="center" valign="middle" class="navmenu"><a href="thumbnails.php?album=12&amp;page=4"><b>4</b></a></td>
+
+                                </tr>
+                        </table>
+                </td>
+        </tr>
+</table>
+<!-- End standard table -->
+
+        <img src="images/spacer.gif" width="1" height="7" border="" alt="" /><br />
+<div class="footer" align="center" style="padding-top: 10px;">Powered by <a href="http://coppermine.sourceforge.net/" title="Coppermine Photo Gallery" rel="external">Coppermine Photo Gallery</a></div>
+              <div style="text-align:center;">
+              <div>
+			  <br />
+			  
+			  </div>
+			  </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <div id="vanity">
+      <a id="v_php" href="http://www.php.net/" target="_blank"></a>
+      <a id="v_mysql" href="http://www.mysql.com/" target="_blank"></a>
+      <a id="v_xhtml" href="http://validator.w3.org/check/referer" target="_blank"></a>
+      <a id="v_css" href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"></a>
+</div>
+<!--Coppermine Photo Gallery 1.4.3 (stable)-->
+</body>
+</html>

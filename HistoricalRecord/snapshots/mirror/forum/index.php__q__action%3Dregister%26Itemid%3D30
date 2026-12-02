@@ -1,0 +1,292 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+	<meta name="description" content="注册" />
+	<meta name="keywords" content="PHP, MySQL, bulletin, board, free, open, source, smf, simple, machines, forum" />
+	<script language="JavaScript" type="text/javascript" src="http://www.thumb.org.cn:8081/thumb/forum/Themes/default/script.js"></script>
+	<script language="JavaScript" type="text/javascript"><!--
+		var smf_theme_url = "http://www.thumb.org.cn:8081/thumb/forum/Themes/classic";
+		var smf_images_url = "http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images";
+	// --></script>
+	<title>注册</title>
+	<link rel="stylesheet" type="text/css" href="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/style.css" />
+	<link rel="help" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=help" target="_blank" />
+	<link rel="search" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=search" />
+	<link rel="contents" href="http://www.thumb.org.cn:8081/thumb/forum/index.php" />
+</head>
+<body>
+	<table cellspacing="0" cellpadding="0" border="0" align="center" width="95%" class="tborder">
+		<tr style="background-color: #ffffff;">
+			<td valign="middle" align="left"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/smflogo.gif" alt="" /></td>
+			<td valign="middle">
+				欢迎光临, <b>访客</b>. 请先 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login">登入</a> 或 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=register">注册一个账号</a>.
+				<br />十二月 01, 2006, 05:33:40 am
+			</td>
+		</tr>
+		<tr class="windowbg2">
+			<td colspan="2" valign="middle" align="center" class="tborder" style="border-width: 1px 0 0 0; font-size: smaller;">
+				<a href="http://www.thumb.org.cn"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/thumbhome.gif" alt="THUMB首页" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/cpg"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/album.gif" alt="THUMB相册" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/home.gif" alt="首页" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=help" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/help.gif" alt="说明" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=search"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/search.gif" alt="搜寻" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/login.gif" alt="登入" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=register"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/register.gif" alt="注册" border="0" /></a>
+			</td>
+		</tr>
+		<tr class="windowbg2">
+			<td colspan="2" height="24" class="tborder" style="border-width: 1px 0 0 0; padding-left: 1ex;">
+				<b>公告:</b> THUMB网站开通，论坛开通！请大家把 <a href="http://www.thumb.org.cn" target="_blank">www.thumb.org.cn</a>加入收藏 <img src="http://www.thumb.org.cn:8081/thumb/forum/Smileys/classic/smiley.gif" alt="Smiley" border="0" />
+			</td>
+		</tr>
+	</table>
+
+	<br />
+	<table cellspacing="0" cellpadding="10" border="0" align="center" width="95%" class="tborder">
+		<tr><td valign="top" bgcolor="#ffffff">
+<script language="JavaScript" type="text/javascript"><!--
+	function agreesubmit(el)
+	{
+		document.creator.regSubmit.disabled = !el.checked;
+	}
+	function defaultagree()
+	{
+		if (!document.creator.regagree.checked)
+		{
+			alert("请阅读并接受本论坛的使用规则.");
+			return false;
+		}
+		return true;
+	}
+// --></script>
+<form action="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=register2" method="post" name="creator" onsubmit="return defaultagree();">
+	<table border="0" width="100%" cellpadding="3" cellspacing="0" class="tborder">
+		<tr class="titlebg">
+			<td>注册 - 必须提供的项目</td>
+		</tr><tr class="windowbg">
+			<td width="100%">
+				<table cellpadding="3" cellspacing="0" border="0" width="100%">
+					<tr>
+						<td width="40%">
+							<b>请选择账号名称:</b>
+							<div class="smalltext">这只是登入用的用户账号. 您在登入论坛之后可到您的个人数据里改变您的昵称.</div>
+						</td>
+						<td>
+							<input type="text" name="user" size="20" maxlength="18" />
+						</td>
+					</tr><tr>
+						<td width="40%">
+							<b>电子邮件:</b>
+							<div class="smalltext">必须是有效的电子邮件信箱.</div>
+						</td>
+						<td>
+							<input type="text" name="email" size="30" />
+							<input type="checkbox" name="hideEmail" class="check" id="hideEmail" /> <label for="hideEmail">将电子邮件隐藏不对外公开?</label>
+						</td>
+					</tr><tr>
+						<td width="40%">
+							<b>输入密码:</b>
+						</td>
+						<td>
+							<input type="password" name="passwrd1" size="30" />
+						</td>
+					</tr><tr>
+						<td width="40%">
+							<b>确认密码:</b>
+						</td>
+						<td>
+							<input type="password" name="passwrd2" size="30" />
+						</td>
+					</tr>
+					
+					<tr>
+						<td width="40%">
+							<b>真实姓名<font color="red">(必须提供)</font>:</b>
+						</td>
+						<td>
+							<input type="text" name="MEMBER_REAL_NAME" size="30" />
+						</td>
+					</tr>
+					
+
+					<tr>
+						<td width="40%">
+							<b>所在院系:</b>
+						</td>
+						<td>
+							<input type="text" name="DEPARTMENT_YEAR" size="30" />
+						</td>
+					</tr>
+
+					<tr>
+						<td width="40%">
+							<b>入学年份:</b>
+						</td>
+						<td>
+							<select name="ENTER_SCHOOL_YEAR">
+
+<script type="text/javascript"> 
+    var i = 1916;
+    for (i = 1916; i < 2040; i++) {
+        if (i == 1994) {
+            document.write("<option value=\"" + i + "\" selected=\"selected\">" + i + "</option>");
+        } else {
+            document.write("<option value=\"" + i + "\">" + i + "</option>");   
+        }
+        
+    }
+</script>							
+							</select>
+						</td>
+					</tr>
+
+					<tr>
+						<td width="40%">
+							<b>乐器:</b>
+						</td>
+						<td>
+							<input type="text" name="INSTRUMENT" size="30" />
+						</td>
+					</tr>
+
+					<tr>
+						<td width="40%">
+							<b>入队年份:</b>
+						</td>
+						<td>
+							<select name="ENTRY_THUMB_YEAR">
+
+<script type="text/javascript"> 
+    var i = 1916;
+    for (i = 1916; i < 2040; i++) {
+        if (i == 1994) {
+            document.write("<option value=\"" + i + "\" selected=\"selected\">" + i + "</option>");
+        } else {
+            document.write("<option value=\"" + i + "\">" + i + "</option>");   
+        }
+        
+    }
+</script>							
+							</select>
+						</td>
+					</tr>
+					
+					<tr>
+						<td width="40%">
+							<b>性别:</b>
+						</td>
+						<td>
+							<select name="gender">
+										<option value="1" >
+											男
+										</option>
+										<option value="2" selected="selected">
+											女
+										</option>
+							</select>
+						</td>
+					</tr>
+
+					<tr>
+						<td width="40%">
+							<b>电话号码（手机）- <font color="orange">乐队内部存档，不会公开</font>:</b>
+						</td>
+						<td>
+							<input type="text" name="MOB_PHONE_NUM" size="30" />
+						</td>
+					</tr>
+
+					<tr>
+						<td width="40%">
+							<b>所在单位 - <font color="orange">不会公开</font>:</b>
+						</td>
+						<td>
+							<input type="text" name="INC_NAME_CN" size="30" />
+						</td>
+					</tr>
+
+					<tr>
+						<td width="40%">
+							<b>联系地址 - <font color="orange">不会公开</font>:</b>
+						</td>
+						<td>
+							<input type="text" name="INC_ADDRESS" size="60" />
+						</td>
+					</tr>
+
+
+
+				</table>
+			</td>
+		</tr>
+	</table>
+	<table width="100%" align="center" border="0" cellspacing="0" cellpadding="5" class="tborder" style="border-top: 0;">
+		<tr>
+			<td class="windowbg2" style="padding-top: 8px; padding-bottom: 8px;">
+				<font color="red"><br />
+    ！注意：点击“注册”后，目前因不明原因网站注册功能会比较慢，长时间不提示注册成功页面，但实际已经注册成功，所以你需要手动点击“登录”，试一下是否注册成功。<br />
+</font><br />
+    欢迎光临<b>thumb.org.cn</b>，这里是清华大学军乐队队友的聚集地，也是队友们的家。无论你是哪一年，以何种形式加入、参与清华大学军乐队的，我们都欢迎你在这里注册成为网站会员，不过你需要接受以下条款才行D： <br />
+<font color="brown"><br />
+    1. 在网站的活动要遵守国家法律(别给我们和你自己惹事 Q_Q)<br />
+      2. 多为军乐队提好建议，提有建设性的建议。<br />
+    3. 注册完成后，默念30遍“军乐队永远大旗不倒！”。（可以发文留念，哈哈）<br />
+</font><br />
+
+			</td>
+		</tr><tr>
+			<td align="center" class="windowbg2">
+				<label for="regagree"><input type="checkbox" name="regagree" onclick="agreesubmit(this);" class="check" id="regagree" /> <b>我接受</b></label>
+			</td>
+		</tr>
+	</table>
+	<br />
+	<div align="center">
+		<input type="submit" name="regSubmit" value="注册" />
+	</div>
+</form>
+<script language="JavaScript" type="text/javascript">
+	document.creator.regagree.checked = false;
+	document.creator.regSubmit.disabled = true;
+</script>
+		</td></tr>
+	</table>
+	<table cellspacing="0" cellpadding="0" border="0" align="center" width="95%">
+		<tr><td nowrap="nowrap" align="right">
+			<form action="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login2" method="post"><br />
+				<input type="text" name="user" size="7" />
+				<input type="password" name="passwrd" size="7" />
+				<select name="cookielength">
+					<option value="60">一小时</option>
+					<option value="1440">一天</option>
+					<option value="10080">一周</option>
+					<option value="302400">一个月</option>
+					<option value="-1" selected="selected">永远</option>
+				</select>
+				<input type="submit" value="登入" /><br />
+				请输入账号, 密码以及预计登入时间
+			</form>
+		</td></tr>
+	</table>
+	<br />
+
+	<table cellspacing="0" cellpadding="3" border="0" align="center" width="95%" class="tborder">
+		<tr style="background-color: #ffffff;">
+			<td width="28%" valign="middle" align="right">
+				<a href="http://www.mysql.com/" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/mysql.gif" alt="Powered by MySQL" width="88" height="31" border="0" /></a>
+				<a href="http://www.php.net/" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/php.gif" alt="Powered by PHP" width="88" height="31" border="0" /></a>
+			</td>
+			<td width="44%" valign="middle" align="center">
+				
+		<span class="smalltext" style="display: inline; visibility: visible; font-family: Verdana, Arial, sans-serif;">THUMB队友论坛&copy; 2004, <a href="http://www.smf.cn" title="SMF 中文开发者社区——简单就好">smf.cn</a> &amp; <a href="http://www.fmben.com" title="踏趣网">fmben.com</a><!--<a href="http://www.lewismedia.com/">Lewis Media</a>-->. 版权所有.<br />  Powered by <a href="http://www.simplemachines.org/" target="_blank">SMF 1.0.3</a> <a href="http://www.lewismedia.com/" target="_blank">Lewis Media</a>.
+
+		</span>
+			</td>
+			<td width="28%" valign="middle" align="left">
+				<a href="http://validator.w3.org/check/referer" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/valid-xhtml10.gif" alt="Valid XHTML 1.0!" width="88" height="31" border="0" /></a>
+				<a href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/valid-css.gif" alt="Valid CSS!" width="88" height="31" border="0" /></a>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>

@@ -1,0 +1,483 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+	<meta name="description" content="90-99级 响板" />
+	<meta name="keywords" content="PHP, MySQL, bulletin, board, free, open, source, smf, simple, machines, forum" />
+	<script language="JavaScript" type="text/javascript" src="http://www.thumb.org.cn:8081/thumb/forum/Themes/default/script.js"></script>
+	<script language="JavaScript" type="text/javascript"><!--
+		var smf_theme_url = "http://www.thumb.org.cn:8081/thumb/forum/Themes/classic";
+		var smf_images_url = "http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images";
+	// --></script>
+	<title>90-99级 响板</title>
+	<link rel="stylesheet" type="text/css" href="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/style.css" />
+	<link rel="help" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=help" target="_blank" />
+	<link rel="search" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=search" />
+	<link rel="contents" href="http://www.thumb.org.cn:8081/thumb/forum/index.php" />
+	<link rel="index" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=;board=4.0" />
+</head>
+<body>
+	<table cellspacing="0" cellpadding="0" border="0" align="center" width="95%" class="tborder">
+		<tr style="background-color: #ffffff;">
+			<td valign="middle" align="left"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/smflogo.gif" alt="" /></td>
+			<td valign="middle">
+				欢迎光临, <b>访客</b>. 请先 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login">登入</a> 或 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=register">注册一个账号</a>.
+				<br />十一月 28, 2006, 04:58:57 am
+			</td>
+		</tr>
+		<tr class="windowbg2">
+			<td colspan="2" valign="middle" align="center" class="tborder" style="border-width: 1px 0 0 0; font-size: smaller;">
+				<a href="http://www.thumb.org.cn"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/thumbhome.gif" alt="THUMB首页" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/cpg"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/album.gif" alt="THUMB相册" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/home.gif" alt="首页" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=help" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/help.gif" alt="说明" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=search"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/search.gif" alt="搜寻" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/login.gif" alt="登入" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=register"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/register.gif" alt="注册" border="0" /></a>
+			</td>
+		</tr>
+		<tr class="windowbg2">
+			<td colspan="2" height="24" class="tborder" style="border-width: 1px 0 0 0; padding-left: 1ex;">
+				<b>公告:</b> <font color="red">实名认证开始，请10月9日前注册的队友到 [个人资料] -> [账号相关设定]中填写详细个人信息。</font>
+			</td>
+		</tr>
+	</table>
+
+	<br />
+	<table cellspacing="0" cellpadding="10" border="0" align="center" width="95%" class="tborder">
+		<tr><td valign="top" bgcolor="#ffffff">
+<table width="100%" cellpadding="3" cellspacing="0">
+	<tr>
+		<td><a name="top"></a><span class="nav"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php" class="nav">THUMB队友论坛</a></b><br /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_side.gif" alt="|-" border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php#2" class="nav">THUMB队友之家</a></b><br /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_main.gif" alt="| " border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_side.gif" alt="|-" border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=4.0" class="nav">90-99级 响板</a></b></span></td>
+	</tr>
+</table>
+<table width="100%" cellpadding="3" cellspacing="0" border="0" class="tborder" style="border-width: 1px 1px 0 1px;">
+	<tr>
+		<td align="left" class="catbg" width="100%" height="30">
+			<table cellpadding="3" cellspacing="0" width="100%">
+				<tr>
+					<td><b>页:</b> [<b>1</b>] <a class="navPages" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=4.20">2</a> </td>
+					<td align="right" nowrap="nowrap" style="font-size: smaller;"></td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+</table>
+<table border="0" width="100%" cellspacing="1" cellpadding="4" class="bordercolor">
+	<tr class="titlebg">
+		<td width="9%" colspan="2"></td>
+		<td width="42%"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=4.0;sort=subject">标题</a></td>
+		<td width="14%"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=4.0;sort=starter">发表者</a></td>
+		<td width="4%" align="center"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=4.0;sort=replies">回应</a></td>
+		<td width="4%" align="center"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=4.0;sort=views">浏览</a></td>
+		<td width="22%"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=4.0;sort=last_post">最后一篇文章 <img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/sort_down.gif" alt="" border="0" /></a></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=58.0">0字班的第一名</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=91" title="观看会员资料 会员: xiamu">xiamu</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			3</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			52</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十一月 24, 2006, 09:49:21 am<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=31">thumblq</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=74.0">96圆号，报道！</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=119" title="观看会员资料 会员: 凌晨四点">凌晨四点</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			1</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			16</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十一月 23, 2006, 09:51:39 am<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=109">xuxiaoo</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=59.0">93的报个道</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=96" title="观看会员资料 会员: puzzy">puzzy</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			5</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			84</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十一月 04, 2006, 12:24:01 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48">xiaozhen</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/lamp.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=69.0">好像三字班的人气不够旺啊！</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=109" title="观看会员资料 会员: xuxiaoo">xuxiaoo</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			3</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			40</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十一月 04, 2006, 12:22:27 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48">xiaozhen</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=57.0">报个到，92级，物理系，次中音 - 林志荣</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=89" title="观看会员资料 会员: znzca">znzca</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			1</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			32</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 17, 2006, 11:58:47 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=36">muslov</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=60.0">97级打击 snaredrum 报到</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=98" title="观看会员资料 会员: snaredrum">snaredrum</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			1</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			24</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 17, 2006, 06:16:03 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=12">Ali</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=53.0">我来报道拉～～</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=82" title="观看会员资料 会员: zhoutao94">zhoutao94</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			0</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			26</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 15, 2006, 10:56:40 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=82">zhoutao94</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=50.0">灌水……</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=80" title="观看会员资料 会员: WhiteDove">WhiteDove</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			0</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			13</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 15, 2006, 03:06:16 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=80">WhiteDove</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=49.0">网上看到这篇文章。</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48" title="观看会员资料 会员: xiaozhen">xiaozhen</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			0</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			33</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 15, 2006, 01:12:44 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48">xiaozhen</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=47.0">发现msn不灵。不过看文字实况也挺不错。</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48" title="观看会员资料 会员: xiaozhen">xiaozhen</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			0</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			17</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 15, 2006, 12:03:18 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48">xiaozhen</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=45.0">97级长笛报到</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=77" title="观看会员资料 会员: silk">silk</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			0</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			28</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 14, 2006, 08:55:03 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=77">silk</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=41.0">96长笛也来报到吧</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=72" title="观看会员资料 会员: magicflute">magicflute</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			3</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			30</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 14, 2006, 04:08:59 am<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=21">horn</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=39.0">96 次中音 - horn 报到</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=21" title="观看会员资料 会员: horn">horn</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			3</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			34</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 12, 2006, 10:04:59 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=21">horn</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=31.0">98级黑管报道</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=59" title="观看会员资料 会员: coco">coco</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			2</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			33</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 12, 2006, 07:05:50 am<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=63">KKW</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=30.0">还没有按声部排列的啊</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=59" title="观看会员资料 会员: coco">coco</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			1</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			25</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 10, 2006, 03:51:06 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=20">Presley</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=9.0">次中音chen1221前来报到！</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=24" title="观看会员资料 会员: chen1221">chen1221</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			2</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			48</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 10, 2006, 03:50:50 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=20">Presley</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=15.0">99黑管声部Clarice前来报到~</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=42" title="观看会员资料 会员: Clarice">Clarice</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			2</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			35</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 10, 2006, 03:50:36 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=20">Presley</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=25.0">[95级]打击congas前来报到</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=51" title="观看会员资料 会员: congas">congas</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			1</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			36</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 10, 2006, 03:50:25 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=20">Presley</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=22.0">95长号报道。</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48" title="观看会员资料 会员: xiaozhen">xiaozhen</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			2</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			38</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 10, 2006, 03:50:07 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=20">Presley</a></span></td>
+	</tr>
+	<tr>
+		<td class="windowbg2" valign="middle" align="center" width="5%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" /></td>
+		<td class="windowbg2" valign="middle" align="center" width="4%">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" align="middle" /></td>
+		<td class="windowbg" valign="middle" width="42%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=16.0">99 bB sax tenorhans 报道</a>  <span class="smalltext"></span></td>
+		<td class="windowbg2" valign="middle" width="14%">
+			<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=44" title="观看会员资料 会员: tenorhans">tenorhans</a></td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			2</td>
+		<td class="windowbg" valign="middle" width="4%" align="center">
+			34</td>
+		<td class="windowbg2" valign="middle" width="22%">
+			<span class="smalltext">十月 10, 2006, 03:47:27 pm<br />由 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=20">Presley</a></span></td>
+	</tr>
+</table>
+<table width="100%" cellpadding="3" cellspacing="0" border="0" class="tborder" style="border-width: 0 1px 1px 1px;">
+	<tr>
+		<td align="left" class="catbg" width="100%" height="30">
+			<table cellpadding="3" cellspacing="0" width="100%">
+				<tr>
+					<td><a name="bot"></a><b>页:</b> [<b>1</b>] <a class="navPages" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=4.20">2</a> </td>
+					<td align="right" nowrap="nowrap" style="font-size: smaller;"></td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+</table>
+<table cellpadding="0" cellspacing="0" width="100%">
+	<tr>
+		<td class="smalltext" align="left" style="padding-top: 1ex;">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/my_normal_post.gif" alt="" align="middle" /> 您曾经参与过的主题<br />
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" align="middle" /> 一般的主题<br />
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/hot_post.gif" alt="" align="middle" /> 热门文章 (超过 15 篇回应)<br />
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/veryhot_post.gif" alt="" align="middle" /> 超热门文章 (超过 25篇回应)
+		</td>
+		<td class="smalltext" align="left" valign="top" style="padding-top: 1ex;">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post_locked.gif" alt="" align="middle" /> 锁定的主题<br />
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post_sticky.gif" alt="" align="middle" /> 顶置的主题<br />
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_poll.gif" alt="" align="middle" /> 投票
+		</td>
+		<td class="smalltext" align="right" valign="middle">
+			<form action="http://www.thumb.org.cn:8081/thumb/forum/index.php" method="get" name="jumptoForm">
+				<label for="jumpto">跳到</label>:
+				<select name="jumpto" id="jumpto" onchange="if (this.options[this.selectedIndex].value) window.location.href='http://www.thumb.org.cn:8081/thumb/forum/index.php' + this.options[this.selectedIndex].value;">
+					<option value="">请选择一个目的地:</option>
+					<option value="" disabled="disabled">-----------------------------</option>
+					<option value="#1">本站站务</option>
+					<option value="" disabled="disabled">-----------------------------</option>
+					<option value="?board=1.0"> => 关于本站建设的讨论区</option>
+					<option value="" disabled="disabled">-----------------------------</option>
+					<option value="#2">THUMB队友之家</option>
+					<option value="" disabled="disabled">-----------------------------</option>
+					<option value="?board=2.0"> => 军乐特快</option>
+					<option value="?board=5.0"> => 00级以后 新生代</option>
+					<option value="?board=4.0" selected="selected"> => 90-99级 响板</option>
+					<option value="?board=3.0"> => 80-89级 老树皮</option>
+					<option value="?board=6.0"> => 79级以前 年轮</option>
+				</select>&nbsp;
+				<input type="button" value="go" onclick="if (document.jumptoForm.jumpto.options[document.jumptoForm.jumpto.selectedIndex].value) window.location.href = 'http://www.thumb.org.cn:8081/thumb/forum/index.php' + document.jumptoForm.jumpto.options[document.jumptoForm.jumpto.selectedIndex].value;" />
+			</form>
+		</td>
+	</tr>
+</table>
+		</td></tr>
+	</table>
+	<table cellspacing="0" cellpadding="0" border="0" align="center" width="95%">
+		<tr><td nowrap="nowrap" align="right">
+			<form action="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login2" method="post"><br />
+				<input type="text" name="user" size="7" />
+				<input type="password" name="passwrd" size="7" />
+				<select name="cookielength">
+					<option value="60">一小时</option>
+					<option value="1440">一天</option>
+					<option value="10080">一周</option>
+					<option value="302400">一个月</option>
+					<option value="-1" selected="selected">永远</option>
+				</select>
+				<input type="submit" value="登入" /><br />
+				请输入账号, 密码以及预计登入时间
+			</form>
+		</td></tr>
+	</table>
+	<br />
+
+	<table cellspacing="0" cellpadding="3" border="0" align="center" width="95%" class="tborder">
+		<tr style="background-color: #ffffff;">
+			<td width="28%" valign="middle" align="right">
+				<a href="http://www.mysql.com/" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/mysql.gif" alt="Powered by MySQL" width="88" height="31" border="0" /></a>
+				<a href="http://www.php.net/" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/php.gif" alt="Powered by PHP" width="88" height="31" border="0" /></a>
+			</td>
+			<td width="44%" valign="middle" align="center">
+				
+		<span class="smalltext" style="display: inline; visibility: visible; font-family: Verdana, Arial, sans-serif;">THUMB队友论坛&copy; 2004, <a href="http://www.smf.cn" title="SMF 中文开发者社区——简单就好">smf.cn</a> &amp; <a href="http://www.fmben.com" title="踏趣网">fmben.com</a><!--<a href="http://www.lewismedia.com/">Lewis Media</a>-->. 版权所有.<br />  Powered by <a href="http://www.simplemachines.org/" target="_blank">SMF 1.0.3</a> <a href="http://www.lewismedia.com/" target="_blank">Lewis Media</a>.
+
+		</span>
+			</td>
+			<td width="28%" valign="middle" align="left">
+				<a href="http://validator.w3.org/check/referer" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/valid-xhtml10.gif" alt="Valid XHTML 1.0!" width="88" height="31" border="0" /></a>
+				<a href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/valid-css.gif" alt="Valid CSS!" width="88" height="31" border="0" /></a>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>

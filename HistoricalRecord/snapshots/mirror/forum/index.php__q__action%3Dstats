@@ -1,0 +1,519 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+	<meta name="description" content="THUMB队友论坛 - 统计资料中心" />
+	<meta name="keywords" content="PHP, MySQL, bulletin, board, free, open, source, smf, simple, machines, forum" />
+	<script language="JavaScript" type="text/javascript" src="http://www.thumb.org.cn:8081/thumb/forum/Themes/default/script.js"></script>
+	<script language="JavaScript" type="text/javascript"><!--
+		var smf_theme_url = "http://www.thumb.org.cn:8081/thumb/forum/Themes/classic";
+		var smf_images_url = "http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images";
+	// --></script>
+	<title>THUMB队友论坛 - 统计资料中心</title>
+	<link rel="stylesheet" type="text/css" href="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/style.css" />
+	<link rel="help" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=help" target="_blank" />
+	<link rel="search" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=search" />
+	<link rel="contents" href="http://www.thumb.org.cn:8081/thumb/forum/index.php" />
+</head>
+<body>
+	<table cellspacing="0" cellpadding="0" border="0" align="center" width="95%" class="tborder">
+		<tr style="background-color: #ffffff;">
+			<td valign="middle" align="left"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/smflogo.gif" alt="" /></td>
+			<td valign="middle">
+				欢迎光临, <b>访客</b>. 请先 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login">登入</a> 或 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=register">注册一个账号</a>.
+				<br />十一月 29, 2006, 02:33:44 am
+			</td>
+		</tr>
+		<tr class="windowbg2">
+			<td colspan="2" valign="middle" align="center" class="tborder" style="border-width: 1px 0 0 0; font-size: smaller;">
+				<a href="http://www.thumb.org.cn"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/thumbhome.gif" alt="THUMB首页" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/cpg"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/album.gif" alt="THUMB相册" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/home.gif" alt="首页" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=help" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/help.gif" alt="说明" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=search"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/search.gif" alt="搜寻" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/login.gif" alt="登入" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=register"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/register.gif" alt="注册" border="0" /></a>
+			</td>
+		</tr>
+		<tr class="windowbg2">
+			<td colspan="2" height="24" class="tborder" style="border-width: 1px 0 0 0; padding-left: 1ex;">
+				<b>公告:</b> THUMB网站开通，论坛开通！请大家把 <a href="http://www.thumb.org.cn" target="_blank">www.thumb.org.cn</a>加入收藏 <img src="http://www.thumb.org.cn:8081/thumb/forum/Smileys/classic/smiley.gif" alt="Smiley" border="0" />
+			</td>
+		</tr>
+	</table>
+
+	<br />
+	<table cellspacing="0" cellpadding="10" border="0" align="center" width="95%" class="tborder">
+		<tr><td valign="top" bgcolor="#ffffff">
+		<table width="100%" cellpadding="3" cellspacing="0">
+			<tr>
+				<td><span class="nav"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php" class="nav">THUMB队友论坛</a></b><br /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_side.gif" alt="|-" border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=stats" class="nav">统计资料中心</a></b></span></td>
+			</tr>
+		</table>
+		<table border="0" width="100%" cellspacing="1" cellpadding="4" class="bordercolor">
+			<tr class="titlebg">
+				<td align="center" colspan="4">THUMB队友论坛 - 统计资料中心</td>
+			</tr>
+			<tr>
+				<td class="catbg" colspan="4"><b>一般数据</b></td>
+			</tr><tr>
+				<td class="windowbg" width="20" valign="middle" align="center"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/stats_info.gif" border="0" width="20" height="20" alt="" /></td>
+				<td class="windowbg2" valign="top">
+					<table border="0" cellpadding="1" cellspacing="0" width="100%">
+						<tr>
+							<td nowrap="nowrap">总会员人数:</td>
+							<td align="right">105</td>
+						</tr><tr>
+							<td nowrap="nowrap">总文章数:</td>
+							<td align="right">248</td>
+						</tr><tr>
+							<td nowrap="nowrap">总主题数:</td>
+							<td align="right">75</td>
+						</tr><tr>
+							<td nowrap="nowrap">总分类数量:</td>
+							<td align="right">2</td>
+						</tr><tr>
+							<td nowrap="nowrap">在线人数:</td>
+							<td align="right">2</td>
+						</tr><tr>
+							<td nowrap="nowrap" valign="top">最高在线人数:</td>
+							<td align="right">9 - 九月 18, 2006, 05:40:41 pm</td>
+						</tr><tr>
+							<td nowrap="nowrap">今日上线人数:</td>
+							<td align="right"></td>
+						</tr>
+					</table>
+				</td>
+				<td class="windowbg" width="20" valign="middle" align="center"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/stats_info.gif" border="0" width="20" height="20" alt="" /></td>
+				<td class="windowbg2" valign="top">
+					<table border="0" cellpadding="1" cellspacing="0" width="100%">
+						<tr>
+							<td nowrap="nowrap">平均每日注册人数:</td>
+							<td align="right">1.51</td>
+						</tr><tr>
+							<td nowrap="nowrap">平均每日文章数:</td>
+							<td align="right">3.36</td>
+						</tr><tr>
+							<td nowrap="nowrap">平均每日主题数:</td>
+							<td align="right">1.03</td>
+						</tr><tr>
+							<td nowrap="nowrap">版面总计:</td>
+							<td align="right">6</td>
+						</tr><tr>
+							<td nowrap="nowrap">最新注册会员:</td>
+							<td align="right"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=120"><b>angelina7107</b></a></td>
+						</tr><tr>
+							<td nowrap="nowrap">平均每日上线人数:</td>
+							<td align="right">2.32</td>
+						</tr><tr>
+							<td nowrap="nowrap">男女比率:</td>
+							<td align="right">2.4:1</td>
+						</tr>
+					</table>
+				</td>
+			</tr><tr>
+				<td class="catbg" colspan="2" width="50%"><b>发表者前十名</b></td>
+				<td class="catbg" colspan="2" width="50%"><b>版面前十名</b></td>
+			</tr><tr>
+				<td class="windowbg" width="20" valign="middle" align="center"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/stats_posters.gif" border="0" width="20" height="20" alt="" /></td>
+				<td class="windowbg2" width="50%" valign="top">
+					<table border="0" cellpadding="1" cellspacing="0" width="100%">
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=36">muslov</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="100" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">50</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=20">Presley</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="98" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">49</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48">xiaozhen</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="30" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">15</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=27">arki</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="28" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">14</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=109">xuxiaoo</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="18" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">9</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=64">renjia</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="16" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">8</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=88">zidoor</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="12" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">6</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=110">颜小猪头欣</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="10" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">5</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=43">mia</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="10" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">5</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=85">songtao</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="8" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">4</td>
+						</tr>
+					</table>
+				</td>
+				<td class="windowbg" width="20" valign="middle" align="center"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/stats_board.gif" width="20" height="20" alt="" border="0" /></td>
+				<td class="windowbg2" width="50%" valign="top">
+					<table border="0" cellpadding="1" cellspacing="0" width="100%">
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=2.0">军乐特快</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="100" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">89</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=4.0">90-99级 响板</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="66" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">59</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=1.0">关于本站建设的讨论区</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="40" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">36</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=5.0">00级以后 新生代</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="40" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">36</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=3.0">80-89级 老树皮</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="31" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">28</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=6.0">79级以前 年轮</a></td>
+							<td width="20%" align="left" valign="top">&nbsp;</td>
+							<td width="20%" align="right" valign="top">0</td>
+						</tr>
+					</table>
+				</td>
+			</tr><tr>
+				<td class="catbg" colspan="2" width="50%"><b>最多回复的前十篇主题</b></td>
+				<td class="catbg" colspan="2" width="50%"><b>最多阅读的前十篇主题</b></td>
+			</tr><tr>
+				<td class="windowbg" width="20" valign="middle" align="center"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/stats_replies.gif" border="0" width="20" height="20" alt="" /></td>
+				<td class="windowbg2" width="50%" valign="top">
+					<table border="0" cellpadding="1" cellspacing="0" width="100%">
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=10.0">arki来测试</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="100" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">25</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=8.0">第一</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="48" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">12</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=27.0">最嫩的老树皮，哈哈</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="40" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">10</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=20.0">向老同志们问个好~</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="32" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">8</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=35.0">关于个人相册的上限</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="28" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">7</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=3.0">关于本论坛的版面设置，大家有何建议</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="20" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">5</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=29.0">关于相册</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="20" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">5</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=59.0">93的报个道</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="20" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">5</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=64.0">有生以来第一次发文就献给了thumb</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="20" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">5</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=37.0">更新记录 06.10.11</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="16" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">4</td>
+						</tr>
+					</table>
+				</td>
+				<td class="windowbg" width="20" valign="middle" align="center"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/stats_views.gif" width="20" height="20" alt="" border="0" /></td>
+				<td class="windowbg2" width="50%" valign="top">
+					<table border="0" cellpadding="1" cellspacing="0" width="100%">
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=10.0">arki来测试</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="100" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">177</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=8.0">第一</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="54" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">95</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=20.0">向老同志们问个好~</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="53" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">94</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=27.0">最嫩的老树皮，哈哈</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="52" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">92</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=59.0">93的报个道</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="50" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">88</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=35.0">关于个人相册的上限</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="46" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">82</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=42.0">在老照片里找找你自己！</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="38" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">67</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=5.0">部分字体特小的可考虑适当调大些</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="33" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">59</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=19.0">热烈祝贺开站~</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="32" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">56</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=58.0">0字班的第一名</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="31" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">54</td>
+						</tr>
+					</table>
+				</td>
+			</tr><tr>
+				<td class="catbg" colspan="2" width="50%"><b>最多主题发起者</b></td>
+				<td class="catbg" colspan="2" width="50%"><b>最久上线会员</b></td>
+			</tr><tr>
+				<td class="windowbg" width="20" valign="middle" align="center"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/stats_replies.gif" border="0" width="20" height="20" alt="" /></td>
+				<td class="windowbg2" width="50%" valign="top">
+					<table border="0" cellpadding="1" cellspacing="0" width="100%">
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=36">muslov</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="100" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">11</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48">xiaozhen</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="45" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">5</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=20">Presley</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="36" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">4</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=27">arki</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="18" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">2</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=42">Clarice</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="18" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">2</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=43">mia</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="18" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">2</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=59">coco</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="18" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">2</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=80">WhiteDove</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="18" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">2</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=82">zhoutao94</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="18" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">2</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=117">purplepolly</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="18" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top">2</td>
+						</tr>
+					</table>
+				</td>
+				<td class="windowbg" width="20" valign="middle" align="center" nowrap="nowrap"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/stats_views.gif" width="20" height="20" alt="" border="0" /></td>
+				<td class="windowbg2" width="50%" valign="top">
+					<table border="0" cellpadding="1" cellspacing="0" width="100%">
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=48">xiaozhen</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="100" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">5时 39分</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=3">小民变大民</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="99" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">5时 36分</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=27">arki</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="67" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">3时 47分</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=36">muslov</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="59" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">3时 19分</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=1">admin</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="32" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">1时 47分</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=20">Presley</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="28" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">1时 35分</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=37">thumb</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="23" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">1时 18分</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=98">snaredrum</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="19" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">1时 4分</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=109">xuxiaoo</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="15" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">52分</td>
+						</tr>
+						<tr>
+							<td width="60%" valign="top"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=31">thumblq</a></td>
+							<td width="20%" align="left" valign="top"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/bar.gif" width="15" height="15" alt="" border="0" /></td>
+							<td width="20%" align="right" valign="top" nowrap="nowrap">50分</td>
+						</tr>
+					</table>
+				</td>
+			</tr><tr>
+				<td class="catbg" colspan="4"><b>论坛历史纪录</b></td>
+			</tr><tr>
+				<td class="windowbg" width="20" valign="middle" align="center"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/stats_history.gif" border="0" width="20" height="20" alt="" /></td>
+				<td class="windowbg2" colspan="4">
+					<table border="0" width="100%" cellspacing="1" cellpadding="4" class="tborder" style="margin-bottom: 1ex;">
+						<tr class="titlebg" valign="middle" align="center">
+							<td>每月概况统计</td>
+							<td>新主题</td>
+							<td>新文章</td>
+							<td>新会员</td>
+							<td>最高在线人数</td>
+						</tr>
+						<tr class="windowbg2" valign="middle">
+							<th align="left">
+								<a name="200611" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=stats;expand=200611#200611"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/expand.gif" alt="" border="0" /></a> <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=stats;expand=200611#200611">十一月 2006</a>
+							</th>
+							<th align="center">8</th>
+							<th align="center">18</th>
+							<th align="center">9</th>
+							<th align="center">4</th>
+						</tr>
+						<tr class="windowbg2" valign="middle">
+							<th align="left">
+								<a name="200610" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=stats;expand=200610#200610"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/expand.gif" alt="" border="0" /></a> <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=stats;expand=200610#200610">十月 2006</a>
+							</th>
+							<th align="center">64</th>
+							<th align="center">227</th>
+							<th align="center">98</th>
+							<th align="center">6</th>
+						</tr>
+						<tr class="windowbg2" valign="middle">
+							<th align="left">
+								<a name="200609" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=stats;expand=200609#200609"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/expand.gif" alt="" border="0" /></a> <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=stats;expand=200609#200609">九月 2006</a>
+							</th>
+							<th align="center">4</th>
+							<th align="center">4</th>
+							<th align="center">5</th>
+							<th align="center">9</th>
+						</tr>
+					</table>
+				</td>
+			</tr>
+		</table>
+		</td></tr>
+	</table>
+	<table cellspacing="0" cellpadding="0" border="0" align="center" width="95%">
+		<tr><td nowrap="nowrap" align="right">
+			<form action="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login2" method="post"><br />
+				<input type="text" name="user" size="7" />
+				<input type="password" name="passwrd" size="7" />
+				<select name="cookielength">
+					<option value="60">一小时</option>
+					<option value="1440">一天</option>
+					<option value="10080">一周</option>
+					<option value="302400">一个月</option>
+					<option value="-1" selected="selected">永远</option>
+				</select>
+				<input type="submit" value="登入" /><br />
+				请输入账号, 密码以及预计登入时间
+			</form>
+		</td></tr>
+	</table>
+	<br />
+
+	<table cellspacing="0" cellpadding="3" border="0" align="center" width="95%" class="tborder">
+		<tr style="background-color: #ffffff;">
+			<td width="28%" valign="middle" align="right">
+				<a href="http://www.mysql.com/" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/mysql.gif" alt="Powered by MySQL" width="88" height="31" border="0" /></a>
+				<a href="http://www.php.net/" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/php.gif" alt="Powered by PHP" width="88" height="31" border="0" /></a>
+			</td>
+			<td width="44%" valign="middle" align="center">
+				
+		<span class="smalltext" style="display: inline; visibility: visible; font-family: Verdana, Arial, sans-serif;">THUMB队友论坛&copy; 2004, <a href="http://www.smf.cn" title="SMF 中文开发者社区——简单就好">smf.cn</a> &amp; <a href="http://www.fmben.com" title="踏趣网">fmben.com</a><!--<a href="http://www.lewismedia.com/">Lewis Media</a>-->. 版权所有.<br />  Powered by <a href="http://www.simplemachines.org/" target="_blank">SMF 1.0.3</a> <a href="http://www.lewismedia.com/" target="_blank">Lewis Media</a>.
+
+		</span>
+			</td>
+			<td width="28%" valign="middle" align="left">
+				<a href="http://validator.w3.org/check/referer" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/valid-xhtml10.gif" alt="Valid XHTML 1.0!" width="88" height="31" border="0" /></a>
+				<a href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/valid-css.gif" alt="Valid CSS!" width="88" height="31" border="0" /></a>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>

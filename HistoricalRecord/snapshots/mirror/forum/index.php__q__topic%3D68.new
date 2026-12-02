@@ -1,0 +1,357 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=gb2312" />
+	<meta name="description" content="怎么没办法上传照片啊？" />
+	<meta name="keywords" content="PHP, MySQL, bulletin, board, free, open, source, smf, simple, machines, forum" />
+	<script language="JavaScript" type="text/javascript" src="http://www.thumb.org.cn:8081/thumb/forum/Themes/default/script.js"></script>
+	<script language="JavaScript" type="text/javascript"><!--
+		var smf_theme_url = "http://www.thumb.org.cn:8081/thumb/forum/Themes/classic";
+		var smf_images_url = "http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images";
+	// --></script>
+	<title>怎么没办法上传照片啊？</title>
+	<link rel="stylesheet" type="text/css" href="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/style.css" />
+	<link rel="help" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=help" target="_blank" />
+	<link rel="search" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=search" />
+	<link rel="contents" href="http://www.thumb.org.cn:8081/thumb/forum/index.php" />
+	<link rel="prev" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=;topic=68.0;prev_next=prev" />
+	<link rel="next" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=;topic=68.0;prev_next=next" />
+	<link rel="index" href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=;board=3.0" />
+</head>
+<body>
+	<table cellspacing="0" cellpadding="0" border="0" align="center" width="95%" class="tborder">
+		<tr style="background-color: #ffffff;">
+			<td valign="middle" align="left"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/smflogo.gif" alt="" /></td>
+			<td valign="middle">
+				欢迎光临, <b>访客</b>. 请先 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login">登入</a> 或 <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=register">注册一个账号</a>.
+				<br />十一月 30, 2006, 02:16:01 pm
+			</td>
+		</tr>
+		<tr class="windowbg2">
+			<td colspan="2" valign="middle" align="center" class="tborder" style="border-width: 1px 0 0 0; font-size: smaller;">
+				<a href="http://www.thumb.org.cn"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/thumbhome.gif" alt="THUMB首页" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/cpg"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/album.gif" alt="THUMB相册" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/home.gif" alt="首页" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=help" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/help.gif" alt="说明" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=search"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/search.gif" alt="搜寻" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/login.gif" alt="登入" border="0" /></a> 
+				<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=register"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/register.gif" alt="注册" border="0" /></a>
+			</td>
+		</tr>
+		<tr class="windowbg2">
+			<td colspan="2" height="24" class="tborder" style="border-width: 1px 0 0 0; padding-left: 1ex;">
+				<b>公告:</b> THUMB网站开通，论坛开通！请大家把 <a href="http://www.thumb.org.cn" target="_blank">www.thumb.org.cn</a>加入收藏 <img src="http://www.thumb.org.cn:8081/thumb/forum/Smileys/classic/smiley.gif" alt="Smiley" border="0" />
+			</td>
+		</tr>
+	</table>
+
+	<br />
+	<table cellspacing="0" cellpadding="10" border="0" align="center" width="95%" class="tborder">
+		<tr><td valign="top" bgcolor="#ffffff">
+<a name="top"></a>
+<a name="msg220"></a>
+<table width="100%" cellpadding="3" cellspacing="0">
+	<tr>
+		<td valign="bottom"><span class="nav"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php" class="nav">THUMB队友论坛</a></b><br /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_side.gif" alt="|-" border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php#2" class="nav">THUMB队友之家</a></b><br /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_main.gif" alt="| " border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_side.gif" alt="|-" border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?board=3.0" class="nav">80-89级 老树皮</a></b><br /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_main.gif" alt="| " border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_main.gif" alt="| " border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/linktree_side.gif" alt="|-" border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/folder_open.gif" alt="+" border="0" />&nbsp; <b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68.0" class="nav">怎么没办法上传照片啊？</a></b></span></td>
+		<td valign="bottom" align="right" class="smalltext">
+			<span class="nav"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68.0;prev_next=prev">&laquo; 上一篇主题</a> <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68;prev_next=next">下一篇主题 &raquo;</a></span>
+		</td>
+	</tr>
+</table>
+<table width="100%" cellpadding="3" cellspacing="0" border="0" class="tborder" style="border-bottom: 0;">
+	<tr>
+		<td align="left" class="catbg" width="100%" height="35">
+			<table cellpadding="3" cellspacing="0" width="100%">
+				<tr>
+					<td>
+						<b>页:</b> [<b>1</b>] 
+					</td>
+					<td align="right" style="font-size: smaller;"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=printpage;topic=68.0" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/print.gif" alt="打印" border="0" /></a></td>
+				</tr>
+			</table>
+		</td>
+	</tr>
+</table>
+<table cellpadding="3" cellspacing="0" border="0" width="100%" align="center" class="tborder" style="border-bottom: 0;">
+	<tr class="titlebg">
+		<td valign="middle" align="left" width="15%" style="padding-left: 6px;">
+			<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/topic/normal_post.gif" alt="" />
+			作者
+		</td>
+		<td valign="middle" align="left" width="85%" style="padding-left: 6px;">
+			主题: 怎么没办法上传照片啊？ &nbsp;(阅读 49 次)
+		</td>
+	</tr>
+</table>
+<table cellpadding="0" cellspacing="0" border="0" width="100%" class="bordercolor">
+	<tr><td style="padding: 1px 1px 0 1px;">
+		<table cellpadding="3" cellspacing="0" border="0" width="100%">
+			<tr><td class="windowbg">
+				<table width="100%" cellpadding="5" cellspacing="0">
+					<tr>
+						<td valign="top" width="15%" rowspan="2">
+							<b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=64" title="观看会员资料 会员: renjia">renjia</a></b><br />
+							<span class="smalltext">
+								学员班<br />
+								<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/star.gif" alt="*" border="0" /><br />
+								文章: 8<br />
+								<br />
+								<br />
+								
+								
+								
+								<br />
+								<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=64"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/profile_sm.gif" alt="查看个人资料" title="查看个人资料" border="0" /></a>
+							</span>
+						</td>
+						<td valign="top" width="85%" height="100%">
+							<table width="100%" border="0"><tr>
+								<td align="left" valign="middle"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68.msg220#msg220"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" /></a></td>
+								<td align="left" valign="middle">
+									<b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68.msg220#msg220">怎么没办法上传照片啊？</a></b><br />
+									<span class="smalltext">&#171; <b> 于:</b> 十月 27, 2006, 12:30:46 am &#187;</span></td>
+								<td align="right" valign="bottom" height="20" nowrap="nowrap" style="font-size: smaller;">
+								</td>
+							</tr></table>
+							<hr width="100%" size="1" class="hrcolor" />
+							这个论坛不会用呢，有一些军乐队老照片想上传上来给大家分享，可是搞了半天也没找到上传的地方。<br />在个人资料里想贴一张自己的头像也总是失败。<br />真是老树皮了！唉！
+						</td>
+					</tr>
+					<tr>
+						<td valign="bottom" class="smalltext">
+							<table width="100%" border="0"><tr>
+								<td align="left" colspan="2" class="smalltext">
+								</td>
+							</tr><tr>
+								<td align="left" valign="bottom" class="smalltext">
+								</td>
+								<td align="right" valign="bottom" class="smalltext">
+									<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/ip.gif" alt="" border="0" />
+									已记录
+								</td>
+							</tr></table>
+						</td>
+					</tr>
+				</table>
+			</td></tr>
+		</table>
+	</td></tr>
+	<tr><td style="padding: 1px 1px 0 1px;">
+		<a name="msg229"></a>
+		<table cellpadding="3" cellspacing="0" border="0" width="100%">
+			<tr><td class="windowbg2">
+				<table width="100%" cellpadding="5" cellspacing="0">
+					<tr>
+						<td valign="top" width="15%" rowspan="2">
+							<b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=36" title="观看会员资料 会员: muslov">muslov</a></b><br />
+							<span class="smalltext">
+								二队<br />
+								<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/star.gif" alt="*" border="0" /><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/star.gif" alt="*" border="0" /><br />
+								文章: 50<br />
+								<br />
+								<br />
+								hiahia<br />
+								<br />
+								
+								
+								
+								<br />
+								<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=36"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/profile_sm.gif" alt="查看个人资料" title="查看个人资料" border="0" /></a>
+							</span>
+						</td>
+						<td valign="top" width="85%" height="100%">
+							<table width="100%" border="0"><tr>
+								<td align="left" valign="middle"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68.msg229#msg229"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" /></a></td>
+								<td align="left" valign="middle">
+									<b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68.msg229#msg229">Re: 怎么没办法上传照片啊？</a></b><br />
+									<span class="smalltext">&#171; <b>回复文章 #1 于:</b> 十月 29, 2006, 12:09:37 am &#187;</span></td>
+								<td align="right" valign="bottom" height="20" nowrap="nowrap" style="font-size: smaller;">
+								</td>
+							</tr></table>
+							<hr width="100%" size="1" class="hrcolor" />
+							论坛头像的问题是还没改，但发文上传照片应该是没问题的，xuxiaoo刚上传了的
+						</td>
+					</tr>
+					<tr>
+						<td valign="bottom" class="smalltext">
+							<table width="100%" border="0"><tr>
+								<td align="left" colspan="2" class="smalltext">
+								</td>
+							</tr><tr>
+								<td align="left" valign="bottom" class="smalltext">
+								</td>
+								<td align="right" valign="bottom" class="smalltext">
+									<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/ip.gif" alt="" border="0" />
+									已记录
+								</td>
+							</tr></table>
+						</td>
+					</tr>
+				</table>
+			</td></tr>
+		</table>
+	</td></tr>
+	<tr><td style="padding: 1px 1px 0 1px;">
+		<a name="msg234"></a><a name="new"></a>
+		<table cellpadding="3" cellspacing="0" border="0" width="100%">
+			<tr><td class="windowbg">
+				<table width="100%" cellpadding="5" cellspacing="0">
+					<tr>
+						<td valign="top" width="15%" rowspan="2">
+							<b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=64" title="观看会员资料 会员: renjia">renjia</a></b><br />
+							<span class="smalltext">
+								学员班<br />
+								<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/star.gif" alt="*" border="0" /><br />
+								文章: 8<br />
+								<br />
+								<br />
+								
+								
+								
+								<br />
+								<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=profile;u=64"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/icons/profile_sm.gif" alt="查看个人资料" title="查看个人资料" border="0" /></a>
+							</span>
+						</td>
+						<td valign="top" width="85%" height="100%">
+							<table width="100%" border="0"><tr>
+								<td align="left" valign="middle"><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68.msg234#msg234"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/post/xx.gif" alt="" border="0" /></a></td>
+								<td align="left" valign="middle">
+									<b><a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68.msg234#msg234">Re: 怎么没办法上传照片啊？</a></b><br />
+									<span class="smalltext">&#171; <b>回复文章 #2 于:</b> 十一月 01, 2006, 09:50:23 pm &#187;</span></td>
+								<td align="right" valign="bottom" height="20" nowrap="nowrap" style="font-size: smaller;">
+								</td>
+							</tr></table>
+							<hr width="100%" size="1" class="hrcolor" />
+							我点击上面的&quot;T相册&quot;，进入“THUMB 相册”页面，再点击“上传照片”选项，但是刷新出来的却是：“目前尚未有相册可以上传图片”的提示。<br />怎么回事啊？
+						</td>
+					</tr>
+					<tr>
+						<td valign="bottom" class="smalltext">
+							<table width="100%" border="0"><tr>
+								<td align="left" colspan="2" class="smalltext">
+								</td>
+							</tr><tr>
+								<td align="left" valign="bottom" class="smalltext">
+								</td>
+								<td align="right" valign="bottom" class="smalltext">
+									<img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/ip.gif" alt="" border="0" />
+									已记录
+								</td>
+							</tr></table>
+						</td>
+					</tr>
+				</table>
+			</td></tr>
+		</table>
+	</td></tr>
+</table>
+<a name="lastPost"></a>
+<table border="0" width="100%" cellspacing="0" cellpadding="0" class="bordercolor"><tr><td>
+	<table width="100%" border="0" cellpadding="3" cellspacing="1" class="bordercolor">
+		<tr>
+			<td align="left" class="catbg" width="100%" height="30">
+				<table cellpadding="3" cellspacing="0" width="100%">
+					<tr>
+						<td>
+							<a name="bot"></a><b>页:</b> [<b>1</b>] 
+						</td>
+						<td align="right" style="font-size: smaller;">
+							<a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=printpage;topic=68.0" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/chinese-simplified/print.gif" alt="打印" border="0" /></a>&nbsp;
+						</td>
+					</tr>
+				</table>
+			</td>
+		</tr>
+	</table>
+</td></tr></table>
+<script language="JavaScript1.2" type="text/javascript"><!--
+	var currentSwap = true
+
+	function doQuote(messageid)
+	{
+		if (currentSwap)
+			window.location.href = "http://www.thumb.org.cn:8081/thumb/forum/index.php?action=post;quote=" + messageid + ";topic=68.0;sesc=58515648812dc3e63938dddb16d7028a";
+		else
+		{
+			window.open("http://www.thumb.org.cn:8081/thumb/forum/index.php?action=quotefast;quote=" + messageid + ";sesc=58515648812dc3e63938dddb16d7028a", "quote", "toolbar=no,location=no,status=no,menubar=no,scrollbars=yes,top=40,left=40,width=240,height=90,resizable=no;");
+			if (navigator.appName == "Microsoft Internet Explorer")
+				window.location.hash = "quickreply";
+			else
+				window.location.hash = "#quickreply";
+		}
+	}
+// --></script>
+<table border="0" width="100%" cellpadding="0" cellspacing="0">
+	<tr>
+		<td valign="top" align="right" class="smalltext"> <span class="nav"> <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68.0;prev_next=prev">&laquo; 上一篇主题</a> <a href="http://www.thumb.org.cn:8081/thumb/forum/index.php?topic=68;prev_next=next">下一篇主题 &raquo;</a></span></td>
+	</tr><tr>
+		<td align="left" colspan="2" style="padding-top: 4px;">
+			
+		</td>
+	</tr>
+</table>
+<table border="0" width="100%">
+	<tr>
+		<td align="right" colspan="2">
+			<form action="http://www.thumb.org.cn:8081/thumb/forum/index.php" method="get" name="jumptoForm">
+				<span class="smalltext">跳到:</span>
+				<select name="jumpto" onchange="if (this.options[this.selectedIndex].value) window.location.href='http://www.thumb.org.cn:8081/thumb/forum/index.php' + this.options[this.selectedIndex].value;">
+					<option value="">请选择一个目的地:</option>
+					<option value="" disabled="disabled">-----------------------------</option>
+					<option value="#1">本站站务</option>
+					<option value="" disabled="disabled">-----------------------------</option>
+					<option value="?board=1.0"> => 关于本站建设的讨论区</option>
+					<option value="" disabled="disabled">-----------------------------</option>
+					<option value="#2">THUMB队友之家</option>
+					<option value="" disabled="disabled">-----------------------------</option>
+					<option value="?board=2.0"> => 军乐特快</option>
+					<option value="?board=5.0"> => 00级以后 新生代</option>
+					<option value="?board=4.0"> => 90-99级 响板</option>
+					<option value="?board=3.0" selected="selected"> => 80-89级 老树皮</option>
+					<option value="?board=6.0"> => 79级以前 年轮</option>
+				</select>&nbsp;
+				<input type="button" value="go" onclick="if (document.jumptoForm.jumpto.options[document.jumptoForm.jumpto.selectedIndex].value) window.location.href = 'http://www.thumb.org.cn:8081/thumb/forum/index.php' + document.jumptoForm.jumpto.options[document.jumptoForm.jumpto.selectedIndex].value;" />
+			</form>
+		</td>
+	</tr>
+</table><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/blank.gif" alt="" id="fetchSessionTemp" />
+		</td></tr>
+	</table>
+	<table cellspacing="0" cellpadding="0" border="0" align="center" width="95%">
+		<tr><td nowrap="nowrap" align="right">
+			<form action="http://www.thumb.org.cn:8081/thumb/forum/index.php?action=login2" method="post"><br />
+				<input type="text" name="user" size="7" />
+				<input type="password" name="passwrd" size="7" />
+				<select name="cookielength">
+					<option value="60">一小时</option>
+					<option value="1440">一天</option>
+					<option value="10080">一周</option>
+					<option value="302400">一个月</option>
+					<option value="-1" selected="selected">永远</option>
+				</select>
+				<input type="submit" value="登入" /><br />
+				请输入账号, 密码以及预计登入时间
+			</form>
+		</td></tr>
+	</table>
+	<br />
+
+	<table cellspacing="0" cellpadding="3" border="0" align="center" width="95%" class="tborder">
+		<tr style="background-color: #ffffff;">
+			<td width="28%" valign="middle" align="right">
+				<a href="http://www.mysql.com/" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/mysql.gif" alt="Powered by MySQL" width="88" height="31" border="0" /></a>
+				<a href="http://www.php.net/" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/php.gif" alt="Powered by PHP" width="88" height="31" border="0" /></a>
+			</td>
+			<td width="44%" valign="middle" align="center">
+				
+		<span class="smalltext" style="display: inline; visibility: visible; font-family: Verdana, Arial, sans-serif;">THUMB队友论坛&copy; 2004, <a href="http://www.smf.cn" title="SMF 中文开发者社区——简单就好">smf.cn</a> &amp; <a href="http://www.fmben.com" title="踏趣网">fmben.com</a><!--<a href="http://www.lewismedia.com/">Lewis Media</a>-->. 版权所有.<br />  Powered by <a href="http://www.simplemachines.org/" target="_blank">SMF 1.0.3</a> <a href="http://www.lewismedia.com/" target="_blank">Lewis Media</a>.
+
+		</span>
+			</td>
+			<td width="28%" valign="middle" align="left">
+				<a href="http://validator.w3.org/check/referer" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/valid-xhtml10.gif" alt="Valid XHTML 1.0!" width="88" height="31" border="0" /></a>
+				<a href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"><img src="http://www.thumb.org.cn:8081/thumb/forum/Themes/classic/images/valid-css.gif" alt="Valid CSS!" width="88" height="31" border="0" /></a>
+			</td>
+		</tr>
+	</table>
+</body>
+</html>

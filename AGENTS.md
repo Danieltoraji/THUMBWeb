@@ -60,7 +60,11 @@ curl -s -x http://127.0.0.1:7897 "https://web.archive.org/web/<ts>id_/<url>"
 ```
 
 - `<ts>id_`：取原始字节（不做 Wayback 的链接改写/重写），用于忠实还原 HTML/CSS/图片。
+- **`&amp;` 坑（务必记住）**：老站 URL 的 query 分隔符在 Wayback 里存成字面量 `&amp;`，
+  `id_` 回放必须原样用 `...?album=lastup&amp;cat=0`；还原成 `&` 会 404。
+  `tools/mirror_wayback.py` 已自动处理。
 - 探测某站全部快照：`https://web.archive.org/cdx/search/cdx?url=thumb.org.cn&matchType=domain&output=json`（同样走代理）。
+- 抓取/分析工具：`tools/mirror_wayback.py`（带重试/断点续抓/写 manifest）、`tools/analyze_mirror.py`（生成页面与缺失清单）。
 
 ## 4. 关键决策（用户已确认，2026-12-02）
 
@@ -113,13 +117,13 @@ tools/                     抓取、镜像、比对等脚本
 - 文件名优先 ASCII，中文说明写在 README/notes 中，避免 Windows 编码坑。
 - 提交前确认没有把大体积二进制（视频、整站镜像）误提交；看 `.gitignore`。
 
-## 6. 待办 / 下一步（阶段 2）
+## 6. 待办 / 下一步（阶段 2 进行中）
 
 - [x] 枚举真站全部 URL：wildcard CDX 得到 200 captures / 121 URL，清单见 `notes/wayback-inventory-2006.md`。
 - [x] 排查外部存档：archive.today / Memento / Common Crawl / 中国Web信息博物馆 / 各搜索引擎，均无异源副本。
-- [x] 确认论坛（SMF 1.0.3）与相册（Coppermine）都有真实存档，不必整体占位。
-- [ ] 按清单逐条抓原始字节到 `HistoricalRecord/snapshots/<ts>/`，写 `manifest.json`（含 sha256）。
-- [ ] 抓不下来的资源（相册大图、头像、部分主题图片）单独列缺失清单。
-- [ ] 解析 4 个首页快照的内容差异，确定"基准时刻"的完整栏目与正文。
-- [ ] 整理《页面清单 + 资源清单 + 缺失清单》到 `HistoricalRecord/notes/`。
-- [ ] 阶段 3：搭 Vite 前端骨架，按快照逐页复刻。
+- [x] 全量镜像：117/119 成功，112 文件 ≈1.6 MB，落在 `HistoricalRecord/snapshots/mirror/`，
+      报告 `notes/mirror-run-2026-12-02.md`。
+- [x] 生成页面清单 `notes/site-map-2006.md`（85 个 HTML）与缺失清单 `notes/missing-resources.md`。
+- [ ] 抽取正文文本（Mambo 文章、论坛主题/统计、相册相册名与图片标题），整理成 `notes/content-inventory.md`。
+- [ ] 记录模板结构（Mambo `mambocn_blue` / SMF `classic` / CPG `water_drop`）与页面宽度假设。
+- [ ] 阶段 3：搭 Vite 前端骨架，按快照逐页复刻；缺失资源用占位符。

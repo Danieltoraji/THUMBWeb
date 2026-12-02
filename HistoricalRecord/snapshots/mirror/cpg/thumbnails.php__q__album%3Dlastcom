@@ -1,0 +1,302 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="Pragma" content="no-cache" />
+<title>THUMB 相册 - 最新留言</title>
+
+<link rel="stylesheet" href="themes/water_drop/style.css" type="text/css" />
+<script type="text/javascript" src="scripts.js"></script>
+<!-- $Id: template.html,v 1.9 2005/12/04 03:22:35 donnoman Exp $ -->
+</head>
+<body>
+  
+  <table width="100%" border="0" cellpadding="20" cellspacing="20">
+    <tr>
+      <td valign="top" style="border: 1px solid #CCD7E0; background-color: #FFFFFF;">
+        <table width="100%" border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td width="100%" align="center">
+              <h1>THUMB 相册</h1>
+              <h3>用图片见证军乐队的风雨历程，用图片记录我们的军韵生活！</h3><br />
+                          <!-- BEGIN home -->
+        <a href="http://www.thumb.org.cn" title="回到THUMB网站首页">THUMB首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->  <!-- BEGIN home -->
+        <a href="/thumb/forum/" title="回到论坛首页">论坛首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->  <!-- BEGIN home -->
+        <a href="index.php" title="回到相册首页">相册首页</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END home -->            <!-- BEGIN upload_pic -->
+        <a href="upload.php" title="上传图片至相册">上传图片</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END upload_pic -->      <!-- BEGIN login -->
+        <a href="login.php?referer=thumbnails.php%3Falbum%3Dlastcom" title="登录">登录</a> 
+  <!-- END login -->  <br />              <!-- BEGIN album_list -->
+        <a href="index.php" title="返回相册目录">相册目录</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END album_list -->  <!-- BEGIN lastup -->
+        <a href="thumbnails.php?album=lastup" title="浏览最新上传">最新上传</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END lastup -->  <!-- BEGIN lastcom -->
+        <a href="thumbnails.php?album=lastcom" title="浏览最新留言">最新留言</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END lastcom -->  <!-- BEGIN topn -->
+        <a href="thumbnails.php?album=topn" title="浏览热门的图片">热门图片</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END topn -->  <!-- BEGIN toprated -->
+        <a href="thumbnails.php?album=toprated" title="浏览评分最高的图片">最高评分</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END toprated -->  <!-- BEGIN favpics -->
+        <a href="thumbnails.php?album=favpics" title="到我的最爱">我的最爱</a> <img src="themes/water_drop/images/orange_carret.gif" width="8" height="8" border="0" alt="" />
+  <!-- END favpics -->  <!-- BEGIN search -->
+        <a href="search.php" title="搜索相册">搜索</a> 
+  <!-- END search -->
+            </td>
+          </tr>
+        </table>
+        <img src="images/spacer.gif" width="1" height="15" alt="" />
+        <table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+          <tr>
+            <td valign="top">
+              
+              
+<!-- Start standard table -->
+<table align="center" width="100%" cellspacing="1" cellpadding="0" class="maintable">
+        <tr>
+                <td class="tableh1" colspan="4">最新留言</td>
+        </tr>
+
+        <tr>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=0"><img src="albums/userpics/10037/thumb_%E5%88%98%E9%98%BF%E7%A5%BA.jpg" class="image" width="100" height="75" border="0" alt="刘阿祺.jpg" title="文件名称=刘阿祺.jpg
+文件大小=178KB
+图片尺寸=1024x768
+加入日期=Oct 29, 2006"/><br /></a>
+                                        <span class="thumb_title">刘阿祺讲话</span><span class="thumb_title">19 次查看</span><span class="thumb_caption">军乐队现任队长刘阿祺讲话</span><span class="thumb_caption">11/08/06 at 10:49</span><span class="thumb_caption"><a href ="profile.php?uid=117">purplepolly</a>: 笑死我了～我怎么能错过627穿正装讲话～啊哈哈错过太多精彩事情了……</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=1"><img src="albums/userpics/10037/thumb_%E5%88%98%E9%98%BF%E7%A5%BA.jpg" class="image" width="100" height="75" border="0" alt="刘阿祺.jpg" title="文件名称=刘阿祺.jpg
+文件大小=178KB
+图片尺寸=1024x768
+加入日期=Oct 29, 2006"/><br /></a>
+                                        <span class="thumb_title">刘阿祺讲话</span><span class="thumb_title">19 次查看</span><span class="thumb_caption">军乐队现任队长刘阿祺讲话</span><span class="thumb_caption">11/08/06 at 02:00</span><span class="thumb_caption"><a href ="profile.php?uid=116">cat627</a>: 其实有不少照片，貌似就着一张是睁着眼睛的~~</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=2"><img src="albums/userpics/10064/thumb_%E6%B5%B7%E4%B8%8A%E5%86%9B%E4%B9%90%E5%B0%8F%E5%88%86%E9%98%9F.jpg" class="image" width="100" height="71" border="0" alt="海上军乐小分队.jpg" title="文件名称=海上军乐小分队.jpg
+文件大小=115KB
+图片尺寸=725x509
+加入日期=Nov 01, 2006"/><br /></a>
+                                        <span class="thumb_title">84年厦门之行</span><span class="thumb_title">5 次查看</span><span class="thumb_caption">86年社团南下厦门。在上海到厦门的海轮上，这支十几人组成的军乐小分队是社团海上演出的亮点哦。<br />
+那时候的队服多简陋啊。哈哈</span><span class="thumb_caption">11/08/06 at 01:59</span><span class="thumb_caption"><a href ="profile.php?uid=116">cat627</a>: 呵呵~~有点像服务生~~~</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=3"><img src="albums/userpics/10064/thumb_%E6%B5%B7%E4%B8%8A%E5%86%9B%E4%B9%90%E5%B0%8F%E5%88%86%E9%98%9F.jpg" class="image" width="100" height="71" border="0" alt="海上军乐小分队.jpg" title="文件名称=海上军乐小分队.jpg
+文件大小=115KB
+图片尺寸=725x509
+加入日期=Nov 01, 2006"/><br /></a>
+                                        <span class="thumb_title">84年厦门之行</span><span class="thumb_title">5 次查看</span><span class="thumb_caption">86年社团南下厦门。在上海到厦门的海轮上，这支十几人组成的军乐小分队是社团海上演出的亮点哦。<br />
+那时候的队服多简陋啊。哈哈</span><span class="thumb_caption">11/06/06 at 02:30</span><span class="thumb_caption"><a href ="profile.php?uid=36">muslov</a>: 哇！！！ 哪个是你呀 <img src="images/smiles/icon_biggrin.gif" alt=""  /></span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        </tr>
+        <tr>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=4"><img src="albums/userpics/10064/thumb_%E6%B5%B7%E4%B8%8A%E5%86%9B%E4%B9%90%E5%B0%8F%E5%88%86%E9%98%9F.jpg" class="image" width="100" height="71" border="0" alt="海上军乐小分队.jpg" title="文件名称=海上军乐小分队.jpg
+文件大小=115KB
+图片尺寸=725x509
+加入日期=Nov 01, 2006"/><br /></a>
+                                        <span class="thumb_title">84年厦门之行</span><span class="thumb_title">5 次查看</span><span class="thumb_caption">86年社团南下厦门。在上海到厦门的海轮上，这支十几人组成的军乐小分队是社团海上演出的亮点哦。<br />
+那时候的队服多简陋啊。哈哈</span><span class="thumb_caption">11/02/06 at 10:25</span><span class="thumb_caption"><a href ="profile.php?uid=27">arki</a>: 服装挺不错的，让人想起了十里洋场~~ <img src="images/smiles/icon_biggrin.gif" alt=""  /></span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=5"><img src="albums/userpics/10037/thumb_7.jpg" class="image" width="100" height="75" border="0" alt="7.jpg" title="文件名称=7.jpg
+文件大小=240KB
+图片尺寸=1024x768
+加入日期=Oct 15, 2006"/><br /></a>
+                                        <span class="thumb_title">现任队员演奏铜管五重奏</span><span class="thumb_title">54 次查看</span><span class="thumb_caption">10/31/06 at 09:19</span><span class="thumb_caption"><a href ="profile.php?uid=27">arki</a>: 嘿！ 哈哈~~</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=6"><img src="albums/userpics/10037/thumb_%E4%BC%9A%E5%9C%BA%E5%90%88%E5%BD%B1%EF%BC%882%EF%BC%89.jpg" class="image" width="100" height="67" border="0" alt="会场合影（2）.jpg" title="文件名称=会场合影（2）.jpg
+文件大小=342KB
+图片尺寸=1600x1067
+加入日期=Oct 29, 2006"/><br /></a>
+                                        <span class="thumb_title">七八十年代队友会场合影</span><span class="thumb_title">25 次查看</span><span class="thumb_caption">10/31/06 at 09:14</span><span class="thumb_caption"><a href ="profile.php?uid=27">arki</a>: 我们是八、九十年代地！</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=7"><img src="albums/userpics/10109/thumb_100_2394.jpg" class="image" width="100" height="76" border="0" alt="100_2394.jpg" title="文件名称=100_2394.jpg
+文件大小=81KB
+图片尺寸=621x466
+加入日期=Oct 27, 2006"/><br /></a>
+                                        <span class="thumb_title">真正的三字班四少</span><span class="thumb_title">7 次查看</span><span class="thumb_caption">自1998年毕业后首次聚齐。<br />
+而且是在大洋彼岸的三藩市。</span><span class="thumb_caption">10/28/06 at 16:12</span><span class="thumb_caption"><a href ="profile.php?uid=36">muslov</a>: 牛 <img src="images/smiles/icon_cool.gif" alt=""  /></span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        </tr>
+        <tr>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=8"><img src="albums/userpics/10027/thumb_XiaoSiChuan_005_resize.jpg" class="image" width="100" height="76" border="0" alt="XiaoSiChuan_005_resize.jpg" title="文件名称=XiaoSiChuan_005_resize.jpg
+文件大小=144KB
+图片尺寸=796x600
+加入日期=Oct 10, 2006"/><br /></a>
+                                        <span class="thumb_title">米国四少</span><span class="thumb_title">34 次查看</span><span class="thumb_caption">没有老照片，贴张王微乐email来的旧人新照</span><span class="thumb_caption">10/27/06 at 02:15</span><span class="thumb_caption"><a href ="profile.php?uid=109">xuxiaoo</a>: 这张照片名字不太合适，还是来一张我的吧！ <img src="images/smiles/icon_redface.gif" alt=""  /></span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=9"><img src="albums/userpics/10020/thumb_15.jpg" class="image" width="100" height="75" border="0" alt="15.jpg" title="文件名称=15.jpg
+文件大小=101KB
+图片尺寸=800x600
+加入日期=Oct 11, 2006"/><br /></a>
+                                        <span class="thumb_title">集中班合影</span><span class="thumb_title">47 次查看</span><span class="thumb_caption">我在集中班的某一年某一天某次队委会后的合影<br />
+年龄跨度大致从98届-03届，现在的队员看来我们已经老掉渣了，版上的队友应该还觉得我们小吧，呵呵</span><span class="thumb_caption">10/22/06 at 13:00</span><span class="thumb_caption"><a href ="profile.php?uid=107">fudaoyuan</a>: 居然有我..不容易啊,,还是面带菜色啊...</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=10"><img src="albums/userpics/10020/thumb_Photo_062.jpg" class="image" width="74" height="100" border="0" alt="Photo_062.jpg" title="文件名称=Photo_062.jpg
+文件大小=102KB
+图片尺寸=588x800
+加入日期=Oct 10, 2006"/><br /></a>
+                                        <span class="thumb_title">军乐队90周年队庆演出-指挥-朱老师-诙谐</span><span class="thumb_title">29 次查看</span><span class="thumb_caption">10/18/06 at 17:26</span><span class="thumb_caption"><a href ="profile.php?uid=65">lizaydd</a>: 朱老师~~</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        <td valign="top" class="thumbnails" width ="25%" align="center">
+                <table width="100%" cellpadding="0" cellspacing="0">
+                        <tr>
+                                <td align="center">
+                                        <a href="displayimage.php?album=lastcom&amp;cat=0&amp;pos=11"><img src="albums/userpics/10020/thumb_Photo_084.jpg" class="image" width="74" height="100" border="0" alt="Photo_084.jpg" title="文件名称=Photo_084.jpg
+文件大小=94KB
+图片尺寸=588x800
+加入日期=Oct 10, 2006"/><br /></a>
+                                        <span class="thumb_title">军乐队90周年队庆演出-指挥-张海峰</span><span class="thumb_title">22 次查看</span><span class="thumb_caption">10/18/06 at 17:25</span><span class="thumb_caption"><a href ="profile.php?uid=65">lizaydd</a>: 帅！有机会想参加一次他的排练~</span>
+                                        
+                                </td>
+                        </tr>
+                </table>
+        </td>
+
+        </tr>
+
+        <tr>
+                <td colspan="4" style="padding: 0px;">
+                        <table width="100%" cellspacing="0" cellpadding="0">
+                                <tr>
+                                       <td width="100%" align="left" valign="middle" class="tableh1_compact" style="white-space: nowrap"><b>50 张图片，共 5 页</b></td>
+<td><img src="images/spacer.gif" width="1" height="1" alt="" /></td>
+<td align="center" valign="middle" class="tableb_compact"><b>1</b></td><td><img src="images/spacer.gif" width="1" height="1" alt="" /></td>
+<td align="center" valign="middle" class="navmenu"><a href="thumbnails.php?album=lastcom&amp;cat=0&amp;page=2"><b>2</b></a></td>
+<td><img src="images/spacer.gif" width="1" height="1" alt="" /></td>
+<td align="center" valign="middle" class="navmenu"><a href="thumbnails.php?album=lastcom&amp;cat=0&amp;page=3"><b>3</b></a></td>
+<td><img src="images/spacer.gif" width="1" height="1" alt="" /></td>
+<td align="center" valign="middle" class="navmenu"><a href="thumbnails.php?album=lastcom&amp;cat=0&amp;page=4"><b>4</b></a></td>
+<td><img src="images/spacer.gif" width="1" height="1" alt="" /></td>
+<td align="center" valign="middle" class="navmenu"><a href="thumbnails.php?album=lastcom&amp;cat=0&amp;page=5"><b>5</b></a></td>
+
+                                </tr>
+                        </table>
+                </td>
+        </tr>
+</table>
+<!-- End standard table -->
+
+        <img src="images/spacer.gif" width="1" height="7" border="" alt="" /><br />
+<div class="footer" align="center" style="padding-top: 10px;">Powered by <a href="http://coppermine.sourceforge.net/" title="Coppermine Photo Gallery" rel="external">Coppermine Photo Gallery</a></div>
+              <div style="text-align:center;">
+              <div>
+			  <br />
+			  
+			  </div>
+			  </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <div id="vanity">
+      <a id="v_php" href="http://www.php.net/" target="_blank"></a>
+      <a id="v_mysql" href="http://www.mysql.com/" target="_blank"></a>
+      <a id="v_xhtml" href="http://validator.w3.org/check/referer" target="_blank"></a>
+      <a id="v_css" href="http://jigsaw.w3.org/css-validator/check/referer" target="_blank"></a>
+</div>
+<!--Coppermine Photo Gallery 1.4.3 (stable)-->
+</body>
+</html>
