@@ -1,0 +1,2 @@
+Warning : fopen(/webserver/apache/htdocs/thumb/cache/rss20.xml) [ function.fopen ]: failed to open stream: Permission denied in /webserver/apache/htdocs/thumb/includes/feedcreator.class.php on line 685
+Error creating feed file, please check write permissions.

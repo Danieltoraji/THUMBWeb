@@ -32,6 +32,7 @@
    本阶段可以适当快些。→ 已于 2026-12-02 完成，报告见 `HistoricalRecord/phase1_env/report.md`。
 2. **阶段 2 — 资料搜集**：在各种网站、搜索引擎上寻找该网站的快照、功能描述等历史资料，
    存放整理到 `HistoricalRecord/`。可能包括源代码、截图、文字叙述等。本阶段要细致。
+   → 已于 2026-12-02 完成：镜像 1.6 MB + 页面/缺失/内容/模板四份清单。
 3. **阶段 3 — 复刻**：资料充足后进行复刻。鉴于项目规模，**先做纯前端**。
    涉及登录等后端操作的：若存有登录后界面则直接进入，否则留空；缺失资源用占位符。
 
@@ -117,13 +118,12 @@ tools/                     抓取、镜像、比对等脚本
 - 文件名优先 ASCII，中文说明写在 README/notes 中，避免 Windows 编码坑。
 - 提交前确认没有把大体积二进制（视频、整站镜像）误提交；看 `.gitignore`。
 
-## 6. 待办 / 下一步（阶段 2 进行中）
+## 6. 待办 / 下一步（阶段 2 收尾完成，准备进入阶段 3）
 
-- [x] 枚举真站全部 URL：wildcard CDX 得到 200 captures / 121 URL，清单见 `notes/wayback-inventory-2006.md`。
-- [x] 排查外部存档：archive.today / Memento / Common Crawl / 中国Web信息博物馆 / 各搜索引擎，均无异源副本。
-- [x] 全量镜像：117/119 成功，112 文件 ≈1.6 MB，落在 `HistoricalRecord/snapshots/mirror/`，
-      报告 `notes/mirror-run-2026-12-02.md`。
-- [x] 生成页面清单 `notes/site-map-2006.md`（85 个 HTML）与缺失清单 `notes/missing-resources.md`。
-- [ ] 抽取正文文本（Mambo 文章、论坛主题/统计、相册相册名与图片标题），整理成 `notes/content-inventory.md`。
-- [ ] 记录模板结构（Mambo `mambocn_blue` / SMF `classic` / CPG `water_drop`）与页面宽度假设。
-- [ ] 阶段 3：搭 Vite 前端骨架，按快照逐页复刻；缺失资源用占位符。
+- [x] 全量镜像：117/119 成功，112 文件 ≈1.6 MB，`HistoricalRecord/snapshots/mirror/`。
+- [x] 页面清单 `notes/site-map-2006.md`（85 HTML）与缺失清单 `notes/missing-resources.md`。
+- [x] 正文抽取：`notes/pages-text/`（80 页纯文本）、`notes/content-data.json`（23 篇文章、6 版面 61 主题、5 相册 44 图）。
+- [x] 内容底稿：`notes/content-inventory.md` —— 导航、7 篇文章、论坛 61 主题标题、相册 5 个可还原相册、登录区、路由建议。
+- [x] 模板结构：`notes/template-structure.md` —— 三套模板的 780px 布局、配色、字体、资源缺口。
+- [ ] 阶段 3：搭 Vite 前端骨架（`site/`），按路由表逐页复刻；缺失资源用占位符；
+      登录类页面只做外观、提交后留"演示模式"提示。

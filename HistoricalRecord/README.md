@@ -25,6 +25,10 @@
 - `notes/mirror-run-2026-12-02.md` —— 阶段 2 镜像报告（抓了什么、缺什么、踩了什么坑）
 - `notes/site-map-2006.md` —— 85 个 HTML 页面的标题/编码/大小/快照时间
 - `notes/missing-resources.md` —— 955 项缺失引用（大部分是动作链接与未爬图片）
+- `notes/content-inventory.md` —— **内容底稿**：导航、7 篇文章、论坛 61 主题、相册 5 个可还原相册、路由建议
+- `notes/template-structure.md` —— **模板结构**：三套模板的布局尺寸、配色、字体、资源缺口
+- `notes/content-data.json` —— 结构化抽取（文章 23、版面 6、主题 61、相册图 44）
+- `notes/pages-text/` —— 80 个页面的纯文本（含索引 `index.md`）
 - `snapshots/mirror/` —— **1.6 MB 原始字节**，按原站路径组织，可直接用于复刻
 - `snapshots/manifest.jsonl` / `mirror-summary.json` —— 抓取记录与汇总
 - `snapshots/preview/forum-20061115.png`、`cpg-20061124.png` —— 论坛与相册的存档渲染截图
