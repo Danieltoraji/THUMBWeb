@@ -35,6 +35,7 @@
    → 已于 2026-12-02 完成：镜像 1.6 MB + 页面/缺失/内容/模板四份清单。
 3. **阶段 3 — 复刻**：资料充足后进行复刻。鉴于项目规模，**先做纯前端**。
    涉及登录等后端操作的：若存有登录后界面则直接进入，否则留空；缺失资源用占位符。
+   → 已于 2026-12-02 完成：纯前端站点在 `site/`（Vite + 原生 JS），23 条路由全部通过 headless 冒烟测试。
 
 ## 3. 环境事实（阶段 1 实测，2026-12-02）
 
@@ -107,23 +108,44 @@ AGENTS.md                  项目记忆（本文件）
 HistoricalRecord/          历史资料仓库（只增不改原件）
   README.md                资料索引与命名约定
   phase1_env/              阶段 1 环境核查证据（报告、截图、版本清单）
-  snapshots/               阶段 2：Wayback 快照原始字节（按时间戳分目录）
-  search/                  阶段 2：搜索引擎/论坛/新闻等线索与摘录
-  notes/                   阶段 2：分析与复原笔记
-site/                      阶段 3：复刻后的纯前端站点（Vite + 原生/轻框架）
-tools/                     抓取、镜像、比对等脚本
+  snapshots/               阶段 2：Wayback 快照原始字节 + manifest + preview
+  notes/                   阶段 2：分析、内容底稿、模板结构、pages-text、复刻截图
+site/                      阶段 3：纯前端复刻站（Vite 7 + 原生 JS，hash 路由）
+  src/data/                从存档自动抽取的 JSON（articles/forum/gallery/site）
+  src/pages/               main.js / forum.js / gallery.js 三套页面模块
+  src/styles/              base + mambo / forum / gallery 三套模板样式
+  public/assets/           存档可用图片 + placeholders 占位图
+  README.md                运行方式、路由表、复刻约定
+  dist/                    构建产物（gitignore）
+tools/                     抓取、分析、导出、占位图脚本
 ```
 
 - 存档资料一律保留原始字节，不改写、不"美化"；分析产物写到 `notes/`。
 - 文件名优先 ASCII，中文说明写在 README/notes 中，避免 Windows 编码坑。
 - 提交前确认没有把大体积二进制（视频、整站镜像）误提交；看 `.gitignore`。
 
-## 6. 待办 / 下一步（阶段 2 收尾完成，准备进入阶段 3）
+## 6. 待办 / 下一步（三个阶段均已交付，以下为可选增强）
 
-- [x] 全量镜像：117/119 成功，112 文件 ≈1.6 MB，`HistoricalRecord/snapshots/mirror/`。
-- [x] 页面清单 `notes/site-map-2006.md`（85 HTML）与缺失清单 `notes/missing-resources.md`。
-- [x] 正文抽取：`notes/pages-text/`（80 页纯文本）、`notes/content-data.json`（23 篇文章、6 版面 61 主题、5 相册 44 图）。
-- [x] 内容底稿：`notes/content-inventory.md` —— 导航、7 篇文章、论坛 61 主题标题、相册 5 个可还原相册、登录区、路由建议。
-- [x] 模板结构：`notes/template-structure.md` —— 三套模板的 780px 布局、配色、字体、资源缺口。
-- [ ] 阶段 3：搭 Vite 前端骨架（`site/`），按路由表逐页复刻；缺失资源用占位符；
-      登录类页面只做外观、提交后留"演示模式"提示。
+- [x] 阶段 1：环境核查（代理 + Wayback + Edge + 工具链）。
+- [x] 阶段 2：镜像 200 captures / 121 URL，产出页面/缺失/内容/模板四份清单。
+- [x] 阶段 3：纯前端复刻站 `site/`，23 条路由 headless 冒烟全过，`vite build` 通过。
+- [ ] 可选：部署到静态托管（`site/dist/` 直接可托管，hash 路由无需 rewrite）。
+- [ ] 可选：用其它 3 个首页快照（10-23 / 11-06 / 11-15）做"时间轴对比"模式。
+- [ ] 可选：为相册/论坛补充更多占位图或手绘还原模板图标。
+- [ ] 可选：若将来拿到登录后页面存档，替换登录演示模式。
+
+## 7. 阶段 3 复刻站要点（`site/`）
+
+- 命令（在 `site/` 下）：
+  `pnpm install` → `pnpm dev`(5173) → `pnpm build` → `pnpm preview`(4173)。
+  本机可用 DSH 自带 Node + pnpm：`node <...>/pnpm/bin/pnpm.mjs install --dir site`。
+  注意 `site/pnpm-workspace.yaml` 已声明 `onlyBuiltDependencies: [esbuild]`（pnpm 11 要求）。
+- 数据管线：`tools/export_site_data.py` 从 `HistoricalRecord/snapshots/mirror/` 抽取
+  → `site/src/data/*.json`。**存档数据变了要重跑此脚本**。
+- 资源管线：`tools/build_assets.py` 复制存档图片到 `site/public/assets/` 并生成占位图
+  （logo/banner/thumb/photo/avatar/opml），缺失资源的处理全站统一。
+- 复刻约定：文字不改写；缺失页面/图片用占位；登录/注册/搜索只做外观（提交弹“演示模式”）；
+  hash 路由（`#/forum/board/2` 等），静态托管无需后端。
+- 视觉：主站 Mambo 780px 红/蓝、论坛 SMF 浅蓝表格、相册 Coppermine 灰蓝自适应；
+  配色与字号取自存档 `template_css.css` / `style.css`，详见 `notes/template-structure.md`。
+- 验证据：`notes/replica-screenshots/`（home/forum/gallery/album/topic/board/about/intro 实拍）。

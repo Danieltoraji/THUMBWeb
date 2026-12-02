@@ -1,0 +1,248 @@
+/* ============ 论坛子站（SMF classic 复刻） ============ */
+.forum-root {
+  background: #fff;
+  color: #000;
+  font-family: Verdana, Arial, Helvetica, 'Microsoft YaHei', sans-serif;
+  font-size: 12px;
+  padding-bottom: 20px;
+}
+.forum-page {
+  width: 780px;
+  margin: 0 auto;
+}
+.forum-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0 6px;
+  gap: 10px;
+}
+.forum-logo img {
+  width: 380px;
+  height: 56px;
+  display: block;
+}
+.forum-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  justify-content: flex-end;
+}
+.forum-icons a {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: #000;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.forum-icons img {
+  height: 20px;
+  width: auto;
+  border: 1px solid #c9d9e8;
+  background: #f4f8fb;
+}
+.forum-icons a:hover {
+  color: #234e97;
+  text-decoration: none;
+}
+.forum-topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid #afc6db;
+  border-bottom: 1px solid #afc6db;
+  padding: 3px 6px;
+  font-size: 11px;
+  background: #f4f8fb;
+}
+.forum-time {
+  color: #456;
+}
+.forum-announce {
+  border: 1px solid #afc6db;
+  background: #fffdf3;
+  padding: 4px 8px;
+  margin: 8px 0;
+  font-size: 11px;
+}
+.forum-table {
+  width: 100%;
+  border: 1px solid #afc6db;
+  margin: 8px 0;
+  background: #fff;
+}
+.forum-table td {
+  padding: 4px 6px;
+  border: 1px solid #d9e6f2;
+  vertical-align: middle;
+}
+.forum-table tr:nth-child(even) td {
+  background: #f8f8f8;
+}
+.f-head td,
+.f-cat {
+  background: #afc6db !important;
+  font-weight: bold;
+  border: 1px solid #96b3cd;
+}
+.f-cat {
+  padding: 3px 8px;
+}
+.f-icon {
+  width: 24px;
+  text-align: center;
+}
+.f-main {
+  width: 45%;
+}
+.f-main b a {
+  color: #000;
+  font-weight: bold;
+}
+.f-num {
+  width: 52px;
+  text-align: center;
+}
+.f-last {
+  width: 155px;
+  font-size: 11px;
+}
+.f-author {
+  width: 100px;
+}
+.forum-info {
+  border: 1px solid #afc6db;
+  margin-top: 16px;
+}
+.info-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 14px;
+  padding: 10px;
+}
+.info-grid h3 {
+  font-size: 12px;
+  margin: 0 0 6px;
+  color: #234e97;
+}
+.info-grid p {
+  line-height: 1.8;
+}
+.top-posters {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.7;
+}
+.forum-footer {
+  margin-top: 20px;
+  border-top: 1px solid #afc6db;
+  padding-top: 8px;
+  text-align: center;
+  font-size: 11px;
+  color: #666;
+  line-height: 1.9;
+}
+.replica-note-line {
+  font-size: 10px;
+  color: #aaa;
+  margin-top: 4px;
+}
+.forum-empty {
+  border: 1px dashed #c9d9e8;
+  background: #fbfdff;
+  padding: 18px;
+  margin: 10px 0;
+}
+.forum-crumb {
+  padding: 6px 2px;
+  color: #666;
+  font-size: 11px;
+}
+.forum-banner {
+  background: #afc6db;
+  color: #000;
+  font-weight: bold;
+  padding: 4px 8px;
+  margin: 6px 0;
+}
+.forum-links {
+  margin: 10px 0;
+  font-size: 11px;
+}
+.posts {
+  margin-top: 8px;
+}
+.post {
+  display: flex;
+  border: 1px solid #d9e6f2;
+  margin-bottom: 8px;
+  background: #fff;
+}
+.post-author {
+  width: 150px;
+  flex: 0 0 150px;
+  background: #f8f8f8;
+  border-right: 1px solid #d9e6f2;
+  padding: 8px;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.post-sig {
+  margin-top: 8px;
+  color: #999;
+  font-style: italic;
+}
+.post-body {
+  flex: 1;
+  padding: 8px 10px;
+}
+.post-head {
+  background: #eef4fa;
+  border-bottom: 1px solid #d9e6f2;
+  padding: 3px 6px;
+  margin: -8px -10px 8px;
+  font-weight: bold;
+}
+.post-body p {
+  margin: 6px 0;
+  line-height: 1.7;
+}
+.recent-post {
+  border-bottom: 1px solid #e6eef5;
+  padding: 8px 4px;
+}
+.recent-title {
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+}
+.stats-table td {
+  width: 50%;
+}
+.stats-table td.f-num {
+  width: auto;
+  text-align: left;
+  font-weight: bold;
+}
+
+@media (max-width: 820px) {
+  .forum-page {
+    width: auto;
+    padding: 0 10px;
+  }
+  .forum-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+  .post {
+    flex-direction: column;
+  }
+  .post-author {
+    width: auto;
+    flex: none;
+  }
+}

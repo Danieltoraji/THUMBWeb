@@ -1,0 +1,114 @@
+{
+ "title": "清华大学军乐队队友的家",
+ "shortTitle": "THUMB",
+ "slogan": "军乐队永远大旗不倒！",
+ "copyright": "清华大学军乐队队友联络会 版权所有",
+ "date": "2006-11-24",
+ "nav": [
+  {
+   "text": "首页",
+   "route": "/"
+  },
+  {
+   "text": "军乐队介绍",
+   "route": "/intro"
+  },
+  {
+   "text": "THUMB新闻",
+   "route": "/news"
+  },
+  {
+   "text": "乐队指挥",
+   "route": "/conductors"
+  },
+  {
+   "text": "THUMB论坛",
+   "route": "/forum"
+  },
+  {
+   "text": "精彩相册",
+   "route": "/gallery"
+  },
+  {
+   "text": "周乃森音乐教育基金",
+   "route": "/fund"
+  },
+  {
+   "text": "新队友登记注册",
+   "route": "/register"
+  },
+  {
+   "text": "搜索",
+   "route": "/search"
+  }
+ ],
+ "toolbar": [
+  {
+   "text": "设为首页",
+   "href": "#"
+  },
+  {
+   "text": "联系我们",
+   "href": "#/contact"
+  },
+  {
+   "text": "加入收藏",
+   "href": "#"
+  }
+ ],
+ "sidebar": {
+  "fundPromo": "了解基金详细信息，为基金捐款，请进入>>",
+  "online": "现在有 3 位访客 在线",
+  "counter": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "rss": [
+   {
+    "label": "RSS 0.91",
+    "icon": "assets/mambo/rss091.gif"
+   },
+   {
+    "label": "RSS 1.0",
+    "icon": "assets/mambo/rss10.gif"
+   },
+   {
+    "label": "RSS 2.0",
+    "icon": "assets/mambo/rss20.gif"
+   },
+   {
+    "label": "ATOM 0.3",
+    "icon": "assets/mambo/atom03.gif"
+   },
+   {
+    "label": "OPML",
+    "icon": "assets/placeholders/opml.png"
+   }
+  ]
+ },
+ "login": {
+  "username": "用户名",
+  "password": "密码",
+  "remember": "记住我",
+  "submit": "登录",
+  "forgot": "忘记密码"
+ },
+ "contact": {
+  "title": "关于我们",
+  "name": "清华大学学生艺术团军乐队",
+  "org": "集中班",
+  "address": [
+   "北京市海淀区清华园",
+   "北京",
+   "中国",
+   "100084"
+  ],
+  "phone": "86 13146087227",
+  "welcome": "欢迎大家联系我们"
+ },
+ "fund": {
+  "promo": "了解基金详细信息，为基金捐款，请进入>>"
+ }
+}

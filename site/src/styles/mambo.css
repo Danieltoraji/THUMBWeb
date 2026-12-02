@@ -1,0 +1,441 @@
+/* ============ 主站（Mambo mambocn_blue 复刻） ============ */
+:root {
+  --red: #b90101;
+  --darkblue: #052c6d;
+  --heading: #234e97;
+  --head-bg: #f2f7fb;
+  --orange: #ff7a00;
+  --border: #e1bbbb;
+  --blue-bar-1: #5e8bcb;
+  --blue-bar-2: #3d68a8;
+}
+
+.mambo-root {
+  background: #fff;
+}
+.mambo-root .page {
+  width: 780px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 0 4px 12px;
+}
+
+/* 顶部：logo + 工具条 + 广告位 */
+.site-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 8px 0 4px;
+}
+.site-top .logo img {
+  display: block;
+  width: 380px;
+  height: 56px;
+}
+.top-right {
+  text-align: right;
+}
+.toolbar {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+.toolbar .today {
+  color: var(--red);
+  margin-right: 10px;
+}
+.toolbar nav a {
+  color: var(--red);
+  margin-left: 2px;
+}
+.banner img {
+  display: inline-block;
+  width: 300px;
+  height: 60px;
+}
+
+/* 面包屑 */
+.breadcrumb {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: #fdfdfd;
+  padding: 4px 6px;
+  margin: 4px 0 10px;
+  color: #555;
+}
+.breadcrumb .where {
+  color: #777;
+  margin-right: 4px;
+}
+.breadcrumb a {
+  color: var(--darkblue);
+}
+.breadcrumb .sep {
+  margin: 0 4px;
+  color: #aaa;
+}
+.breadcrumb .bc-date {
+  color: var(--red);
+}
+
+/* 两栏 */
+.cols {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+.sidebar {
+  width: 182px;
+  flex: 0 0 182px;
+}
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* 侧栏模块 */
+.module {
+  border: 1px solid #dce6f2;
+  margin-bottom: 10px;
+  background: #fff;
+}
+.module-title {
+  background: var(--blue-bar-2);
+  background: linear-gradient(var(--blue-bar-1), var(--blue-bar-2));
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  height: 18px;
+  line-height: 18px;
+  font-size: 12px;
+}
+.menu {
+  list-style: none;
+  margin: 0;
+  padding: 2px 0;
+}
+.menu li {
+  border-bottom: 1px solid #eef2f7;
+}
+.menu li:last-child {
+  border-bottom: 0;
+}
+.menu li a {
+  display: block;
+  padding: 3px 8px;
+  color: var(--darkblue);
+}
+.menu li a:hover {
+  color: var(--orange);
+  text-decoration: underline;
+}
+.menu li.active a {
+  background: var(--head-bg);
+  font-weight: bold;
+}
+.login-form {
+  padding: 6px 8px 8px;
+}
+.login-form input[type='text'],
+.login-form input[type='password'] {
+  width: 100%;
+  margin-top: 2px;
+}
+.login-form button {
+  width: 100%;
+  margin-top: 4px;
+}
+.login-form .forgot {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+}
+.rss-row {
+  padding: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+.rss-row img {
+  width: 36px;
+  height: 14px;
+}
+.online {
+  padding: 6px 8px;
+}
+.counter {
+  padding: 6px 8px;
+  display: flex;
+  gap: 3px;
+}
+.counter .digit {
+  flex: 1;
+  text-align: center;
+  background: #222;
+  color: #ffd23e;
+  font: bold 13px/20px 'Courier New', monospace;
+  border: 1px solid #555;
+}
+.fund-promo {
+  padding: 6px;
+  text-align: center;
+  font-weight: bold;
+}
+.fund-promo a {
+  color: var(--red);
+}
+
+/* 正文 */
+.contentheading {
+  font: bold 13px/22px Tahoma, Verdana, Arial, 'Microsoft YaHei', sans-serif;
+  color: var(--heading);
+  background: var(--head-bg);
+  border-left: 3px solid #84aeee;
+  padding: 2px 8px;
+  margin: 0 0 8px;
+}
+.article {
+  margin-bottom: 16px;
+}
+.article-title {
+  font-size: 13px;
+  color: var(--heading);
+  background: var(--head-bg);
+  border-left: 3px solid var(--red);
+  margin: 0 0 2px;
+  padding: 3px 8px;
+}
+.article-title a {
+  color: var(--heading);
+  text-decoration: none;
+}
+.article-title a:hover {
+  color: var(--orange);
+}
+.article-meta {
+  display: flex;
+  justify-content: space-between;
+  color: #888;
+  font-size: 11px;
+  padding: 0 6px;
+  margin-bottom: 4px;
+}
+.article-date {
+  color: #999;
+}
+.article-body p {
+  margin: 7px 0;
+  color: #333;
+  line-height: 1.7;
+  text-align: justify;
+}
+.article-body.big p {
+  font-size: 12.5px;
+}
+.article-updated {
+  text-align: right;
+  color: #999;
+  font-size: 11px;
+  border-bottom: 1px dashed #e5e5e5;
+  padding-bottom: 4px;
+  margin: 6px 0 10px;
+}
+.article-more {
+  text-align: right;
+  margin-bottom: 10px;
+}
+.news-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 18px;
+}
+.pager {
+  border-top: 1px solid #eee;
+  padding: 6px 4px;
+  color: #666;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.announce-line {
+  margin-top: 12px;
+  padding: 6px 8px;
+  background: #fffbe8;
+  border: 1px solid #f0e0b0;
+}
+
+/* 新闻列表 */
+.news-row {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+.news-excerpt {
+  color: #555;
+  margin: 4px 6px;
+}
+
+/* 基金 */
+.fund-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+.fund-list li {
+  padding: 6px 4px;
+  border-bottom: 1px dashed #eee;
+}
+.fund-meta {
+  color: #999;
+  font-size: 11px;
+  margin-left: 8px;
+}
+.fund-lead {
+  font-weight: bold;
+  color: var(--red);
+}
+.fund-note {
+  margin-top: 14px;
+  padding: 8px;
+  background: #fafafa;
+  border: 1px solid #eee;
+}
+.section-sub {
+  font-size: 13px;
+  color: var(--heading);
+  border-bottom: 1px solid #e1bbbb;
+  padding-bottom: 3px;
+  margin: 18px 0 10px;
+}
+
+/* 乐队指挥 */
+.conductor-hero {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin: 10px 0;
+}
+.conductor-hero img {
+  border: 1px solid #ccc;
+  background: #f2f2f2;
+}
+.conductor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.conductor-card {
+  border: 1px solid #e2e2e2;
+  padding: 8px;
+  text-align: center;
+  background: #fafafa;
+}
+
+/* 联系 / 表单 */
+.contact-table {
+  margin: 10px 0;
+  width: 100%;
+}
+.contact-table th {
+  text-align: left;
+  width: 90px;
+  background: var(--head-bg);
+  color: var(--heading);
+  padding: 4px 8px;
+  font-weight: normal;
+}
+.contact-table td {
+  padding: 4px 8px;
+  border-bottom: 1px solid #f0f0f0;
+}
+.contact-form,
+.register-form,
+.login-big,
+.search-form {
+  max-width: 460px;
+  margin: 10px 0;
+}
+.contact-form input,
+.register-form input,
+.login-big input {
+  width: 100%;
+}
+.contact-form textarea {
+  width: 100%;
+}
+.register-form fieldset {
+  border: 1px solid #dce6f2;
+  padding: 10px 14px;
+  background: #fcfdff;
+}
+.register-form legend {
+  color: var(--heading);
+  font-weight: bold;
+}
+.search-form .radios {
+  display: flex;
+  gap: 14px;
+  margin: 6px 0;
+}
+.backlink {
+  margin-top: 16px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+}
+.alt-login {
+  margin-top: 16px;
+  padding-left: 18px;
+}
+.search-results {
+  margin-top: 16px;
+  padding: 10px;
+  border: 1px dashed #ddd;
+}
+
+/* 页脚 */
+.site-footer {
+  margin-top: 20px;
+  border-top: 1px solid var(--border);
+  padding: 8px 4px 0;
+  text-align: center;
+  color: #666;
+}
+.site-footer .footer-nav {
+  font-size: 11px;
+  margin-bottom: 6px;
+}
+.site-footer .footer-nav a {
+  color: var(--darkblue);
+}
+.site-footer .copyright {
+  color: #444;
+}
+.site-footer .slogan {
+  color: var(--red);
+  font-weight: bold;
+  margin-top: 2px;
+}
+.site-footer .replica-note {
+  margin-top: 6px;
+  font-size: 10px;
+  color: #aaa;
+}
+
+@media (max-width: 820px) {
+  .mambo-root .page {
+    width: auto;
+    padding: 0 10px 12px;
+  }
+  .cols {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    flex: none;
+  }
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+}

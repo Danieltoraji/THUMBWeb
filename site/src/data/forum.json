@@ -1,0 +1,944 @@
+{
+ "announcements": [
+  "THUMB网站开通，论坛开通！请大家把 www.thumb.org.cn 加入收藏",
+  "实名认证开始，请10月9日前注册的队友到 [个人资料] -> [账号相关设定]中填写详细个人信息。"
+ ],
+ "stats": {
+  "members": 105,
+  "posts": 248,
+  "topics": 75,
+  "categories": 2,
+  "boards": 6,
+  "online": 2,
+  "maxOnline": "9 - 九月 18, 2006, 05:40:41 pm",
+  "avgPostsDay": 3.36,
+  "avgTopicsDay": 1.03,
+  "avgRegDay": 1.51,
+  "genderRatio": "2.4:1",
+  "latestMember": "angelina7107",
+  "topPosters": [
+   [
+    "muslov",
+    50
+   ],
+   [
+    "Presley",
+    49
+   ],
+   [
+    "xiaozhen",
+    15
+   ],
+   [
+    "arki",
+    14
+   ],
+   [
+    "xuxiaoo",
+    9
+   ],
+   [
+    "renjia",
+    8
+   ],
+   [
+    "zidoor",
+    6
+   ],
+   [
+    "颜小猪头欣",
+    5
+   ],
+   [
+    "mia",
+    5
+   ],
+   [
+    "songtao",
+    4
+   ]
+  ]
+ },
+ "categories": [
+  {
+   "name": "本站站务",
+   "boards": [
+    {
+     "id": "1",
+     "name": "关于本站建设的讨论区",
+     "desc": "有任何关于本站建设的意见与建议请发表在这里。",
+     "topics": 11,
+     "posts": 36,
+     "lastTopic": "Re: 关于个人相册的上限",
+     "lastAuthor": "muslov",
+     "lastDate": "十一月 20, 2006, 11:32:37 pm"
+    }
+   ]
+  },
+  {
+   "name": "THUMB队友之家",
+   "boards": [
+    {
+     "id": "2",
+     "name": "军乐特快",
+     "desc": "天南海北的队友来这里报个到吧！",
+     "topics": 28,
+     "posts": 89,
+     "lastTopic": "足球比赛通知！",
+     "lastAuthor": "muslov",
+     "lastDate": "十一月 20, 2006, 11:34:53 pm"
+    },
+    {
+     "id": "5",
+     "name": "00级以后 新生代",
+     "desc": "",
+     "topics": 10,
+     "posts": 36,
+     "lastTopic": "Re: 为什么我的个人资料里显示我是学员班...",
+     "lastAuthor": "muslov",
+     "lastDate": "十一月 20, 2006, 11:29:55 pm"
+    },
+    {
+     "id": "4",
+     "name": "90-99级 响板",
+     "desc": "",
+     "topics": 22,
+     "posts": 59,
+     "lastTopic": "0字班的第一名",
+     "lastAuthor": "thumblq",
+     "lastDate": ""
+    },
+    {
+     "id": "3",
+     "name": "80-89级 老树皮",
+     "desc": "",
+     "topics": 4,
+     "posts": 28,
+     "lastTopic": "Re: 怎么没办法上传照片啊？",
+     "lastAuthor": "renjia",
+     "lastDate": "十一月 01, 2006, 09:50:23 pm"
+    },
+    {
+     "id": "6",
+     "name": "79级以前 年轮",
+     "desc": "",
+     "topics": 0,
+     "posts": 0,
+     "lastTopic": "",
+     "lastAuthor": "",
+     "lastDate": ""
+    }
+   ]
+  }
+ ],
+ "boards": {
+  "1": {
+   "id": "1",
+   "name": "关于本站建设的讨论区",
+   "desc": "有任何关于本站建设的意见与建议请发表在这里。",
+   "topics": [
+    {
+     "id": "35",
+     "subject": "关于个人相册的上限",
+     "author": "Presley",
+     "replies": 7,
+     "views": 82,
+     "last": "十一月 20, 2006, 11:32:37 pm"
+    },
+    {
+     "id": "48",
+     "subject": "一个小问题",
+     "author": "xiaozhen",
+     "replies": 3,
+     "views": 40,
+     "last": "十月 27, 2006, 12:36:59 am"
+    },
+    {
+     "id": "62",
+     "subject": "建议增加五六十年代队友的板块",
+     "author": "arki",
+     "replies": 2,
+     "views": 33,
+     "last": "十月 18, 2006, 10:13:10 am"
+    },
+    {
+     "id": "52",
+     "subject": "建议搞点音频视频下载",
+     "author": "zhoutao94",
+     "replies": 1,
+     "views": 18,
+     "last": "十月 16, 2006, 09:35:18 pm"
+    },
+    {
+     "id": "43",
+     "subject": "更新记录 06.10.13",
+     "author": "muslov",
+     "replies": 0,
+     "views": 9,
+     "last": "十月 13, 2006, 11:27:38 pm"
+    },
+    {
+     "id": "37",
+     "subject": "更新记录 06.10.11",
+     "author": "muslov",
+     "replies": 4,
+     "views": 29,
+     "last": "十月 13, 2006, 01:11:04 am"
+    },
+    {
+     "id": "40",
+     "subject": "更新记录 06.10.12",
+     "author": "muslov",
+     "replies": 0,
+     "views": 13,
+     "last": "十月 12, 2006, 02:07:12 pm"
+    },
+    {
+     "id": "2",
+     "subject": "THUMB论坛开张大吉！",
+     "author": "admin",
+     "replies": 1,
+     "views": 26,
+     "last": "十月 10, 2006, 03:57:22 pm"
+    },
+    {
+     "id": "3",
+     "subject": "关于本论坛的版面设置，大家有何建议",
+     "author": "",
+     "replies": 5,
+     "views": 43,
+     "last": "十月 10, 2006, 03:56:30 pm"
+    },
+    {
+     "id": "26",
+     "subject": "这个太晕了",
+     "author": "snowman",
+     "replies": 1,
+     "views": 24,
+     "last": "十月 10, 2006, 03:55:58 pm"
+    },
+    {
+     "id": "28",
+     "subject": "今日更新 06.10.10",
+     "author": "muslov",
+     "replies": 1,
+     "views": 13,
+     "last": "十月 10, 2006, 03:55:12 pm"
+    }
+   ]
+  },
+  "2": {
+   "id": "2",
+   "name": "军乐特快",
+   "desc": "天南海北的队友来这里报个到吧！",
+   "topics": [
+    {
+     "id": "77",
+     "subject": "足球比赛通知！",
+     "author": "muslov",
+     "replies": 0,
+     "views": 11,
+     "last": "十一月 20, 2006, 11:34:53 pm"
+    },
+    {
+     "id": "73",
+     "subject": "报道报道！",
+     "author": "zhangyinna",
+     "replies": 0,
+     "views": 14,
+     "last": "十一月 13, 2006, 02:54:32 am"
+    },
+    {
+     "id": "72",
+     "subject": "【报到】2004级sax声部purplepolly",
+     "author": "purplepolly",
+     "replies": 0,
+     "views": 17,
+     "last": "十一月 08, 2006, 06:47:26 pm"
+    },
+    {
+     "id": "10",
+     "subject": "arki来测试",
+     "author": "arki",
+     "replies": 25,
+     "views": 176,
+     "last": "十月 30, 2006, 02:11:30 pm"
+    },
+    {
+     "id": "42",
+     "subject": "在老照片里找找你自己！",
+     "author": "thumb",
+     "replies": 2,
+     "views": 67,
+     "last": "十月 27, 2006, 10:31:51 am"
+    },
+    {
+     "id": "67",
+     "subject": "【报到】2003级小号声部yax报到!",
+     "author": "颜小猪头欣",
+     "replies": 0,
+     "views": 8,
+     "last": "十月 26, 2006, 12:06:48 pm"
+    },
+    {
+     "id": "66",
+     "subject": "报到!",
+     "author": "mateng",
+     "replies": 1,
+     "views": 18,
+     "last": "十月 21, 2006, 02:13:29 pm"
+    },
+    {
+     "id": "63",
+     "subject": "建议队友联络会提供周先生生平介绍DVD",
+     "author": "muslov",
+     "replies": 0,
+     "views": 11,
+     "last": "十月 18, 2006, 12:04:00 am"
+    },
+    {
+     "id": "61",
+     "subject": "注册会员越来越多了！",
+     "author": "muslov",
+     "replies": 0,
+     "views": 14,
+     "last": "十月 17, 2006, 02:24:57 pm"
+    },
+    {
+     "id": "55",
+     "subject": "[2003]打击　LIUO报道：）",
+     "author": "liuo",
+     "replies": 0,
+     "views": 17,
+     "last": "十月 16, 2006, 11:10:01 pm"
+    },
+    {
+     "id": "33",
+     "subject": "居然还是晚了。。。",
+     "author": "Ethan",
+     "replies": 2,
+     "views": 27,
+     "last": "十月 16, 2006, 09:42:23 pm"
+    },
+    {
+     "id": "51",
+     "subject": "灌水……",
+     "author": "WhiteDove",
+     "replies": 1,
+     "views": 20,
+     "last": "十月 16, 2006, 09:40:34 pm"
+    },
+    {
+     "id": "54",
+     "subject": "我也来报道:88的陆松涛",
+     "author": "songtao",
+     "replies": 1,
+     "views": 26,
+     "last": "十月 16, 2006, 09:36:40 pm"
+    },
+    {
+     "id": "38",
+     "subject": "10月15日活动通知",
+     "author": "muslov",
+     "replies": 1,
+     "views": 34,
+     "last": "十月 11, 2006, 04:33:36 pm"
+    },
+    {
+     "id": "36",
+     "subject": "关于本站实名注册",
+     "author": "muslov",
+     "replies": 0,
+     "views": 31,
+     "last": "十月 11, 2006, 09:41:17 am"
+    },
+    {
+     "id": "24",
+     "subject": "招版主，征建议",
+     "author": "muslov",
+     "replies": 3,
+     "views": 37,
+     "last": "十月 11, 2006, 09:19:59 am"
+    },
+    {
+     "id": "34",
+     "subject": "准备开始传照片！！",
+     "author": "Presley",
+     "replies": 2,
+     "views": 36,
+     "last": "十月 11, 2006, 01:37:15 am"
+    },
+    {
+     "id": "29",
+     "subject": "关于相册",
+     "author": "muslov",
+     "replies": 5,
+     "views": 41,
+     "last": "十月 10, 2006, 09:43:57 pm"
+    },
+    {
+     "id": "32",
+     "subject": "[2002级]Sax声部freelight报到",
+     "author": "freelight",
+     "replies": 4,
+     "views": 34,
+     "last": "十月 10, 2006, 05:49:39 pm"
+    },
+    {
+     "id": "12",
+     "subject": "今天第一次登录论坛",
+     "author": "thumblq",
+     "replies": 1,
+     "views": 31,
+     "last": "十月 10, 2006, 03:54:47 pm"
+    }
+   ]
+  },
+  "3": {
+   "id": "3",
+   "name": "80-89级 老树皮",
+   "desc": "",
+   "topics": []
+  },
+  "4": {
+   "id": "4",
+   "name": "90-99级 响板",
+   "desc": "",
+   "topics": [
+    {
+     "id": "58",
+     "subject": "0字班的第一名",
+     "author": "xiamu",
+     "replies": 3,
+     "views": 52,
+     "last": "十一月 24, 2006, 09:49:21 am"
+    },
+    {
+     "id": "74",
+     "subject": "96圆号，报道！",
+     "author": "凌晨四点",
+     "replies": 1,
+     "views": 16,
+     "last": "十一月 23, 2006, 09:51:39 am"
+    },
+    {
+     "id": "59",
+     "subject": "93的报个道",
+     "author": "puzzy",
+     "replies": 5,
+     "views": 84,
+     "last": "十一月 04, 2006, 12:24:01 pm"
+    },
+    {
+     "id": "69",
+     "subject": "好像三字班的人气不够旺啊！",
+     "author": "xuxiaoo",
+     "replies": 3,
+     "views": 40,
+     "last": "十一月 04, 2006, 12:22:27 pm"
+    },
+    {
+     "id": "57",
+     "subject": "报个到，92级，物理系，次中音 - 林志荣",
+     "author": "znzca",
+     "replies": 1,
+     "views": 32,
+     "last": "十月 17, 2006, 11:58:47 pm"
+    },
+    {
+     "id": "60",
+     "subject": "97级打击 snaredrum 报到",
+     "author": "snaredrum",
+     "replies": 1,
+     "views": 24,
+     "last": "十月 17, 2006, 06:16:03 pm"
+    },
+    {
+     "id": "53",
+     "subject": "我来报道拉～～",
+     "author": "zhoutao94",
+     "replies": 0,
+     "views": 26,
+     "last": "十月 15, 2006, 10:56:40 pm"
+    },
+    {
+     "id": "50",
+     "subject": "灌水……",
+     "author": "WhiteDove",
+     "replies": 0,
+     "views": 13,
+     "last": "十月 15, 2006, 03:06:16 pm"
+    },
+    {
+     "id": "49",
+     "subject": "网上看到这篇文章。",
+     "author": "xiaozhen",
+     "replies": 0,
+     "views": 33,
+     "last": "十月 15, 2006, 01:12:44 pm"
+    },
+    {
+     "id": "47",
+     "subject": "发现msn不灵。不过看文字实况也挺不错。",
+     "author": "xiaozhen",
+     "replies": 0,
+     "views": 17,
+     "last": "十月 15, 2006, 12:03:18 pm"
+    },
+    {
+     "id": "45",
+     "subject": "97级长笛报到",
+     "author": "silk",
+     "replies": 0,
+     "views": 28,
+     "last": "十月 14, 2006, 08:55:03 pm"
+    },
+    {
+     "id": "41",
+     "subject": "96长笛也来报到吧",
+     "author": "magicflute",
+     "replies": 3,
+     "views": 30,
+     "last": "十月 14, 2006, 04:08:59 am"
+    },
+    {
+     "id": "39",
+     "subject": "96 次中音 - horn 报到",
+     "author": "horn",
+     "replies": 3,
+     "views": 34,
+     "last": "十月 12, 2006, 10:04:59 pm"
+    },
+    {
+     "id": "31",
+     "subject": "98级黑管报道",
+     "author": "coco",
+     "replies": 2,
+     "views": 33,
+     "last": "十月 12, 2006, 07:05:50 am"
+    },
+    {
+     "id": "30",
+     "subject": "还没有按声部排列的啊",
+     "author": "coco",
+     "replies": 1,
+     "views": 25,
+     "last": "十月 10, 2006, 03:51:06 pm"
+    },
+    {
+     "id": "9",
+     "subject": "次中音chen1221前来报到！",
+     "author": "chen1221",
+     "replies": 2,
+     "views": 48,
+     "last": "十月 10, 2006, 03:50:50 pm"
+    },
+    {
+     "id": "15",
+     "subject": "99黑管声部Clarice前来报到~",
+     "author": "Clarice",
+     "replies": 2,
+     "views": 35,
+     "last": "十月 10, 2006, 03:50:36 pm"
+    },
+    {
+     "id": "25",
+     "subject": "[95级]打击congas前来报到",
+     "author": "congas",
+     "replies": 1,
+     "views": 36,
+     "last": "十月 10, 2006, 03:50:25 pm"
+    },
+    {
+     "id": "22",
+     "subject": "95长号报道。",
+     "author": "xiaozhen",
+     "replies": 2,
+     "views": 38,
+     "last": "十月 10, 2006, 03:50:07 pm"
+    },
+    {
+     "id": "16",
+     "subject": "99 bB sax tenorhans 报道",
+     "author": "tenorhans",
+     "replies": 2,
+     "views": 34,
+     "last": "十月 10, 2006, 03:47:27 pm"
+    }
+   ]
+  },
+  "5": {
+   "id": "5",
+   "name": "00级以后 新生代",
+   "desc": "",
+   "topics": [
+    {
+     "id": "76",
+     "subject": "为什么我的个人资料里显示我是学员班...",
+     "author": "angelina7107",
+     "replies": 1,
+     "views": 11,
+     "last": "十一月 20, 2006, 11:29:55 pm"
+    },
+    {
+     "id": "75",
+     "subject": "呵呵我也来了",
+     "author": "angelina7107",
+     "replies": 0,
+     "views": 4,
+     "last": "十一月 18, 2006, 10:59:26 pm"
+    },
+    {
+     "id": "71",
+     "subject": "我想回来",
+     "author": "purplepolly",
+     "replies": 0,
+     "views": 25,
+     "last": "十一月 08, 2006, 06:42:51 pm"
+    },
+    {
+     "id": "64",
+     "subject": "有生以来第一次发文就献给了thumb",
+     "author": "野比",
+     "replies": 5,
+     "views": 48,
+     "last": "十一月 08, 2006, 06:41:42 pm"
+    },
+    {
+     "id": "70",
+     "subject": "来晚了~~",
+     "author": "cat627",
+     "replies": 0,
+     "views": 10,
+     "last": "十一月 08, 2006, 09:58:25 am"
+    },
+    {
+     "id": "19",
+     "subject": "热烈祝贺开站~",
+     "author": "mia",
+     "replies": 4,
+     "views": 56,
+     "last": "十月 26, 2006, 12:04:00 pm"
+    },
+    {
+     "id": "65",
+     "subject": "我也报个到吧",
+     "author": "take it easy",
+     "replies": 1,
+     "views": 18,
+     "last": "十月 26, 2006, 12:03:19 pm"
+    },
+    {
+     "id": "44",
+     "subject": "好久没当新生代了……",
+     "author": "huajuehan",
+     "replies": 3,
+     "views": 36,
+     "last": "十月 26, 2006, 12:02:11 pm"
+    },
+    {
+     "id": "8",
+     "subject": "第一",
+     "author": "DrumMania",
+     "replies": 12,
+     "views": 94,
+     "last": "十月 18, 2006, 01:25:21 pm"
+    },
+    {
+     "id": "46",
+     "subject": "来得不晚：）",
+     "author": "park",
+     "replies": 0,
+     "views": 17,
+     "last": "十月 14, 2006, 10:21:48 pm"
+    }
+   ]
+  },
+  "6": {
+   "id": "6",
+   "name": "79级以前 年轮",
+   "desc": "",
+   "topics": []
+  }
+ },
+ "topics": {
+  "35": {
+   "id": "35",
+   "board": "1",
+   "subject": "关于个人相册的上限",
+   "views": 82,
+   "date": "2006-10-11",
+   "posts": [
+    {
+     "author": "Presley",
+     "rank": "二队",
+     "count": 49,
+     "sig": "",
+     "title": "关于个人相册的上限",
+     "date": "十月 11, 2006, 01:35:42 am",
+     "paras": [
+      "俺好像传到上限了，2048K，烦请站长帮忙修改一下，来个20480K啥的：）"
+     ]
+    },
+    {
+     "author": "muslov",
+     "rank": "二队",
+     "count": 50,
+     "sig": "hiahia",
+     "title": "Re: 关于个人相册的上限",
+     "date": "十月 11, 2006, 10:20:01 am",
+     "paras": [
+      "收到 尽快解决"
+     ]
+    },
+    {
+     "author": "muslov",
+     "rank": "二队",
+     "count": 50,
+     "sig": "hiahia",
+     "title": "Re: 关于个人相册的上限",
+     "date": "十月 11, 2006, 01:31:32 pm",
+     "paras": [
+      "已经改大了，再不够的话，我们就开个公用的吧，个人的不想设这么大~~~"
+     ]
+    },
+    {
+     "author": "Presley",
+     "rank": "二队",
+     "count": 49,
+     "sig": "",
+     "title": "Re: 关于个人相册的上限",
+     "date": "十月 11, 2006, 04:32:48 pm",
+     "paras": [
+      "hoho，收到！"
+     ]
+    },
+    {
+     "author": "renjia",
+     "rank": "学员班",
+     "count": 8,
+     "sig": "",
+     "title": "Re: 关于个人相册的上限",
+     "date": "十月 27, 2006, 12:38:08 am",
+     "paras": [
+      "照片怎么上传啊？好像上传功能无法实现啊。",
+      "我想传照片到80年代那个相册里，现在里面还是空的呢。"
+     ]
+    },
+    {
+     "author": "muslov",
+     "rank": "二队",
+     "count": 50,
+     "sig": "hiahia",
+     "title": "Re: 关于个人相册的上限",
+     "date": "十月 29, 2006, 12:11:44 am",
+     "paras": [
+      "那个像册是管理员管理的公共像册，你可以先建立个个人像册先上传吧，回头说一下把那张传到公共像册。或者临时给你一个权限？"
+     ]
+    },
+    {
+     "author": "renjia",
+     "rank": "学员班",
+     "count": 8,
+     "sig": "",
+     "title": "Re: 关于个人相册的上限",
+     "date": "十一月 05, 2006, 04:12:36 pm",
+     "paras": [
+      "我建立了个人相册，上传了一些老照片。至于哪些需要上传到公共相册由管理员决定吧。",
+      "个人相册会有容量限制么？"
+     ]
+    },
+    {
+     "author": "muslov",
+     "rank": "二队",
+     "count": 50,
+     "sig": "hiahia",
+     "title": "Re: 关于个人相册的上限",
+     "date": "十一月 20, 2006, 11:32:37 pm",
+     "paras": [
+      "有限制，如有需要，可以告诉我们，进行调整"
+     ]
+    }
+   ]
+  },
+  "68": {
+   "id": "68",
+   "board": "3",
+   "subject": "怎么没办法上传照片啊？",
+   "views": 49,
+   "date": "2006-10-27",
+   "posts": [
+    {
+     "author": "renjia",
+     "rank": "学员班",
+     "count": 8,
+     "sig": "",
+     "title": "怎么没办法上传照片啊？",
+     "date": "十月 27, 2006, 12:30:46 am",
+     "paras": [
+      "这个论坛不会用呢，有一些军乐队老照片想上传上来给大家分享，可是搞了半天也没找到上传的地方。",
+      "在个人资料里想贴一张自己的头像也总是失败。",
+      "真是老树皮了！唉！"
+     ]
+    },
+    {
+     "author": "muslov",
+     "rank": "二队",
+     "count": 50,
+     "sig": "hiahia",
+     "title": "Re: 怎么没办法上传照片啊？",
+     "date": "十月 29, 2006, 12:09:37 am",
+     "paras": [
+      "论坛头像的问题是还没改，但发文上传照片应该是没问题的，xuxiaoo刚上传了的"
+     ]
+    },
+    {
+     "author": "renjia",
+     "rank": "学员班",
+     "count": 8,
+     "sig": "",
+     "title": "Re: 怎么没办法上传照片啊？",
+     "date": "十一月 01, 2006, 09:50:23 pm",
+     "paras": [
+      "我点击上面的\"T相册\"，进入“THUMB 相册”页面，再点击“上传照片”选项，但是刷新出来的却是：“目前尚未有相册可以上传图片”的提示。",
+      "怎么回事啊？"
+     ]
+    }
+   ]
+  },
+  "76": {
+   "id": "76",
+   "board": "5",
+   "subject": "为什么我的个人资料里显示我是学员班...",
+   "views": 12,
+   "date": "2006-11-18",
+   "posts": [
+    {
+     "author": "angelina7107",
+     "rank": "学员班",
+     "count": 2,
+     "sig": "",
+     "title": "为什么我的个人资料里显示我是学员班...",
+     "date": "十一月 18, 2006, 11:09:13 pm",
+     "paras": [
+      "为什么显示我是学员班阿？明明人家是一队的..."
+     ]
+    },
+    {
+     "author": "muslov",
+     "rank": "二队",
+     "count": 50,
+     "sig": "hiahia",
+     "title": "Re: 为什么我的个人资料里显示我是学员班...",
+     "date": "十一月 20, 2006, 11:29:55 pm",
+     "paras": [
+      "发文少，哈哈"
+     ]
+    }
+   ]
+  },
+  "77": {
+   "id": "77",
+   "board": "2",
+   "subject": "足球比赛通知！",
+   "views": 14,
+   "date": "2006-11-20",
+   "posts": [
+    {
+     "author": "muslov",
+     "rank": "二队",
+     "count": 50,
+     "sig": "hiahia",
+     "title": "足球比赛通知！",
+     "date": "十一月 20, 2006, 11:34:53 pm",
+     "paras": [
+      "近期队友联络会将组织老队友与在校队员进行足球比赛。大家报名呀！！！",
+      "估计会在这周末(11.25/26)或下周末(12.2/3) 进行。大家报名可以 email 我： zhangmin94@tsinghua.edu.cn"
+     ]
+    }
+   ]
+  }
+ },
+ "recent": [
+  {
+   "subject": "Re: 0字班的第一名",
+   "board": "90-99级 响板",
+   "date": "十一月 24, 2006, 09:49:21 am",
+   "author": "xiamu",
+   "lastBy": "thumblq",
+   "excerpt": "夏木，陈惠晴，你们这两块老响板，多招呼几个人来这里向大家报个到啊！当年的活跃分子、抽屉、李非、兔子、王鑫狗贼、潘杰、王环宇等人，都到哪儿去了？！"
+  },
+  {
+   "subject": "Re: 96圆号，报道！",
+   "board": "90-99级 响板",
+   "date": "十一月 23, 2006, 09:51:39 am",
+   "author": "凌晨四点",
+   "lastBy": "xuxiaoo",
+   "excerpt": "哟！老钱来啦！你现在还在北京移动吗？现在还踢球吗？"
+  },
+  {
+   "subject": "足球比赛通知！",
+   "board": "军乐特快",
+   "date": "十一月 20, 2006, 11:34:53 pm",
+   "author": "muslov",
+   "lastBy": "muslov",
+   "excerpt": "近期队友联络会将组织老队友与在校队员进行足球比赛。大家报名呀！！！"
+  },
+  {
+   "subject": "Re: 关于个人相册的上限",
+   "board": "关于本站建设的讨论区",
+   "date": "十一月 20, 2006, 11:32:37 pm",
+   "author": "Presley",
+   "lastBy": "muslov",
+   "excerpt": "有限制，如有需要，可以告诉我们，进行调整"
+  },
+  {
+   "subject": "Re: 为什么我的个人资料里显示我是学员班...",
+   "board": "00级以后 新生代",
+   "date": "十一月 20, 2006, 11:29:55 pm",
+   "author": "angelina7107",
+   "lastBy": "muslov",
+   "excerpt": "发文少，哈哈"
+  },
+  {
+   "subject": "为什么我的个人资料里显示我是学员班...",
+   "board": "00级以后 新生代",
+   "date": "十一月 18, 2006, 11:09:13 pm",
+   "author": "angelina7107",
+   "lastBy": "angelina7107",
+   "excerpt": "为什么显示我是学员班阿？明明人家是一队的..."
+  },
+  {
+   "subject": "呵呵我也来了",
+   "board": "00级以后 新生代",
+   "date": "十一月 18, 2006, 10:59:26 pm",
+   "author": "angelina7107",
+   "lastBy": "angelina7107",
+   "excerpt": ""
+  },
+  {
+   "subject": "96圆号，报道！",
+   "board": "90-99级 响板",
+   "date": "十一月 17, 2006, 01:10:18 am",
+   "author": "凌晨四点",
+   "lastBy": "凌晨四点",
+   "excerpt": "96圆号 姓名：钱序 msn：o4memory@hotmail.com 到！"
+  },
+  {
+   "subject": "报道报道！",
+   "board": "军乐特快",
+   "date": "十一月 13, 2006, 02:54:32 am",
+   "author": "zhangyinna",
+   "lastBy": "zhangyinna",
+   "excerpt": "02级，圆号:) 冒个泡~"
+  },
+  {
+   "subject": "【报到】2004级sax声部purplepolly",
+   "board": "军乐特快",
+   "date": "十一月 08, 2006, 06:47:26 pm",
+   "author": "purplepolly",
+   "lastBy": "purplepolly",
+   "excerpt": "jinyansha~~~~"
+  }
+ ]
+}

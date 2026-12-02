@@ -1,0 +1,652 @@
+{
+ "summary": {
+  "categories": 2,
+  "albums": 16,
+  "images": 171,
+  "comments": 50,
+  "views": 4127,
+  "slogan": "用图片见证军乐队的风雨历程，用图片记录我们的军韵生活！"
+ },
+ "categories": [
+  {
+   "id": "1",
+   "name": "活动与主题 - 最新-2006.10.15",
+   "desc": "周乃森音乐教育基金启动仪式暨清华大学军乐队队友联络会成立仪式",
+   "albums": [
+    {
+     "id": "9",
+     "name": "2006.10.15活动",
+     "count": 36,
+     "latest": "Oct 29, 2006"
+    },
+    {
+     "id": null,
+     "name": "2006年90周年队庆",
+     "count": 26,
+     "latest": "Oct 13, 2006"
+    },
+    {
+     "id": "12",
+     "name": "1990年代 - 昨天的故事",
+     "count": 45,
+     "latest": "Oct 13, 2006"
+    },
+    {
+     "id": "10",
+     "name": "1980年以前的珍贵图片资料",
+     "count": 7,
+     "latest": "Oct 13, 2006"
+    },
+    {
+     "id": "11",
+     "name": "1980年代的记忆",
+     "count": 0,
+     "latest": ""
+    },
+    {
+     "id": "13",
+     "name": "1991年校庆百人分列式",
+     "count": 9,
+     "latest": "Oct 13, 2006"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "name": "队员相册",
+   "desc": "队员个人的相册",
+   "albums": [
+    {
+     "id": null,
+     "owner": "Presley",
+     "name": "Presley 的相册",
+     "count": 25,
+     "latest": "",
+     "albums": 2
+    },
+    {
+     "id": null,
+     "owner": "muslov",
+     "name": "muslov 的相册",
+     "count": 8,
+     "latest": "",
+     "albums": 1
+    },
+    {
+     "id": null,
+     "owner": "renjia",
+     "name": "renjia 的相册",
+     "count": 8,
+     "latest": "",
+     "albums": 1
+    },
+    {
+     "id": null,
+     "owner": "xubin",
+     "name": "xubin 的相册",
+     "count": 3,
+     "latest": "",
+     "albums": 1
+    },
+    {
+     "id": null,
+     "owner": "arki",
+     "name": "arki 的相册",
+     "count": 2,
+     "latest": "",
+     "albums": 1
+    },
+    {
+     "id": null,
+     "owner": "muslov1",
+     "name": "muslov1 的相册",
+     "count": 1,
+     "latest": "",
+     "albums": 1
+    },
+    {
+     "id": null,
+     "owner": "xuxiaoo",
+     "name": "xuxiaoo 的相册",
+     "count": 1,
+     "latest": "",
+     "albums": 1
+    }
+   ]
+  }
+ ],
+ "albums": {
+  "9": {
+   "name": "2006.10.15活动",
+   "count": 36,
+   "latest": "Oct 29, 2006",
+   "desc": "周乃森音乐教育基金启动仪式暨清华大学军乐队队友联络会成立仪式",
+   "id": "9",
+   "images": [
+    {
+     "pos": 0,
+     "file": "thumb_1.jpg",
+     "caption": "",
+     "views": "33",
+     "thumb": null
+    },
+    {
+     "pos": 1,
+     "file": "thumb_10.jpg",
+     "caption": "",
+     "views": "36",
+     "thumb": null
+    },
+    {
+     "pos": 2,
+     "file": "thumb_2.jpg",
+     "caption": "",
+     "views": "39",
+     "thumb": null
+    },
+    {
+     "pos": 3,
+     "file": "thumb_3.jpg",
+     "caption": "敬爱的周先生",
+     "views": "58",
+     "thumb": "thumb_3.jpg"
+    },
+    {
+     "pos": 4,
+     "file": "thumb_4.jpg",
+     "caption": "",
+     "views": "46",
+     "thumb": null
+    },
+    {
+     "pos": 5,
+     "file": "thumb_5.jpg",
+     "caption": "周乃森音乐教育基金第一届理事",
+     "views": "56",
+     "thumb": null
+    },
+    {
+     "pos": 6,
+     "file": "thumb_6.jpg",
+     "caption": "军乐之友网站",
+     "views": "47",
+     "thumb": null
+    },
+    {
+     "pos": 7,
+     "file": "thumb_7.jpg",
+     "caption": "现任队员演奏铜管五重奏",
+     "views": "54",
+     "thumb": null
+    },
+    {
+     "pos": 8,
+     "file": "thumb_8.jpg",
+     "caption": "文革前老队友表演节目",
+     "views": "56",
+     "thumb": null
+    },
+    {
+     "pos": 9,
+     "file": "thumb_9.jpg",
+     "caption": "",
+     "views": "43",
+     "thumb": null
+    },
+    {
+     "pos": 10,
+     "file": "thumb_acception.jpg",
+     "caption": "活动接待处",
+     "views": "71",
+     "thumb": null
+    },
+    {
+     "pos": 11,
+     "file": "thumb_现场捐款.jpg",
+     "caption": "现场捐款",
+     "views": "8",
+     "thumb": null
+    },
+    {
+     "pos": 24,
+     "file": "thumb_队友报道.jpg",
+     "caption": "队友报道",
+     "views": "13",
+     "thumb": "thumb_队友报道.jpg"
+    },
+    {
+     "pos": 25,
+     "file": "thumb_hengfu.jpg",
+     "caption": "队友题词的横幅",
+     "views": "43",
+     "thumb": null
+    },
+    {
+     "pos": 26,
+     "file": "thumb_全家福.jpg",
+     "caption": "全家福",
+     "views": "24",
+     "thumb": null
+    },
+    {
+     "pos": 27,
+     "file": "thumb_军乐couple.jpg",
+     "caption": "军乐couple",
+     "views": "20",
+     "thumb": null
+    },
+    {
+     "pos": 28,
+     "file": "thumb_刘阿祺.jpg",
+     "caption": "刘阿祺讲话",
+     "views": "19",
+     "thumb": null
+    },
+    {
+     "pos": 29,
+     "file": "thumb_合影留念.jpg",
+     "caption": "合影留念",
+     "views": "20",
+     "thumb": null
+    },
+    {
+     "pos": 30,
+     "file": "thumb_师徒重逢.jpg",
+     "caption": "师徒重逢",
+     "views": "22",
+     "thumb": null
+    },
+    {
+     "pos": 31,
+     "file": "thumb_朱老师.jpg",
+     "caption": "朱老师讲话",
+     "views": "13",
+     "thumb": null
+    },
+    {
+     "pos": 32,
+     "file": "thumb_海外连线.jpg",
+     "caption": "海外联线",
+     "views": "20",
+     "thumb": null
+    },
+    {
+     "pos": 33,
+     "file": "thumb_会场合影（1）.jpg",
+     "caption": "文革前老队友会场合影",
+     "views": "18",
+     "thumb": null
+    },
+    {
+     "pos": 34,
+     "file": "thumb_会场合影（2）.jpg",
+     "caption": "七八十年代队友会场合影",
+     "views": "25",
+     "thumb": null
+    },
+    {
+     "pos": 35,
+     "file": "thumb_会场合影（3）.jpg",
+     "caption": "90年代后的队员会场合影",
+     "views": "18",
+     "thumb": null
+    }
+   ]
+  },
+  "10": {
+   "name": "1980年以前的珍贵图片资料",
+   "count": 7,
+   "latest": "Oct 13, 2006",
+   "desc": "",
+   "id": "10",
+   "images": [
+    {
+     "pos": 0,
+     "file": "albums/userpics/10037/thumb_IMG_7504.JPG",
+     "caption": "",
+     "views": "15",
+     "thumb": null
+    },
+    {
+     "pos": 1,
+     "file": "albums/userpics/10037/thumb_IMG_7505.JPG",
+     "caption": "",
+     "views": "13",
+     "thumb": null
+    },
+    {
+     "pos": 2,
+     "file": "albums/userpics/10037/thumb_IMG_7506.JPG",
+     "caption": "",
+     "views": "9",
+     "thumb": null
+    },
+    {
+     "pos": 3,
+     "file": "albums/userpics/10037/thumb_IMG_7507.JPG",
+     "caption": "",
+     "views": "11",
+     "thumb": null
+    },
+    {
+     "pos": 4,
+     "file": "albums/userpics/10037/thumb_IMG_7508.JPG",
+     "caption": "",
+     "views": "9",
+     "thumb": null
+    },
+    {
+     "pos": 5,
+     "file": "albums/userpics/10037/thumb_pic0001.jpg",
+     "caption": "",
+     "views": "11",
+     "thumb": null
+    },
+    {
+     "pos": 6,
+     "file": "albums/userpics/10037/thumb_pic0002.jpg",
+     "caption": "",
+     "views": "13",
+     "thumb": null
+    }
+   ]
+  },
+  "11": {
+   "name": "1980年代的记忆",
+   "count": 0,
+   "latest": "",
+   "desc": "",
+   "id": "11",
+   "images": []
+  },
+  "12": {
+   "name": "1990年代 - 昨天的故事",
+   "count": 45,
+   "latest": "Oct 13, 2006",
+   "desc": "",
+   "id": "12",
+   "images": [
+    {
+     "pos": 0,
+     "file": "albums/userpics/10037/thumb_004.jpg",
+     "caption": "",
+     "views": "28",
+     "thumb": null
+    },
+    {
+     "pos": 1,
+     "file": "albums/userpics/10037/thumb_005.jpg",
+     "caption": "",
+     "views": "20",
+     "thumb": null
+    },
+    {
+     "pos": 2,
+     "file": "albums/userpics/10037/thumb_006.jpg",
+     "caption": "",
+     "views": "20",
+     "thumb": null
+    },
+    {
+     "pos": 3,
+     "file": "albums/userpics/10037/thumb_007.jpg",
+     "caption": "",
+     "views": "24",
+     "thumb": null
+    },
+    {
+     "pos": 4,
+     "file": "albums/userpics/10037/thumb_008.jpg",
+     "caption": "",
+     "views": "27",
+     "thumb": null
+    },
+    {
+     "pos": 5,
+     "file": "albums/userpics/10037/thumb_009.jpg",
+     "caption": "",
+     "views": "24",
+     "thumb": null
+    },
+    {
+     "pos": 6,
+     "file": "albums/userpics/10037/thumb_010.jpg",
+     "caption": "",
+     "views": "25",
+     "thumb": null
+    },
+    {
+     "pos": 7,
+     "file": "albums/userpics/10037/thumb_011.jpg",
+     "caption": "",
+     "views": "24",
+     "thumb": null
+    },
+    {
+     "pos": 8,
+     "file": "albums/userpics/10037/thumb_012.jpg",
+     "caption": "",
+     "views": "32",
+     "thumb": null
+    },
+    {
+     "pos": 9,
+     "file": "albums/userpics/10037/thumb_013.jpg",
+     "caption": "",
+     "views": "24",
+     "thumb": null
+    },
+    {
+     "pos": 10,
+     "file": "albums/userpics/10037/thumb_014.jpg",
+     "caption": "",
+     "views": "24",
+     "thumb": null
+    },
+    {
+     "pos": 11,
+     "file": "albums/userpics/10037/thumb_015.jpg",
+     "caption": "",
+     "views": "25",
+     "thumb": null
+    }
+   ]
+  },
+  "13": {
+   "name": "1991年校庆百人分列式",
+   "count": 9,
+   "latest": "Oct 13, 2006",
+   "desc": "",
+   "id": "13",
+   "images": [
+    {
+     "pos": 0,
+     "file": "albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%EF%BC%88%E5%8A%A8%E4%BD%9C%E5%8F%98%E6%8D%A2%E4%B8%AD_%E5%8F%98%E4%BA%94%E8%A7%92%E6%98%9F%EF%BC%89.jpg",
+     "caption": "",
+     "views": "12",
+     "thumb": null
+    },
+    {
+     "pos": 1,
+     "file": "albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%EF%BC%88%E5%8F%8C%E5%9C%86%E5%BD%A2%EF%BC%89.jpg",
+     "caption": "",
+     "views": "13",
+     "thumb": null
+    },
+    {
+     "pos": 2,
+     "file": "albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%EF%BC%88%E4%BA%94%E8%A7%92%E6%98%9F%E5%9B%BE%E6%A1%88%EF%BC%89.jpg",
+     "caption": "",
+     "views": "11",
+     "thumb": null
+    },
+    {
+     "pos": 3,
+     "file": "albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%E5%90%8E%E5%9C%A8%E5%A4%A7%E7%A4%BC%E5%A0%82%E5%89%8D%E8%8D%89%E5%9D%AA%E4%B8%8A%E7%8B%82%E6%AC%A2.jpg",
+     "caption": "",
+     "views": "14",
+     "thumb": null
+    },
+    {
+     "pos": 4,
+     "file": "albums/userpics/10037/thumb_91%E5%B9%B4%E6%A0%A1%E5%BA%86%EF%BC%8880%E5%91%A8%E5%B9%B4%EF%BC%89%E7%99%BE%E4%BA%BA%E5%88%86%E5%88%97%E5%BC%8F%E5%A4%A7%E5%9B%A2%E5%9C%86.jpg",
+     "caption": "",
+     "views": "8",
+     "thumb": null
+    },
+    {
+     "pos": 5,
+     "file": "albums/userpics/10037/thumb_CIRCLE.JPG",
+     "caption": "",
+     "views": "9",
+     "thumb": null
+    },
+    {
+     "pos": 6,
+     "file": "albums/userpics/10037/thumb_LATTER.JPG",
+     "caption": "",
+     "views": "9",
+     "thumb": null
+    },
+    {
+     "pos": 7,
+     "file": "albums/userpics/10037/thumb_SIXLINE.JPG",
+     "caption": "",
+     "views": "10",
+     "thumb": null
+    },
+    {
+     "pos": 8,
+     "file": "albums/userpics/10037/thumb_SQUARE.JPG",
+     "caption": "",
+     "views": "10",
+     "thumb": null
+    }
+   ]
+  }
+ },
+ "comments": [
+  {
+   "image": "刘阿祺讲话",
+   "date": "11/08/06 at 10:49",
+   "author": "purplepolly",
+   "text": "笑死我了～我怎么能错过627穿正装讲话～啊哈哈错过太多精彩事情了……"
+  },
+  {
+   "image": "刘阿祺讲话",
+   "date": "11/08/06 at 02:00",
+   "author": "cat627",
+   "text": "其实有不少照片，貌似就着一张是睁着眼睛的~~"
+  },
+  {
+   "image": "84年厦门之行",
+   "date": "11/08/06 at 01:59",
+   "author": "cat627",
+   "text": "呵呵~~有点像服务生~~~"
+  },
+  {
+   "image": "84年厦门之行",
+   "date": "11/06/06 at 02:30",
+   "author": "muslov",
+   "text": "哇！！！ 哪个是你呀"
+  },
+  {
+   "image": "84年厦门之行",
+   "date": "11/02/06 at 10:25",
+   "author": "arki",
+   "text": "服装挺不错的，让人想起了十里洋场~~"
+  },
+  {
+   "image": "现任队员演奏铜管五重奏",
+   "date": "10/31/06 at 09:19",
+   "author": "arki",
+   "text": "嘿！ 哈哈~~"
+  },
+  {
+   "image": "七八十年代队友会场合影",
+   "date": "10/31/06 at 09:14",
+   "author": "arki",
+   "text": "我们是八、九十年代地！"
+  },
+  {
+   "image": "真正的三字班四少",
+   "date": "10/28/06 at 16:12",
+   "author": "muslov",
+   "text": "牛"
+  },
+  {
+   "image": "米国四少",
+   "date": "10/27/06 at 02:15",
+   "author": "xuxiaoo",
+   "text": "这张照片名字不太合适，还是来一张我的吧！"
+  },
+  {
+   "image": "集中班合影",
+   "date": "10/22/06 at 13:00",
+   "author": "fudaoyuan",
+   "text": "居然有我..不容易啊,,还是面带菜色啊..."
+  },
+  {
+   "image": "军乐队90周年队庆演出-指挥-朱老师-诙谐",
+   "date": "10/18/06 at 17:26",
+   "author": "lizaydd",
+   "text": "朱老师~~"
+  },
+  {
+   "image": "军乐队90周年队庆演出-指挥-张海峰",
+   "date": "10/18/06 at 17:25",
+   "author": "lizaydd",
+   "text": "帅！有机会想参加一次他的排练~"
+  }
+ ],
+ "latestUploads": [
+  {
+   "title": "建团40周年集体照",
+   "desc": "",
+   "date": "Nov 01, 2006",
+   "thumb": "thumb_3.jpg"
+  },
+  {
+   "title": "短号声部与周先生的合影",
+   "desc": "这张合影现在可是珍贵版本哦。那时候周先生多有风范啊！84年哦",
+   "date": "Nov 01, 2006",
+   "thumb": null
+  },
+  {
+   "title": "军乐小分队！",
+   "desc": "84年的厦门之行，这帮XDJM都还记得么？",
+   "date": "Nov 01, 2006",
+   "thumb": "thumb_海上军乐小分队.jpg"
+  },
+  {
+   "title": "84年国庆之夜的短号声部",
+   "desc": "我现在都记不得这个时期短号声部这9个队友的名字了。",
+   "date": "Nov 01, 2006",
+   "thumb": "thumb_84年国庆之夜短号声部在广场.jpg"
+  },
+  {
+   "title": "国庆35周年庆典时的军乐队",
+   "desc": "参加国庆35周年庆典到天安门广场参加晚间狂欢节时的军乐队全家福。",
+   "date": "Nov 01, 2006",
+   "thumb": "thumb_84年35周年国庆时的军乐队短号声部.jpg"
+  },
+  {
+   "title": "84年厦门之行",
+   "desc": "86年社团南下厦门。在上海到厦门的海轮上，这支十几人组成的军乐小分队是社团海上演出的亮点哦。",
+   "date": "Nov 01, 2006",
+   "thumb": null
+  },
+  {
+   "title": "86年的张家口军训",
+   "desc": "应该是86年军乐队参加社团在张家口的军训。",
+   "date": "Nov 01, 2006",
+   "thumb": null
+  },
+  {
+   "title": "88年全家福",
+   "desc": "这张照片是军乐队第一次身着新队服在礼堂前的合影。",
+   "date": "Nov 01, 2006",
+   "thumb": "thumb_军乐队88年全家福.jpg"
+  }
+ ]
+}
