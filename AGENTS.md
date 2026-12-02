@@ -129,7 +129,7 @@ tools/                     抓取、分析、导出、占位图脚本
 - [x] 阶段 1：环境核查（代理 + Wayback + Edge + 工具链）。
 - [x] 阶段 2：镜像 200 captures / 121 URL，产出页面/缺失/内容/模板四份清单。
 - [x] 阶段 3：纯前端复刻站 `site/`，23 条路由 headless 冒烟全过，`vite build` 通过。
-- [ ] 可选：部署到静态托管（`site/dist/` 直接可托管，hash 路由无需 rewrite）。
+- [x] 部署到 GitHub Pages：<https://danieltoraji.github.io/THUMBWeb/>（workflow 自动发布）。
 - [ ] 可选：用其它 3 个首页快照（10-23 / 11-06 / 11-15）做"时间轴对比"模式。
 - [ ] 可选：为相册/论坛补充更多占位图或手绘还原模板图标。
 - [ ] 可选：若将来拿到登录后页面存档，替换登录演示模式。
@@ -139,7 +139,8 @@ tools/                     抓取、分析、导出、占位图脚本
 - 命令（在 `site/` 下）：
   `pnpm install` → `pnpm dev`(5173) → `pnpm build` → `pnpm preview`(4173)。
   本机可用 DSH 自带 Node + pnpm：`node <...>/pnpm/bin/pnpm.mjs install --dir site`。
-  注意 `site/pnpm-workspace.yaml` 已声明 `onlyBuiltDependencies: [esbuild]`（pnpm 11 要求）。
+  注意 `site/pnpm-workspace.yaml` 里是 `onlyBuiltDependencies: [esbuild]` + `strictDepBuilds: false`
+  （pnpm 11 在 CI 下需要后者，否则忽略 esbuild 构建脚本会直接报错）。
 - 数据管线：`tools/export_site_data.py` 从 `HistoricalRecord/snapshots/mirror/` 抽取
   → `site/src/data/*.json`。**存档数据变了要重跑此脚本**。
 - 资源管线：`tools/build_assets.py` 复制存档图片到 `site/public/assets/` 并生成占位图
@@ -149,3 +150,14 @@ tools/                     抓取、分析、导出、占位图脚本
 - 视觉：主站 Mambo 780px 红/蓝、论坛 SMF 浅蓝表格、相册 Coppermine 灰蓝自适应；
   配色与字号取自存档 `template_css.css` / `style.css`，详见 `notes/template-structure.md`。
 - 验证据：`notes/replica-screenshots/`（home/forum/gallery/album/topic/board/about/intro 实拍）。
+
+### 部署（2026-12-02 已上线）
+
+- GitHub 仓库：<https://github.com/Danieltoraji/THUMBWeb>（public，默认分支 `main`）
+- 自动部署：`.github/workflows/deploy.yml`，push `main` → pnpm install/build → 发布 `site/dist` 到 Pages
+- 线上地址：<https://danieltoraji.github.io/THUMBWeb/>（Vite `base: './'`，子路径正常）
+- Pages 已在仓库 settings 里启用（build_type=workflow）；首次推送时因 OAuth token 缺少
+  `workflow` scope 被拒，需 `gh auth refresh -s workflow`。
+- **CI 坑**：pnpm 11 在 CI 下会把“未批准的 build script”（esbuild）当错误（`ERR_PNPM_IGNORED_BUILDS`），
+  已在 `site/pnpm-workspace.yaml` 里设 `strictDepBuilds: false` 解决，并固定 pnpm 11.28.5；
+  本地用 `CI=true pnpm install --frozen-lockfile` 可复现验证。

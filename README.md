@@ -7,6 +7,10 @@
   （200 captures / 121 unique URL；Mambo 主站 + SMF 1.0.3 论坛 + Coppermine 相册）。
 - 交付：纯前端复刻站（Vite 7 + 原生 JS），静态托管即可。
 
+**在线演示：<https://danieltoraji.github.io/THUMBWeb/>** ·
+**GitHub：<https://github.com/Danieltoraji/THUMBWeb>** ·
+[![Deploy to GitHub Pages](https://github.com/Danieltoraji/THUMBWeb/actions/workflows/deploy.yml/badge.svg)](https://github.com/Danieltoraji/THUMBWeb/actions/workflows/deploy.yml)
+
 ## 目录
 
 ```
