@@ -32,6 +32,14 @@ pnpm preview    # 预览构建产物
 > 抓取/导出脚本需要本地代理（直连 archive.org 被 DNS 污染）与 Python：
 > `python tools/export_site_data.py` 从存档重新生成站点数据。
 
+## 自动部署（GitHub Pages）
+
+- 工作流：[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)，推送到 `main` 分支后自动
+  `pnpm install --frozen-lockfile` → `pnpm build` → 把 `site/dist` 发布到 GitHub Pages。
+- 首次使用需在仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
+- 部署地址：`https://<GitHub 用户名>.github.io/<仓库名>/`（Vite `base: './'`，放在子路径下也能正常加载资源）。
+- 也可手动触发：Actions → Deploy to GitHub Pages → Run workflow。
+
 ## 文档
 
 - [复刻站说明与路由表](site/README.md)
